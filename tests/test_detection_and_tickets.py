@@ -258,3 +258,17 @@ def test_snow_is_told_apart_from_an_outage():
     assert kinds.get("2024-03-05") == "outage", kinds
     snow_ev = next(e for e in events if e.kind == "snow")
     assert snow_ev.severity == "low" and snow_ev.evidence["coldest_max_temp_c"] <= 3
+
+
+def test_real_build_clears_an_earlier_demo_builds_planted_faults(tmp_path):
+    """A demo build writes its planted faults; a real build over it must not leave them behind."""
+    from solarmon import pipeline
+    from solarmon.config import get_site
+    from solarmon.demo import make_demo
+
+    pipeline.build(2107, demo=True, out_dir=tmp_path, verbose=False, use_ml=False)
+    assert (tmp_path / "injected_faults.csv").exists()
+    raw, _ = make_demo(get_site(2107))
+    meta = pipeline.build(2107, raw=raw, out_dir=tmp_path, verbose=False, use_ml=False)
+    assert meta["source"] == "pvdaq"
+    assert not (tmp_path / "injected_faults.csv").exists()

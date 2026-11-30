@@ -79,6 +79,18 @@ jobs:
             echo "No changes to commit"
             exit 0
           fi
+          # A run that rebuilt nothing only rewrites update_log.md's timestamp. Committing
+          # that would redeploy the app every day (wiping its review decisions) for no new
+          # data; the run's results are in the job summary instead. Still commit it once
+          # the repo has gone quiet for 50 days, so GitHub doesn't pause this schedule.
+          if [ -z "$(git diff --cached --name-only -- data/processed ':!data/processed/update_log.md')" ]; then
+            idle_days=$(( ( $(date +%s) - $(git log -1 --format=%ct) ) / 86400 ))
+            if [ "$idle_days" -lt 50 ]; then
+              echo "Only the run log changed (repo active ${idle_days}d ago); not committing"
+              exit 0
+            fi
+            echo "Only the run log changed, but the repo has been idle ${idle_days}d; committing to keep the schedule alive"
+          fi
           git commit -m "Data update $(date -u +%Y-%m-%d)"
           # Someone may have pushed while this ran; data/processed is only written here
           git pull --rebase origin main
