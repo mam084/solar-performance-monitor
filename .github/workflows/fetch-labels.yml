@@ -38,7 +38,7 @@ jobs:
       - name: Fetch
         run: |
           mkdir -p data/labels
-          python scripts/fetch_labels.py 2>&1 | tee data/labels/run_log.txt
+          python scripts/fetch_labels.py prize 2>&1 | tee data/labels/run_log_prize.txt
 
       - name: Commit
         run: |

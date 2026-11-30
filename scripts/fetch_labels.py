@@ -98,11 +98,16 @@ def inverter_logs(sid: int) -> None:
 
 # --------------------------------------------------------------------------- 2107 extra files
 
-def prize_extras(sid: int, client, max_mb: float = 600) -> None:
+def prize_extras(sid: int, client, max_mb: float = 800) -> None:
     """Download prize files the pipeline skips and keep a daily summary of each column."""
     from solarmon.update import INCLUDE
     objs = ingest.list_keys(f"pvdaq/2023-solar-data-prize/{sid}_OEDI/data/", client)
-    extra = [o for o in objs if not any(s in o["Key"].rsplit("/", 1)[-1] for s in INCLUDE)]
+    meta = f"pvdaq/2023-solar-data-prize/{sid}_OEDI/metadata/{sid}_system_metadata.json"
+    (OUT / str(sid)).mkdir(parents=True, exist_ok=True)
+    client.download_file(ingest.BUCKET, meta, str(OUT / str(sid) / "system_metadata.json"))
+    extra = [o for o in objs if not o["Key"].endswith("/") and o["Size"] > 0
+             and not o["Key"].endswith("_v1.csv")  # same size as the main file: a duplicate
+             and not any(s in o["Key"].rsplit("/", 1)[-1] for s in INCLUDE)]
     if not extra:
         log(f"prize {sid}: no extra data files")
         return
@@ -128,6 +133,8 @@ def prize_extras(sid: int, client, max_mb: float = 600) -> None:
         # Daily max, min and non-null count: enough to see an inverter going to zero or a code appearing
         daily = num.resample("D").agg(["max", "min", "count"])
         daily.columns = [f"{c}__{s}" for c, s in daily.columns]
+        midday = num.between_time("10:00", "14:00").resample("D").mean().add_suffix("__midday_mean")
+        daily = daily.join(midday)
         stem = name.rsplit(".", 1)[0]
         daily.astype("float32").to_parquet(dest / f"{stem}_daily.parquet", compression="zstd")
         (dest / f"{stem}_columns.txt").write_text("\n".join(map(str, df.columns)) + "\n")
@@ -197,6 +204,8 @@ def main() -> None:
     steps = [("listings", lambda: listings(client)), ("inverter 4902", lambda: inverter_logs(4902)),
              ("inverter 4903", lambda: inverter_logs(4903)), ("prize 2107", lambda: prize_extras(2107, client)),
              ("noaa", noaa)]
+    only = set(sys.argv[1:])  # e.g. `prize 2107` to rerun one step
+    steps = [(n, f) for n, f in steps if not only or n in only or n.split()[0] in only]
     for name, fn in steps:
         try:
             fn()
