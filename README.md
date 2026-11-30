@@ -8,7 +8,7 @@ Built on NREL's public [PVDAQ](https://data.openei.org/submissions/4568) dataset
 
 | Site | Data | Model error, full-health days | Chronic shortfall | Events | Notes |
 |---|---|---|---|---|---|
-| 2107 Farm Solar Array, CA (fixed) | 2018–2025 | 4.5% (ML adopted) | 6.8%, ~108 MWh/yr | 40 | sensor dropouts; 80-day partial outage in 2025 |
+| 2107 Farm Solar Array, CA (fixed) | 2018–2025 | 4.5% (ML adopted) | 6.8%, ~108 MWh/yr | 40 | sensor dropouts; 107-day partial outage in 2025 |
 | 4902 NIST Ground, MD (fixed) | 2014–2018 | 3.3% (ML adopted) | 2.5% | 31 | 8 snow events; logger on standard time |
 | 4903 NIST Roof, MD (fixed) | 2014–2018 | 2.7% | 2.1% | 20 | 9 snow events |
 | 1430 NREL Mesa, CO (tracker) | 2009–2017 | 4.4% (ML adopted) | 3.0% | 112 | 41 snow events; one of two inverters metered |
@@ -40,7 +40,7 @@ flowchart LR
 ```
 
 1. **Ingest.** Download a site's files from NREL's public S3 bucket (no AWS account needed).
-2. **Expected output.** NREL's PVWatts model (via [`pvlib`](https://pvlib-python.readthedocs.io/)) turns the site's own plane-of-array irradiance and module temperature into an expected AC power. A single scale factor, fit on a known-good reference window, calibrates it to that site's real-world losses. On top of that, an ML residual model (gradient boosting on irradiance, its one-hour average, temperature and sun position) learns what physics misses. Each site gets it **only if it beats physics on held-out data** (the last quarter of the record): at least 3% lower 15-minute error, with daily scatter no worse. 2107 and 4902 adopt it; sites where physics already explains the data don't.3%); the demo sites don't, because there's nothing systematic left to learn.
+2. **Expected output.** NREL's PVWatts model (via [`pvlib`](https://pvlib-python.readthedocs.io/)) turns the site's own plane-of-array irradiance and module temperature into an expected AC power. A single scale factor, fit on a known-good reference window, calibrates it to that site's real-world losses. On top of that, an ML residual model (gradient boosting on irradiance, its one-hour average, temperature and sun position) learns what physics misses. Each site gets it **only if it beats physics on held-out data** (the last quarter of the record): at least 3% lower 15-minute error, with daily scatter no worse. 2107, 4902 and 1430 adopt it; 4903, where physics already explains the data, and the demo sites don't, because there's nothing systematic left to learn.
 3. **Performance index (PI).** Daily actual energy ÷ expected energy. A healthy site sits near 1.0 regardless of weather.
 4. **Detection.** First, a correction learned from the site's own history (its normal actual/expected ratio by month and half-hour) removes biases that repeat every day, such as a sensor angled differently from the panels. Each day's PI is then compared with a rolling baseline (the median of recent days, recomputed without flagged days so a long fault doesn't become the new normal), with alert thresholds scaled to how noisy that site is. Runs of flagged days become events, classified by shape:
 
