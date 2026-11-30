@@ -4,9 +4,12 @@
 the tables exactly (a test parses the SQL to keep the two in sync), so the shaping is
 checked offline and the Snowflake part is just a write.
 
-Each load replaces one site's rows in a single transaction, so a rerun never
-duplicates data and the app never reads a half-written site. TICKET_DECISIONS is
-never touched: reviewer decisions survive every rebuild.
+A push replaces the loaded sites' rows in a single transaction, so a rerun never
+duplicates data and the app never reads a half-written site. Snowflake commits any open
+transaction when it runs DDL (CREATE TABLE, including temporary tables and the stage
+`write_pandas` makes), so every frame is first uploaded to a temporary table outside the
+transaction; the transaction itself is only DELETE and INSERT ... SELECT. TICKET_DECISIONS
+is never touched: reviewer decisions survive every rebuild.
 
 Usage:
     python -m solarmon.warehouse push all          # needs SNOWFLAKE_* env vars (below)
@@ -98,7 +101,7 @@ def mart_frames(site_dir: Path) -> dict[str, pd.DataFrame]:
         "TITLE": t["title"], "PRIORITY": t["priority"],
         "BODY": json.dumps({k: t[k] for k in body_keys if k in t}),
         "DRAFTED_BY": t["drafted_by"], "DRAFTED_AT": pd.Timestamp(t["drafted_at"]).tz_localize(None),
-        "RUN_ID": rid,
+        "DRAFT_STATUS": t.get("status", "pending_review"), "RUN_ID": rid,
     } for t in tickets], columns=_TICKET_COLS)
 
     runs = pd.DataFrame([{
@@ -117,7 +120,7 @@ _DAILY_COLS = ["SYSTEM_ID", "DAY", "ACTUAL_KWH", "EXPECTED_KWH", "PI", "BASELINE
 _EVENT_COLS = ["EVENT_ID", "SYSTEM_ID", "KIND", "LABEL", "START_DAY", "END_DAY", "DAYS", "ACTIVE", "SEVERITY",
                "PI_BEFORE", "PI_DURING", "ENERGY_LOST_KWH", "EST_COST_USD", "LOSS_PCT", "EVIDENCE", "RUN_ID"]
 _TICKET_COLS = ["TICKET_ID", "EVENT_ID", "SYSTEM_ID", "KIND", "TITLE", "PRIORITY", "BODY", "DRAFTED_BY",
-                "DRAFTED_AT", "RUN_ID"]
+                "DRAFTED_AT", "DRAFT_STATUS", "RUN_ID"]
 VARIANT_COLS = {"MARTS.EVENTS": ["EVIDENCE"], "MARTS.TICKETS": ["BODY"]}
 
 
@@ -135,47 +138,61 @@ def connect():
     return snowflake.connector.connect(**kw)
 
 
-def replace_rows(conn, table: str, df: pd.DataFrame, where: str = "", params: tuple = ()) -> None:
-    """Delete the rows this load owns, then append df. Caller wraps it in a transaction."""
+def stage(conn, table: str, df: pd.DataFrame, tag: str = "") -> str | None:
+    """Upload df to a temporary table (DDL, so call it before the transaction opens).
+
+    VARIANT columns land as JSON text and are parsed on insert. Returns the temp table's
+    name, or None for an empty frame. `tag` keeps uploads for different sites apart.
+    """
     from snowflake.connector.pandas_tools import write_pandas
-    schema, name = table.split(".")
-    cur = conn.cursor()
-    cur.execute(f"DELETE FROM {DATABASE}.{schema}.{name}" + (f" WHERE {where}" if where else ""), params)
     if df.empty:
+        return None
+    schema, name = table.split(".")
+    tmp = f"{schema}_{name}_LOAD{tag}"
+    write_pandas(conn, df, tmp, database=DATABASE, schema=schema, quote_identifiers=False,
+                 auto_create_table=True, table_type="temporary", overwrite=True, use_logical_type=True)
+    return f"{DATABASE}.{schema}.{tmp}"
+
+
+def replace_rows(cur, table: str, cols: list[str], tmp: str | None, where: str = "",
+                 params: tuple = ()) -> None:
+    """Inside the transaction: delete the rows this load owns, then insert the staged ones."""
+    schema, name = table.split(".")
+    cur.execute(f"DELETE FROM {DATABASE}.{schema}.{name}" + (f" WHERE {where}" if where else ""), params)
+    if tmp is None:
         return
     variant = VARIANT_COLS.get(table, [])
-    if not variant:
-        write_pandas(conn, df, name, database=DATABASE, schema=schema, quote_identifiers=False,
-                     use_logical_type=True)
-        return
-    # VARIANT columns: land as text in a temp table, then PARSE_JSON on insert
-    tmp = f"{name}_LOAD"
-    cur.execute(f"CREATE TEMPORARY TABLE {DATABASE}.{schema}.{tmp} LIKE {DATABASE}.{schema}.{name}")
-    for c in variant:
-        cur.execute(f"ALTER TABLE {DATABASE}.{schema}.{tmp} ALTER COLUMN {c} SET DATA TYPE VARCHAR")
-    write_pandas(conn, df, tmp, database=DATABASE, schema=schema, quote_identifiers=False, use_logical_type=True)
-    cols = ", ".join(f"PARSE_JSON({c})" if c in variant else c for c in df.columns)
-    cur.execute(f"INSERT INTO {DATABASE}.{schema}.{name} ({', '.join(df.columns)}) "
-                f"SELECT {cols} FROM {DATABASE}.{schema}.{tmp}")
-    cur.execute(f"DROP TABLE {DATABASE}.{schema}.{tmp}")
+    select = ", ".join(f"PARSE_JSON({c})" if c in variant else c for c in cols)
+    cur.execute(f"INSERT INTO {DATABASE}.{schema}.{name} ({', '.join(cols)}) SELECT {select} FROM {tmp}")
 
 
 def push(system_ids: list[int]) -> None:
+    """Load the site config and these sites' marts, all or nothing."""
+    loads = [(table, df, "", ()) for table, df in site_frames().items()]
+    for sid in system_ids:
+        loads += [(table, df, "SYSTEM_ID = %s", (sid,))
+                  for table, df in mart_frames(config.DATA_DIR / "processed" / str(sid)).items()]
     conn = connect()
     try:
-        conn.cursor().execute("BEGIN")
-        for table, df in site_frames().items():
-            replace_rows(conn, table, df)
+        # 1. Upload (DDL, auto-commits): one temp table per (table, site)
+        staged = []
+        for i, (table, df, where, params) in enumerate(loads):
+            tmp = stage(conn, table, df, tag=f"_{i}")
+            staged.append((table, list(df.columns), tmp, where, params))
+        # 2. Swap (DML only): delete + insert for every table, one transaction
+        cur = conn.cursor()
+        cur.execute("BEGIN")
+        try:
+            for table, cols, tmp, where, params in staged:
+                replace_rows(cur, table, cols, tmp, where, params)
+            cur.execute("COMMIT")
+        except Exception:
+            cur.execute("ROLLBACK")
+            raise
         for sid in system_ids:
-            for table, df in mart_frames(config.DATA_DIR / "processed" / str(sid)).items():
-                replace_rows(conn, table, df, "SYSTEM_ID = %s", (sid,))
             print(f"  loaded site {sid}")
-        conn.cursor().execute("COMMIT")
-    except Exception:
-        conn.cursor().execute("ROLLBACK")
-        raise
     finally:
-        conn.close()
+        conn.close()  # temporary tables go with the session
 
 
 def export(system_ids: list[int], dest: Path) -> None:

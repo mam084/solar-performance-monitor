@@ -21,7 +21,7 @@ dependencies = [
 [project.optional-dependencies]
 warehouse = ["snowflake-connector-python[pandas]>=3.0"]
 app = ["streamlit>=1.40", "plotly>=5.20", "anthropic>=0.40"]
-dev = ["pytest", "jupyter", "streamlit>=1.40", "plotly>=5.20", "anthropic>=0.40"]
+dev = ["pytest", "jupyter", "fakesnow", "snowflake-connector-python[pandas]>=3.0", "streamlit>=1.40", "plotly>=5.20", "anthropic>=0.40"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

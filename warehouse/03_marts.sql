@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS SOLARMON.MARTS.DAILY_PERFORMANCE (
     ACTUAL_KWH       FLOAT,   -- productive hours (POA > 200 W/m²), the PI basis
     EXPECTED_KWH     FLOAT,
     PI               FLOAT,   -- actual / expected; ~1.0 healthy
-    BASELINE_PI      FLOAT,   -- rolling 75th percentile, flagged days excluded
+    BASELINE_PI      FLOAT,   -- rolling 90-day median, flagged days excluded
     DEV              FLOAT,   -- PI / baseline
     POA_KWH_M2       FLOAT,
     ACTUAL_KWH_DAY   FLOAT,   -- whole day
@@ -59,6 +59,7 @@ CREATE TABLE IF NOT EXISTS SOLARMON.MARTS.TICKETS (
     BODY             VARIANT,  -- summary, evidence, causes, actions, parts, safety notes
     DRAFTED_BY       VARCHAR,  -- template | claude:<model>
     DRAFTED_AT       TIMESTAMP_NTZ,
+    DRAFT_STATUS     VARCHAR,  -- pending_review | historical (ended before the review window)
     RUN_ID           VARCHAR NOT NULL
 );
 
@@ -67,7 +68,7 @@ CREATE TABLE IF NOT EXISTS SOLARMON.MARTS.TICKETS (
 CREATE TABLE IF NOT EXISTS SOLARMON.MARTS.TICKET_DECISIONS (
     DECISION_ID      VARCHAR       DEFAULT UUID_STRING(),
     TICKET_ID        VARCHAR       NOT NULL,
-    STATUS           VARCHAR       NOT NULL,  -- pending_review | approved | rejected
+    STATUS           VARCHAR       NOT NULL,  -- pending_review | approved | rejected | historical
     REVIEWER         VARCHAR       NOT NULL,
     NOTE             VARCHAR,
     EDITS            VARIANT,                 -- fields the reviewer changed
@@ -88,11 +89,11 @@ CREATE TABLE IF NOT EXISTS SOLARMON.MARTS.PIPELINE_RUNS (
     N_EVENTS            INTEGER
 );
 
--- Current state of each ticket: latest decision wins, no decision = pending.
+-- Current state of each ticket: latest decision wins; with none, the draft's own status.
 CREATE OR REPLACE VIEW SOLARMON.MARTS.TICKET_QUEUE AS
 SELECT
     t.*,
-    COALESCE(d.STATUS, 'pending_review') AS STATUS,
+    COALESCE(d.STATUS, t.DRAFT_STATUS, 'pending_review') AS STATUS,
     d.REVIEWER, d.NOTE AS REVIEW_NOTE, d.EDITS, d.DECIDED_AT
 FROM SOLARMON.MARTS.TICKETS t
 LEFT JOIN SOLARMON.MARTS.TICKET_DECISIONS d

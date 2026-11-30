@@ -189,6 +189,7 @@ tests/                   offline tests on synthetic data, plus an app smoke test
   - [x] Streamlit approval queue with edit, reject-with-reason, audit history and export
 - [ ] **Phase 4: Productionize**
   - [x] Snowflake schema (raw → staging → marts) and loader, column-checked against the DDL in tests
+  - [x] Loader run end to end in tests against a local Snowflake emulator ([fakesnow](https://github.com/tekumara/fakesnow)): every table loads, reruns don't duplicate, a failed load rolls back
   - [ ] Snowflake as the live store (run `warehouse/*.sql`, then `solarmon.warehouse push all`)
   - [x] Scheduled data update (GitHub Actions): rebuilds only when NREL's files, the site config or the code change
   - [ ] Durable store for approval decisions
