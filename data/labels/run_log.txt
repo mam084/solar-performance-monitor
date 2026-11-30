@@ -1,0 +1,38 @@
+listing 2107: ok
+listing 4902: ok
+listing 4903: ok
+listing 1430: ok
+listing 1367: ok
+inverter 4902: 126,681 rows, columns ['DoorOpen_Min', 'InvPAC_kW_Avg', 'InvEtot_kWh_Max', 'InvPDC_kW_Avg', 'InvOpStatus_Avg', 'InvMainFault_Max', 'InvDriveFault_Max', 'InvVoltageFault_Max', 'InvGridFault_Max', 'InvTempFault_Max', 'InvSystemFault_Max', 'InvSystemWarn_Max', 'InvPVMStatus_Max', 'DoorOpen_min15']
+inverter 4903: 126,356 rows, columns ['DoorOpen_Min', 'GeneralFaults1_Max', 'GeneralFaults2_Max', 'DPCBFaults_Max', 'HardwareFaults_Max', 'InverterFaults_Max', 'TemperatureFaults_Max', 'Warnings_Max', 'NumActiveFaults_Max', 'InvPDC_kW_Avg', 'InvPAC_kW_Avg', 'InvEtot_kWh_Max', 'DoorOpen_min15']
+STEP prize 2107 FAILED: EmptyDataError: No columns to parse from file
+Traceback (most recent call last):
+  File "/home/runner/work/solar-performance-monitor/solar-performance-monitor/scripts/fetch_labels.py", line 202, in main
+    fn()
+  File "/home/runner/work/solar-performance-monitor/solar-performance-monitor/scripts/fetch_labels.py", line 198, in <lambda>
+    ("inverter 4903", lambda: inverter_logs(4903)), ("prize 2107", lambda: prize_extras(2107, client)),
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/solar-performance-monitor/solar-performance-monitor/scripts/fetch_labels.py", line 123, in prize_extras
+    df = pd.read_csv(local, low_memory=False)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 1876, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 425, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 2731, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/io/parsers/readers.py", line 3016, in _make_engine
+    return mapping[engine](f, **self.options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 107, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/parsers.pyx", line 735, in pandas._libs.parsers.TextReader.__cinit__
+pandas.errors.EmptyDataError: No columns to parse from file
+noaa 2107: ['USC00041948', 'USC00041806', 'US1CACL0001']
+noaa 4902: ['US1MDMG0001', 'US1MDMG0062', 'US1MDMG0063']
+noaa 4903: ['US1MDMG0001', 'US1MDMG0063', 'US1MDMG0062']
+noaa 1430: ['US1COJF0330', 'US1COJF0290', 'USC00054762']
