@@ -141,7 +141,7 @@ Rough size at 1,000 sites: about 35 million rows a year in the 15-minute mart. R
 
 1. **Ingest** new readings per site. Today that's PVDAQ's public archive; in production, the operator's SCADA or monitoring feed. Everything after this step stays the same.
 2. **Preflight** each site: mapping, file clocks, coverage, calibration. A site that fails is held back and flagged, rather than producing a misleading number.
-3. **Build**: expected output, PI, events and draft tickets. Event IDs are built from site, start date and kind, and the warehouse load replaces a site's rows in one transaction, so a rerun never duplicates an event. Still to do: draft tickets only for events not seen before, and carry a decision over when an ongoing event's ID shifts because its start date was revised.
+3. **Build**: expected output, PI, events and draft tickets. Event IDs are built from site, start date and kind, and the warehouse load replaces a site's rows in one transaction, so a rerun never duplicates an event. (Snowflake commits any open transaction when it runs DDL, temporary tables included, so the loader uploads every frame to a temporary table first and keeps the transaction to DELETE and INSERT.) Still to do: draft tickets only for events not seen before, and carry a decision over when an ongoing event's ID shifts because its start date was revised.
 4. **Publish** to the warehouse and the app.
 5. **Review**: dispatchers work the queue by priority, with ongoing issues first.
 6. **Hand off** approved tickets to the work-order system (ServiceNow, Maximo, or whatever the operator uses) through its API. That integration is the only part that should ever create real work.
