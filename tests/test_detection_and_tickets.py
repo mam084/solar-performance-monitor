@@ -272,3 +272,17 @@ def test_real_build_clears_an_earlier_demo_builds_planted_faults(tmp_path):
     meta = pipeline.build(2107, raw=raw, out_dir=tmp_path, verbose=False, use_ml=False)
     assert meta["source"] == "pvdaq"
     assert not (tmp_path / "injected_faults.csv").exists()
+
+
+def test_outage_absorbs_the_partial_day_it_started_on():
+    """An inverter that trips at noon: half a day of output, then nothing. The outage
+    should start on the trip day, not the day after (as NIST's inverter logs show)."""
+    from solarmon.detect import _absorb_partial_days
+    days = pd.date_range("2020-06-01", periods=10, freq="D")
+    flags = pd.Series(["ok", "ok", "low", "outage", "outage", "low", "ok", "low", "low", "low"], index=days)
+    s, e = _absorb_partial_days(flags, days[3], days[4])
+    assert (s, e) == (days[2], days[5])
+    # a low run long enough to be an event of its own stays separate
+    flags[:3] = ["low", "low", "low"]
+    s, e = _absorb_partial_days(flags, days[3], days[4])
+    assert s == days[3]

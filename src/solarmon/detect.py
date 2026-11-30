@@ -135,7 +135,9 @@ def _looks_like_snow(d: pd.DataFrame, s, e) -> tuple[bool, dict]:
     if "tmax" not in d or s.month not in SNOW_MONTHS:
         return False, {}
     cold = d.loc[s - pd.Timedelta(days=2): s, "tmax"].min()
-    zero = d.loc[s:e, "zero_frac"].mean()
+    win = d.loc[s:e]
+    core = win[win["flag"] == "outage"] if "flag" in win and (win["flag"] == "outage").any() else win
+    zero = core["zero_frac"].mean()  # judge the fully-down days, not the partial ones either side
     if pd.isna(cold) or pd.isna(zero):
         return False, {}
     return bool(cold <= SNOW_TMAX_C and zero < SNOW_MAX_ZERO), {"coldest_max_temp_c": _r(cold, 1),
@@ -289,12 +291,39 @@ def detect_events(out: pd.DataFrame, daily: pd.DataFrame, site_id: int,
             n = (e - s).days + 1
             if n < MIN_DAYS[flag]:
                 continue
+            if flag == "outage":
+                s, e = _absorb_partial_days(d["flag"], s, e)
             events.append(_build_event(d, s, e, flag, site_id, last_day, price_usd_kwh))
     events = _merge_fragments(sorted(events, key=lambda ev: ev.start), d, site_id, last_day, price_usd_kwh)
     d["event_kind"] = None
     for ev in events:
         d.loc[ev.start:ev.end, "event_kind"] = ev.kind
     return sorted(events, key=lambda ev: ev.start), d
+
+
+def _absorb_partial_days(flags: pd.Series, s, e, max_days: int = 2):
+    """Extend an outage over the partly-down days either side of it.
+
+    An inverter that trips at noon leaves a half-day of output: a 'low' day too short to
+    be an event of its own, so it was dropped and the outage looked like it started a
+    day late. On real NIST inverter logs, most full outages have such a day on one side.
+    A low run long enough to be its own event (MIN_DAYS['low']) is left alone.
+    """
+    one = pd.Timedelta(days=1)
+
+    def run_len(day, step):
+        n = 0
+        while flags.get(day + n * step) == "low":
+            n += 1
+        return n
+
+    before = run_len(s - one, -one)
+    if 0 < before <= max_days and before < MIN_DAYS["low"]:
+        s = s - before * one
+    after = run_len(e + one, one)
+    if 0 < after <= max_days and after < MIN_DAYS["low"]:
+        e = e + after * one
+    return s, e
 
 
 def _merge_fragments(events: list[Event], d, site_id, last_day, price, max_gap_days: int = 7) -> list[Event]:
