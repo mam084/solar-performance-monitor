@@ -151,6 +151,8 @@ def build(system_id: int, demo: bool = False, reference: slice | None = None,
     _dump(dest / "meta.json", meta)
     if truth is not None:
         truth.to_csv(dest / "injected_faults.csv", index=False)
+    else:  # a real build replacing an earlier demo build: its planted faults don't apply
+        (dest / "injected_faults.csv").unlink(missing_ok=True)
 
     if verbose:
         print(f"[{site.system_id}] {site.name} ({source}): {meta['data_start']} to {meta['data_end']}")

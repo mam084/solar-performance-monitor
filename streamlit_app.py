@@ -35,6 +35,7 @@ STATUS = {"pending_review": ("⏳", "Awaiting review"), "approved": ("✅", "App
 PROCESSED = DATA_DIR / "processed"
 RANGES = {"Last 3 months": 92, "Last year": 366, "Everything": None}
 TERMS = {k for g in GLOSSARY.values() for k in g}
+TOUR_SITE = 2107  # the tour's copy is written around this site
 
 
 # --------------------------------------------------------------------------- data
@@ -208,11 +209,11 @@ TOUR_TITLES = ["Welcome", "Start with the summary", "The quiet loss", "Read the 
 
 def tour_text(step: int) -> str:
     """Tour copy, filled from the live results so it stays true after each data update."""
-    meta, events, _, _ = outputs(2107)
+    meta, events, _, _ = outputs(TOUR_SITE)
     h = meta.get("health") or {}
     years = int(meta["data_end"][:4]) - int(meta["data_start"][:4]) + 1
     costly = max(events, key=lambda e: e["est_cost_usd"]) if events else None
-    others = [outputs(i)[0].get("health", {}).get("chronic_shortfall_pct") for i in have if i != 2107]
+    others = [outputs(i)[0].get("health", {}).get("chronic_shortfall_pct") for i in have if i != TOUR_SITE]
     others = [x for x in others if x is not None]
     peer = (f"The other sites in the **All sites** tab sit at {min(others):.0f}–{max(others):.0f}%, about what "
             "measurement noise alone produces." if others else "")
@@ -249,7 +250,7 @@ def _set_tour(step):
     st.session_state["tour"] = step
     st.session_state["tour_scrolled"] = None
     if step == 0:
-        st.session_state["site_pick"] = 2107
+        st.session_state["site_pick"] = TOUR_SITE
         st.session_state["range_pick"] = "Last year"
         st.session_state.pop("tour_ev_set", None)
 
@@ -295,13 +296,14 @@ with st.sidebar:
                              help="Saved with any ticket you approve or reject.")
     st.session_state["reviewer"] = reviewer
     st.divider()
-    st.button("🧭 Take the 1-minute tour", width="stretch", on_click=_set_tour, args=(0,))
+    if TOUR_SITE in have:
+        st.button("🧭 Take the 1-minute tour", width="stretch", on_click=_set_tour, args=(0,))
     st.caption("The **Help & glossary** tab explains every term, and most labels have a ⓘ you can hover.")
     st.caption("Data: NREL PVDAQ (CC BY 4.0) · "
                "[Source code](https://github.com/mam084/solar-performance-monitor)")
 
 # Widget defaults live in session state (the tour also sets them; Streamlit doesn't allow both)
-st.session_state.setdefault("site_pick", 2107 if 2107 in have else have[0])
+st.session_state.setdefault("site_pick", TOUR_SITE if TOUR_SITE in have else have[0])
 st.session_state.setdefault("range_pick", "Last year")
 if st.session_state["site_pick"] not in have:
     st.session_state["site_pick"] = have[0]
@@ -366,7 +368,7 @@ with tab_fleet:
 # --------------------------------------------------------------------------- site
 
 with tab_site:
-    if st.session_state["tour"] is None and not st.session_state.get("tour_offered"):
+    if st.session_state["tour"] is None and not st.session_state.get("tour_offered") and TOUR_SITE in have:
         with st.container(border=True):
             c = st.columns([5, 1.3, 1])
             c[0].markdown("**New here?** A one-minute tour walks through what this monitor found at a real "
@@ -659,11 +661,16 @@ with tab_tickets:
     b[0].download_button("Download approved tickets", json.dumps(approved, indent=2, default=str),
                          file_name="approved_tickets.json", disabled=not approved, width="stretch",
                          help="A JSON file of approved tickets, ready to load into a work-order system.")
-    if b[1].button("Clear review decisions", width="stretch",
-                   help="Removes approvals and rejections for the site(s) shown. The drafts stay."):
-        for sid in scope:
-            review.reset(site_dir(sid))
-        st.rerun()
+    with b[1].popover("Clear review decisions", width="stretch",
+                      help="Removes approvals and rejections for the site(s) shown. The drafts stay."):
+        n_decided = sum(t["status"] in ("approved", "rejected") for t in tickets)
+        st.markdown(f"This undoes **{n_decided}** approval(s) and rejection(s) for "
+                    + ("all sites" if pick_site == "all" else site_names[pick_site])
+                    + ", and their edit history. It can't be undone.")
+        if st.button("Yes, clear them", type="primary", key="clear_confirm", width="stretch"):
+            for sid in scope:
+                review.reset(site_dir(sid))
+            st.rerun()
 
 # --------------------------------------------------------------------------- help
 

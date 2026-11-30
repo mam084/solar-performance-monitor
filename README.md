@@ -1,5 +1,9 @@
 # Solar Performance Monitor
 
+[![tests](https://github.com/mam084/solar-performance-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/mam084/solar-performance-monitor/actions/workflows/tests.yml)
+[![update-data](https://github.com/mam084/solar-performance-monitor/actions/workflows/update-data.yml/badge.svg)](https://github.com/mam084/solar-performance-monitor/actions/workflows/update-data.yml)
+[![Live app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://solar-performance-monitor.streamlit.app)
+
 Compares each solar site's **actual** output with the output its **weather says it should have produced**, flags underperformance, and has an AI agent draft maintenance tickets for a human to approve.
 
 Built on NREL's public [PVDAQ](https://data.openei.org/submissions/4568) dataset: real production and on-site weather sensor data from PV systems across the US.
@@ -126,7 +130,7 @@ A site that fails preflight keeps its previous outputs; preflight warnings show 
 
 Onboarding a new site is a config change: add its column mapping to `sites.yaml`, push, and the job builds it. Sites without a mapping stay on demo data.
 
-GitHub pauses scheduled workflows in a repo with no commits for 60 days; re-enable it from the Actions tab if that happens.
+A run that finds nothing new doesn't commit (each commit redeploys the app), so the repo stays quiet between real data changes. GitHub pauses scheduled workflows in a repo with no commits for 60 days, so once the repo has been idle for 50 days the job commits its run log to keep the schedule alive.
 
 ## Further reading
 
@@ -156,12 +160,12 @@ src/solarmon/
   ml.py                  ML residual model with a held-out adoption test
   warehouse.py           shapes outputs into the Snowflake tables and loads them
 warehouse/               Snowflake DDL: setup, raw + staging, marts
-.github/workflows/       update-data.yml: scheduled data update
+.github/workflows/       update-data.yml: scheduled data update; tests.yml: tests on every PR and push
 docs/scaling.md          scaling and operations write-up
 streamlit_app.py         fleet overview, site detail, ticket approval queue
 data/processed/          pipeline outputs the app reads (committed, ~1.5 MB per site)
 notebooks/               exploration, one notebook per question
-tests/                   offline tests on synthetic data
+tests/                   offline tests on synthetic data, plus an app smoke test on the committed outputs
 ```
 
 ## Roadmap
