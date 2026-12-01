@@ -276,15 +276,15 @@
     }
   },
   {
-    "id": "1430-2009-10-25-outage",
-    "label": "Full outage",
+    "id": "1430-2009-10-25-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2009-10-25",
     "end": "2009-10-26",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 0.999,
     "pi_during": 0.298,
     "energy_lost_kwh": 2006.9,
@@ -295,7 +295,12 @@
       "daily_pi": {
         "2009-10-25": 0.595,
         "2009-10-26": 0.0
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 40.0,
+      "snow_days_share": 0.5,
+      "fresh_snow_mm": 0.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 40 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
@@ -1128,15 +1133,15 @@
     }
   },
   {
-    "id": "1430-2011-10-26-outage",
-    "label": "Full outage",
+    "id": "1430-2011-10-26-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2011-10-26",
     "end": "2011-10-27",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 1.014,
     "pi_during": 0.202,
     "energy_lost_kwh": 1449.4,
@@ -1147,14 +1152,19 @@
       "daily_pi": {
         "2011-10-26": 0.0,
         "2011-10-27": 0.404
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 184.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 137.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 184 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
-    "id": "1430-2011-11-28-soiling",
-    "label": "Soiling / gradual loss",
+    "id": "1430-2011-11-28-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "soiling",
+    "kind": "snow",
     "start": "2011-11-28",
     "end": "2011-12-05",
     "days": 8,
@@ -1183,20 +1193,24 @@
       "plateau_frac": 0.0,
       "decline_began": "2011-11-27",
       "recovered_to": 1.001,
-      "reason": "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning.",
-      "decline_lead_days": 1
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 204 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "decline_lead_days": 1,
+      "site_level_label": "Soiling / gradual loss",
+      "snow_depth_max_mm": 204.0,
+      "snow_days_share": 0.62,
+      "fresh_snow_mm": 0.0
     }
   },
   {
-    "id": "1430-2012-01-11-outage",
-    "label": "Full outage",
+    "id": "1430-2012-01-11-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2012-01-11",
     "end": "2012-01-12",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 0.986,
     "pi_during": 0.363,
     "energy_lost_kwh": 941.8,
@@ -1207,7 +1221,12 @@
       "daily_pi": {
         "2012-01-11": 0.103,
         "2012-01-12": 0.622
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 114.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 43.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 114 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
@@ -1696,15 +1715,15 @@
     }
   },
   {
-    "id": "1430-2014-01-04-outage",
-    "label": "Full outage",
+    "id": "1430-2014-01-04-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2014-01-04",
     "end": "2014-01-05",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 0.999,
     "pi_during": 0.169,
     "energy_lost_kwh": 998.4,
@@ -1715,7 +1734,12 @@
       "daily_pi": {
         "2014-01-04": 0.036,
         "2014-01-05": 0.303
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 51.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 47.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 51 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
@@ -1780,15 +1804,15 @@
     }
   },
   {
-    "id": "1430-2014-02-07-soiling",
-    "label": "Soiling / gradual loss",
+    "id": "1430-2014-02-07-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "soiling",
+    "kind": "snow",
     "start": "2014-02-07",
     "end": "2014-02-10",
     "days": 4,
     "active": false,
-    "severity": "medium",
+    "severity": "low",
     "pi_before": 1.022,
     "pi_during": 0.961,
     "energy_lost_kwh": 281.6,
@@ -1808,8 +1832,12 @@
       "plateau_frac": 0.0,
       "decline_began": "2014-01-30",
       "recovered_to": 0.998,
-      "reason": "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning.",
-      "decline_lead_days": 8
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 114 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "decline_lead_days": 8,
+      "site_level_label": "Soiling / gradual loss",
+      "snow_depth_max_mm": 114.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 68.0
     }
   },
   {
@@ -1879,15 +1907,15 @@
     }
   },
   {
-    "id": "1430-2014-03-08-partial_outage",
-    "label": "Partial outage",
+    "id": "1430-2014-03-08-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "partial_outage",
+    "kind": "snow",
     "start": "2014-03-08",
     "end": "2014-03-11",
     "days": 4,
     "active": false,
-    "severity": "medium",
+    "severity": "low",
     "pi_before": 1.016,
     "pi_during": 0.947,
     "energy_lost_kwh": 496.4,
@@ -1905,8 +1933,12 @@
       "trend_per_day": 0.0,
       "trend_30d_per_day": 0.006,
       "plateau_frac": 0.0,
-      "reason": "Performance stepped down abruptly and stayed flat, the signature of a share of the array going offline (an inverter, a combiner or a string).",
-      "capacity_offline_pct": 1.473
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 70 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "capacity_offline_pct": 1.473,
+      "site_level_label": "Partial outage",
+      "snow_depth_max_mm": 70.0,
+      "snow_days_share": 0.25,
+      "fresh_snow_mm": 75.0
     }
   },
   {
@@ -2123,15 +2155,15 @@
     }
   },
   {
-    "id": "1430-2014-11-14-partial_outage",
-    "label": "Partial outage",
+    "id": "1430-2014-11-14-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "partial_outage",
+    "kind": "snow",
     "start": "2014-11-14",
     "end": "2014-11-16",
     "days": 3,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 0.989,
     "pi_during": 0.428,
     "energy_lost_kwh": 1812.4,
@@ -2148,8 +2180,12 @@
       "trend_per_day": 0.0,
       "trend_30d_per_day": -0.0135,
       "plateau_frac": 0.0,
-      "reason": "Performance stepped down abruptly and stayed flat, the signature of a share of the array going offline (an inverter, a combiner or a string).",
-      "capacity_offline_pct": 59.326
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 96 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "capacity_offline_pct": 59.326,
+      "site_level_label": "Partial outage",
+      "snow_depth_max_mm": 96.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 43.0
     }
   },
   {
@@ -2267,10 +2303,10 @@
     }
   },
   {
-    "id": "1430-2015-01-04-soiling",
-    "label": "Soiling / gradual loss",
+    "id": "1430-2015-01-04-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "soiling",
+    "kind": "snow",
     "start": "2015-01-04",
     "end": "2015-01-09",
     "days": 6,
@@ -2297,8 +2333,12 @@
       "plateau_frac": 0.0,
       "decline_began": "2015-01-03",
       "recovered_to": 0.88,
-      "reason": "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation).",
-      "decline_lead_days": 1
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 184 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "decline_lead_days": 1,
+      "site_level_label": "Soiling / gradual loss",
+      "snow_depth_max_mm": 184.0,
+      "snow_days_share": 0.5,
+      "fresh_snow_mm": 82.0
     }
   },
   {
@@ -2354,15 +2394,15 @@
     }
   },
   {
-    "id": "1430-2015-02-02-soiling",
-    "label": "Soiling / gradual loss",
+    "id": "1430-2015-02-02-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "soiling",
+    "kind": "snow",
     "start": "2015-02-02",
     "end": "2015-02-05",
     "days": 4,
     "active": false,
-    "severity": "medium",
+    "severity": "low",
     "pi_before": 1.041,
     "pi_during": 0.948,
     "energy_lost_kwh": 606.4,
@@ -2382,8 +2422,12 @@
       "plateau_frac": 0.0,
       "decline_began": "2015-01-30",
       "recovered_to": 1.021,
-      "reason": "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning.",
-      "decline_lead_days": 3
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 38 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "decline_lead_days": 3,
+      "site_level_label": "Soiling / gradual loss",
+      "snow_depth_max_mm": 38.0,
+      "snow_days_share": 0.5,
+      "fresh_snow_mm": 106.0
     }
   },
   {
@@ -2468,15 +2512,15 @@
     }
   },
   {
-    "id": "1430-2015-03-01-soiling",
-    "label": "Soiling / gradual loss",
+    "id": "1430-2015-03-01-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "soiling",
+    "kind": "snow",
     "start": "2015-03-01",
     "end": "2015-03-04",
     "days": 4,
     "active": false,
-    "severity": "medium",
+    "severity": "low",
     "pi_before": 1.06,
     "pi_during": 0.551,
     "energy_lost_kwh": 1060.9,
@@ -2495,8 +2539,12 @@
       "plateau_frac": 0.033,
       "decline_began": "2015-02-25",
       "recovered_to": 0.985,
-      "reason": "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning.",
-      "decline_lead_days": 4
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 152 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts.",
+      "decline_lead_days": 4,
+      "site_level_label": "Soiling / gradual loss",
+      "snow_depth_max_mm": 152.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 67.0
     }
   },
   {
@@ -2613,15 +2661,15 @@
     }
   },
   {
-    "id": "1430-2015-11-27-outage",
-    "label": "Full outage",
+    "id": "1430-2015-11-27-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2015-11-27",
     "end": "2015-12-02",
     "days": 6,
     "active": false,
-    "severity": "high",
+    "severity": "medium",
     "pi_before": 0.991,
     "pi_during": 0.063,
     "energy_lost_kwh": 2601.4,
@@ -2636,7 +2684,12 @@
         "2015-11-30": 0.127,
         "2015-12-01": 0.57,
         "2015-12-02": 0.916
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 159.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 158.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 159 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
@@ -2730,15 +2783,15 @@
     }
   },
   {
-    "id": "1430-2016-01-08-outage",
-    "label": "Full outage",
+    "id": "1430-2016-01-08-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2016-01-08",
     "end": "2016-01-09",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 0.985,
     "pi_during": 0.272,
     "energy_lost_kwh": 946.3,
@@ -2749,19 +2802,24 @@
       "daily_pi": {
         "2016-01-08": 0.008,
         "2016-01-09": 0.537
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 89.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 58.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 89 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
-    "id": "1430-2016-01-31-outage",
-    "label": "Full outage",
+    "id": "1430-2016-01-31-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2016-01-31",
     "end": "2016-02-01",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 1.016,
     "pi_during": 0.459,
     "energy_lost_kwh": 455.2,
@@ -2772,7 +2830,12 @@
       "daily_pi": {
         "2016-01-31": 0.918,
         "2016-02-01": 0.0
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 82.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 68.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 82 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
@@ -3027,15 +3090,15 @@
     }
   },
   {
-    "id": "1430-2016-12-17-outage",
-    "label": "Full outage",
+    "id": "1430-2016-12-17-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2016-12-17",
     "end": "2016-12-18",
     "days": 2,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 1.053,
     "pi_during": 0.402,
     "energy_lost_kwh": 1084.7,
@@ -3046,19 +3109,24 @@
       "daily_pi": {
         "2016-12-17": 0.0,
         "2016-12-18": 0.803
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 235.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 238.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 235 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {
-    "id": "1430-2017-01-05-outage",
-    "label": "Full outage",
+    "id": "1430-2017-01-05-snow",
+    "label": "Snow cover",
     "site_id": 1430,
-    "kind": "outage",
+    "kind": "snow",
     "start": "2017-01-05",
     "end": "2017-01-07",
     "days": 3,
     "active": false,
-    "severity": "high",
+    "severity": "low",
     "pi_before": 1.035,
     "pi_during": 0.299,
     "energy_lost_kwh": 2180.3,
@@ -3070,7 +3138,12 @@
         "2017-01-05": 0.0,
         "2017-01-06": 0.299,
         "2017-01-07": 0.504
-      }
+      },
+      "site_level_label": "Full outage",
+      "snow_depth_max_mm": 152.0,
+      "snow_days_share": 1.0,
+      "fresh_snow_mm": 150.0,
+      "reason": "Nearby NOAA weather stations recorded snow on the ground (up to 152 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     }
   },
   {

@@ -12,7 +12,7 @@
     "azimuth": 180
   },
   "source": "pvdaq",
-  "built_at": "2026-12-01T00:01:13Z",
+  "built_at": "2026-12-01T09:44:38Z",
   "data_start": "2018-01-17",
   "data_end": "2025-12-31",
   "calibration_scale": 0.8226,
@@ -28,7 +28,7 @@
   ],
   "nrmse_healthy_pct": 9.82,
   "price_usd_kwh": 0.12,
-  "n_events": 40,
+  "n_events": 295,
   "ticket_window_days": 45,
   "ml": {
     "adopted": true,
@@ -57,11 +57,23 @@
       "2025": 4.0
     }
   },
+  "inverters": {
+    "count": 24,
+    "meter_vs_inverters_normal": 0.982,
+    "meter_low_days": 295,
+    "inverter_capacity_down_on_ok_days_pct": 2.9,
+    "days_with_an_inverter_down": 1064
+  },
+  "weather": {
+    "source": "NOAA GHCN-Daily",
+    "days": 3287,
+    "stations": 3
+  },
   "preflight": [
     {
       "name": "raw files",
       "status": "PASS",
-      "detail": "9 files, 39 MB",
+      "detail": "12 files, 655 MB",
       "fix": ""
     },
     {

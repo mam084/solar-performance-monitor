@@ -12,7 +12,7 @@
     "azimuth": 180
   },
   "source": "pvdaq",
-  "built_at": "2026-12-01T00:01:04Z",
+  "built_at": "2026-12-01T09:44:22Z",
   "data_start": "2009-02-13",
   "data_end": "2017-11-21",
   "calibration_scale": 0.9435,
@@ -57,6 +57,11 @@
       "2016": 2.3,
       "2017": 4.9
     }
+  },
+  "weather": {
+    "source": "NOAA GHCN-Daily",
+    "days": 3653,
+    "stations": 3
   },
   "preflight": [
     {
