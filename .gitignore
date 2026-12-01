@@ -6,6 +6,9 @@ data/*
 # ...except the small processed outputs the app reads (rebuilt by `solarmon.pipeline`)
 !data/processed/
 !data/processed/**
+# ...and the independent evidence the detector is scored against (scripts/fetch_labels.py)
+!data/labels/
+!data/labels/**
 # Reviewer decisions from a local run of the app
 data/processed/**/decisions.json
 

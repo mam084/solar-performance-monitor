@@ -12,7 +12,7 @@ Built on NREL's public [PVDAQ](https://data.openei.org/submissions/4568) dataset
 
 | Site | Data | Model error, full-health days | Chronic shortfall | Events | Notes |
 |---|---|---|---|---|---|
-| 2107 Farm Solar Array, CA (fixed) | 2018–2025 | 4.5% (ML adopted) | 6.8%, ~108 MWh/yr | 40 | sensor dropouts; 107-day partial outage in 2025 |
+| 2107 Farm Solar Array, CA (fixed) | 2018–2025 | 4.5% (ML adopted) | 6.8%, ~108 MWh/yr | 40 | sensor dropouts; 107-day shortfall in 2025 that inverter data traces to the meter |
 | 4902 NIST Ground, MD (fixed) | 2014–2018 | 3.3% (ML adopted) | 2.5% | 31 | 8 snow events; logger on standard time |
 | 4903 NIST Roof, MD (fixed) | 2014–2018 | 2.7% | 2.1% | 20 | 9 snow events |
 | 1430 NREL Mesa, CO (tracker) | 2009–2017 | 4.4% (ML adopted) | 3.0% | 112 | 41 snow events; one of two inverters metered |
@@ -22,6 +22,7 @@ Built on NREL's public [PVDAQ](https://data.openei.org/submissions/4568) dataset
 - **Real data:** four sites, 2008–2025. See the table above and [what the real data taught us](docs/scaling.md#what-the-real-data-taught-us)
 - **Demo fleet:** 2.6–2.9% nRMSE on healthy days. Backtest over 300 simulated site-years (5 sites × 30 weather seeds × 2 years): **477 of 480** injected faults found, **474** labelled correctly, **4** false alarms. Abrupt faults are flagged the day they start; soiling about 5 weeks in, with the start of the slide traced back
 - Recognises seven fault types, including tracker stalls on the single-axis site
+- **Scored on real evidence it never sees** ([details](docs/real_data_validation.md)): found all 11 inverter-logged fault episodes at the NIST sites; NOAA confirms snow for all 61 snow events. 2107's 24 per-inverter meters show dead inverters explain about half its everyday shortfall, and that several "outages" there were the revenue meter, not the plant
 - Drafts a maintenance ticket per event (template offline, Claude with an API key). Recent and ongoing events go to the review queue; older ones are filed under History. Every approve / edit / reject is logged with who did it
 
 ## Why this problem
@@ -135,6 +136,7 @@ A run that finds nothing new doesn't commit (each commit redeploys the app), so 
 ## Further reading
 
 - [`docs/scaling.md`](docs/scaling.md): approach, results, and how this runs daily across a full fleet
+- [`docs/real_data_validation.md`](docs/real_data_validation.md): the detector scored against inverter fault logs, per-inverter power and NOAA weather
 - [`warehouse/`](warehouse/): Snowflake schema (raw → staging → marts) that `python -m solarmon.warehouse push` loads
 - [`.github/workflows/update-data.yml`](.github/workflows/update-data.yml): the scheduled data update (see [Keeping the data current](#keeping-the-data-current))
 
@@ -162,6 +164,8 @@ src/solarmon/
 warehouse/               Snowflake DDL: setup, raw + staging, marts
 .github/workflows/       update-data.yml: scheduled data update; tests.yml: tests on every PR and push
 docs/scaling.md          scaling and operations write-up
+docs/real_data_validation.md  detector scored against independent real-world evidence
+scripts/                 fetch_labels.py (gather that evidence) and score_real.py (score against it)
 streamlit_app.py         fleet overview, site detail, ticket approval queue
 data/processed/          pipeline outputs the app reads (committed, ~1.5 MB per site)
 notebooks/               exploration, one notebook per question
@@ -180,7 +184,8 @@ tests/                   offline tests on synthetic data, plus an app smoke test
 - [ ] **Phase 2: Fleet + detection**
   - [x] Underperformance detection and event classification, backtested on injected faults (477/480 found over 300 site-years)
   - [x] Demo histories for all 5 sites, including single-axis tracker physics
-  - [ ] Backtest on real, logged events at site 2107
+  - [x] Scored on real evidence: NIST inverter fault logs, 2107's per-inverter power, NOAA snow and rain ([`docs/real_data_validation.md`](docs/real_data_validation.md))
+  - [ ] Inverter-level detection and a meter-vs-inverters check where per-inverter data exists; snow from a weather feed
   - [x] 4 of 5 sites on real data (1367's irradiance channel is unusable)
   - [x] ML residual model (gradient boosting), adopted per site only if it beats physics on held-out data
   - [x] Column reports for unmapped sites written by the update job (`data/processed/<id>/inspect.md`)
