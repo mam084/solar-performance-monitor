@@ -1,7 +1,7 @@
 """Backtest the detector on many simulated site-histories with known injected faults.
 
 Each seed draws different weather (clouds, temperature) and model error; the faults
-are the same seven every time. Reports detection rate, labelling accuracy, detection
+are the same every time (nine at 2107, which also gets an inverter outage and a meter fault). Reports detection rate, labelling accuracy, detection
 delay and false alarms per fault type.
 
 Usage:
@@ -18,7 +18,8 @@ import pandas as pd
 
 from .config import get_site
 from .demo import make_demo
-from .detect import backtest, detect_events, false_alarms
+from .detect import DEFAULT_PRICE_USD_KWH, backtest, detect_events, false_alarms
+from .inverters import analyse
 from .expected import model_site
 from .metrics import daily_performance
 
@@ -28,9 +29,11 @@ def run(system_id: int = 2107, seeds: int = 30) -> tuple[pd.DataFrame, list]:
     rows, alarms = [], []
     for seed in range(1, seeds + 1):
         df, faults = make_demo(site, seed=seed)
+        inverters = df.attrs.pop("inverters", None)
         out = model_site(df, site)
-        events, _ = detect_events(out, daily_performance(out), site.system_id,
+        events, d = detect_events(out, daily_performance(out), site.system_id,
                                   single_axis=site.mount == "single_axis")
+        events, _, _ = analyse(out, inverters, d, events, site.system_id, DEFAULT_PRICE_USD_KWH)
         truth = pd.DataFrame([f.__dict__ for f in faults])
         bt = backtest(events, truth)
         bt["seed"] = seed

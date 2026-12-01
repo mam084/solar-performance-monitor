@@ -67,15 +67,36 @@ An inverter is "down" on a day when its 10:00–14:00 average output is under 10
 
 **Several "outages" are the meter, not the plant.** The revenue meter normally reads 98.4% of the inverters' combined output. 8 of the 18 outage-type events have it reading under 90% of the inverters' total. In 4 "full outages" (2019-02-22, 2020-01-09, 2020-01-18, 2023-03-18), the meter read zero while the inverters were exporting. They can't export without a live grid, so those are meter or data dropouts. The headline **107-day partial outage in 2025** is the same: the inverters ran at 107% of expected throughout, and the meter recorded 18% less than they produced. That points to a metering fault (a failed current transformer on one phase, say) or a loss between the inverters and the meter, not lost generation at the panels. A technician sent to the inverters would have found nothing.
 
-## What this changes
+## What this changed
 
-Done:
-- Outages include their partial first and last days (above).
+### 1. Outages include their partial first and last days
 
-Worth building next:
-1. **Inverter-level detection where the data exists** (2107, and the NIST inverter power). Comparing each inverter with its peers catches a single dead inverter (4% at 2107) that the site-level model can't separate from noise. That's most of the 1–5-down days above.
-2. **A meter check.** Where inverter totals exist, a meter that disagrees with them should raise a "metering fault" ticket aimed at the meter, not a partial outage aimed at the inverters.
-3. **Snow from a weather feed.** Using nearby snow depth (NOAA, or a commercial weather API in production) when labelling a cold-weather outage would fix most of 1430's mislabels.
+See above. 4902 went from 4 of 5 logged fault episodes to 5 of 5.
+
+### 2. Inverter-level detection ([`solarmon/inverters.py`](../src/solarmon/inverters.py))
+
+Where each inverter is logged, the pipeline compares every inverter with the median of its peers on the same sunny hours. One under 10% of its peers for 3+ days (gaps under a week bridged) is an **inverter outage**, ticketed with its number. Comparing inverters with each other cancels the weather and the model error, so a single dead inverter (about 4% of 2107) shows up even though the site total can't separate it from noise. When a site-level dip is just those ticketed inverters showing through, it isn't ticketed twice.
+
+At 2107 this found **138 inverter outages** over eight years. Days with an inverter down now fall inside a detected event 88% of the time with 1–2 down (was 12%) and 93% with 3–5 down (was 19%). Those recall numbers aren't independent: the check and the score use the same inverter readings. The independent part is the simulated backtest, where all 60 planted inverter outages were found and named correctly. The app shows a heatmap of every inverter by day.
+
+### 3. The meter check
+
+The meter normally reads a steady share of the inverters' total: 98.2% at 2107, 99.1% at 4902 and 102.2% at 4903, measured interval by interval on matched readings. When it reads more than 10% under that, the two disagree, and the physics model decides which one moved: it's a **metering fault** only if the meter fell at least 5% below its own usual level and at least twice as far as the inverters did.
+
+- **2107: 23 metering faults.** That includes the 107-day 2025 stretch, the four "full outages" where the meter read zero while the inverters exported, and 11 stretches where the meter read 11–23% under its usual share of the inverters' output. Those 11 were too small for the site-level detector (2107 alerts at about a 20% loss), so they were invisible before. Each ticket gives both shifts, for example "the meter read 77% of its usual level and the inverters 99% of theirs".
+- **The tiebreak mattered.** On 44 days the meter and inverters disagreed but the meter matched the model and the inverters read high. That's an inverter data quirk, so it's counted in `meta.json` but not ticketed. Without the tiebreak, one 87-day stretch in 2020 would have sent someone to replace a working meter.
+- **NIST: zero.** Both meters stayed within 3% of their usual share on every day, so the check added no false alarms there.
+
+### 4. Snow from NOAA ([`solarmon/weather.py`](../src/solarmon/weather.py))
+
+The update job pulls daily snow depth and snowfall from the three nearest GHCN-Daily stations. An outage, partial outage or soiling event with 25 mm or more of snow on the ground for at least half its days, or fresh snowfall just before it began, is labelled snow, and the ticket keeps what it looked like from the power data alone.
+
+| Site | Before | After |
+|---|---|---|
+| 1430 outages/partial outages with snow on the ground | 11 | 1 |
+| 1430 "soiling" events | 16 | 11 (7 have some nearby snow, but on fewer than half their days, so they're left alone) |
+| 1430 snow events NOAA confirms | 44 of 44 | 60 of 60 |
+| NIST outages relabelled | n/a | 0: the inverter fault logs say they were real, and the rule left every one alone |
 
 ## Limits
 

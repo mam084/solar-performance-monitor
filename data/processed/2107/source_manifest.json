@@ -1,10 +1,25 @@
 {
-  "fingerprint": "fad2dbab61e261c6",
-  "code": "0b2334f681c54e01",
-  "built_at": "2026-12-01T00:01:13Z",
-  "files": 10,
-  "total_mb": 39.1,
+  "fingerprint": "9ec0e40e50f35a9b",
+  "code": "fd2fc70f6a0838e6",
+  "built_at": "2026-12-01T10:07:42Z",
+  "files": 13,
+  "total_mb": 654.7,
   "listing": [
+    {
+      "key": "pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data.csv",
+      "size": 438569900,
+      "etag": "9ab2c1657848b5ab88b892c0e188546d-27"
+    },
+    {
+      "key": "pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data_2024.csv",
+      "size": 63287121,
+      "etag": "d07dfc416e0ce05c98b7c31344e65272-8"
+    },
+    {
+      "key": "pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_electrical_data_2025.csv",
+      "size": 113744640,
+      "etag": "2129b99d36a27496073833a7d527fc7c-14"
+    },
     {
       "key": "pvdaq/2023-solar-data-prize/2107_OEDI/data/2107_environment_15m_data_2025.csv",
       "size": 2521011,

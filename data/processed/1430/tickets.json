@@ -25,7 +25,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -57,7 +57,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -89,7 +89,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -121,7 +121,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -156,7 +156,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -190,7 +190,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -222,7 +222,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -256,7 +256,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -288,7 +288,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -322,39 +322,40 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2009-10-25-outage",
-    "event_id": "1430-2009-10-25-outage",
+    "ticket_id": "T-1430-2009-10-25-snow",
+    "event_id": "1430-2009-10-25-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2009-10-25 to 2009-10-26)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2009-10-25 to 2009-10-26. Estimated cost so far: $241.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2009-10-25 to 2009-10-26)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2009-10-25 to 2009-10-26. Estimated cost so far: $241.",
     "evidence": [
       "The site produced 100% of its expected output in the two weeks before, and 30% during this problem (100% = producing what the weather allows).",
-      "About 2,007 kWh lost (91% of what was expected over these days), worth roughly $241 at $0.12/kWh."
+      "About 2,007 kWh lost (91% of what was expected over these days), worth roughly $241 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 4 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 40 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -386,7 +387,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -419,7 +420,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -451,7 +452,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -483,7 +484,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -515,7 +516,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -548,7 +549,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -582,7 +583,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -616,7 +617,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -649,7 +650,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -681,7 +682,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -713,7 +714,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -745,7 +746,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -777,7 +778,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -809,7 +810,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -844,7 +845,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -876,7 +877,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -911,7 +912,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -945,7 +946,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -977,7 +978,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1010,7 +1011,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1043,7 +1044,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1075,7 +1076,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1107,7 +1108,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1140,7 +1141,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1172,7 +1173,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1207,7 +1208,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1242,105 +1243,108 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2011-10-26-outage",
-    "event_id": "1430-2011-10-26-outage",
+    "ticket_id": "T-1430-2011-10-26-snow",
+    "event_id": "1430-2011-10-26-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2011-10-26 to 2011-10-27)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2011-10-26 to 2011-10-27. Estimated cost so far: $174.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2011-10-26 to 2011-10-27)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2011-10-26 to 2011-10-27. Estimated cost so far: $174.",
     "evidence": [
       "The site produced 101% of its expected output in the two weeks before, and 20% during this problem (100% = producing what the weather allows).",
-      "About 1,449 kWh lost (65% of what was expected over these days), worth roughly $174 at $0.12/kWh."
+      "About 1,449 kWh lost (65% of what was expected over these days), worth roughly $174 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 18 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 184 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2011-11-28-soiling",
-    "event_id": "1430-2011-11-28-soiling",
+    "ticket_id": "T-1430-2011-11-28-snow",
+    "event_id": "1430-2011-11-28-snow",
     "site_id": 1430,
-    "kind": "soiling",
-    "title": "NREL Mesa 1-axis: soiling / gradual loss (2011-11-28 to 2011-12-05)",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2011-11-28 to 2011-12-05)",
     "priority": "P3",
-    "summary": "Soiling / gradual loss detected at NREL Mesa 1-axis (Golden, CO) over 8 day(s), 2011-11-28 to 2011-12-05. Estimated cost so far: $93.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 8 day(s), 2011-11-28 to 2011-12-05. Estimated cost so far: $93.",
     "evidence": [
       "The site produced 101% of its expected output in the two weeks before, and 96% during this problem (100% = producing what the weather allows).",
       "About 777 kWh lost (12% of what was expected over these days), worth roughly $93 at $0.12/kWh.",
       "The slide seems to have started around 2011-11-27, 1 days before it was big enough to raise an alert.",
       "In the week after, output recovered to 100% of the site's normal level.",
-      "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning."
+      "Nearby NOAA weather stations recorded up to 20 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: soiling / gradual loss.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 204 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Dust or pollen build-up during a dry spell",
-      "Bird droppings",
-      "Gradual module degradation"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Visually inspect a sample of modules and photograph the soiling",
-      "Compare against the decline start date and the last rain or wash",
-      "Schedule a wash if the recoverable energy outweighs the cleaning cost; check the rain forecast first",
-      "After cleaning, confirm the performance index returns to its baseline"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Wash crew / water truck (deionised water)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2012-01-11-outage",
-    "event_id": "1430-2012-01-11-outage",
+    "ticket_id": "T-1430-2012-01-11-snow",
+    "event_id": "1430-2012-01-11-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2012-01-11 to 2012-01-12)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2012-01-11 to 2012-01-12. Estimated cost so far: $113.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2012-01-11 to 2012-01-12)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2012-01-11 to 2012-01-12. Estimated cost so far: $113.",
     "evidence": [
       "The site produced 99% of its expected output in the two weeks before, and 36% during this problem (100% = producing what the weather allows).",
-      "About 942 kWh lost (55% of what was expected over these days), worth roughly $113 at $0.12/kWh."
+      "About 942 kWh lost (55% of what was expected over these days), worth roughly $113 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 11 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 114 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1372,7 +1376,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1407,7 +1411,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1439,7 +1443,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1471,7 +1475,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1500,7 +1504,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1533,7 +1537,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1565,7 +1569,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1599,7 +1603,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1633,7 +1637,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1666,7 +1670,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1699,7 +1703,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1733,7 +1737,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1762,7 +1766,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1794,7 +1798,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1827,7 +1831,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1859,7 +1863,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1892,39 +1896,40 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2014-01-04-outage",
-    "event_id": "1430-2014-01-04-outage",
+    "ticket_id": "T-1430-2014-01-04-snow",
+    "event_id": "1430-2014-01-04-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2014-01-04 to 2014-01-05)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2014-01-04 to 2014-01-05. Estimated cost so far: $120.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2014-01-04 to 2014-01-05)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2014-01-04 to 2014-01-05. Estimated cost so far: $120.",
     "evidence": [
       "The site produced 100% of its expected output in the two weeks before, and 17% during this problem (100% = producing what the weather allows).",
-      "About 998 kWh lost (77% of what was expected over these days), worth roughly $120 at $0.12/kWh."
+      "About 998 kWh lost (77% of what was expected over these days), worth roughly $120 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 5 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 51 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1957,7 +1962,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -1989,41 +1994,42 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2014-02-07-soiling",
-    "event_id": "1430-2014-02-07-soiling",
+    "ticket_id": "T-1430-2014-02-07-snow",
+    "event_id": "1430-2014-02-07-snow",
     "site_id": 1430,
-    "kind": "soiling",
-    "title": "NREL Mesa 1-axis: soiling / gradual loss (2014-02-07 to 2014-02-10)",
-    "priority": "P3",
-    "summary": "Soiling / gradual loss detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2014-02-07 to 2014-02-10. Estimated cost so far: $34.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2014-02-07 to 2014-02-10)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2014-02-07 to 2014-02-10. Estimated cost so far: $34.",
     "evidence": [
       "The site produced 102% of its expected output in the two weeks before, and 96% during this problem (100% = producing what the weather allows).",
       "About 282 kWh lost (6% of what was expected over these days), worth roughly $34 at $0.12/kWh.",
       "The slide seems to have started around 2014-01-30, 8 days before it was big enough to raise an alert.",
       "In the week after, output recovered to 100% of the site's normal level.",
-      "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning."
+      "Nearby NOAA weather stations recorded up to 11 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: soiling / gradual loss.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 114 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Dust or pollen build-up during a dry spell",
-      "Bird droppings",
-      "Gradual module degradation"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Visually inspect a sample of modules and photograph the soiling",
-      "Compare against the decline start date and the last rain or wash",
-      "Schedule a wash if the recoverable energy outweighs the cleaning cost; check the rain forecast first",
-      "After cleaning, confirm the performance index returns to its baseline"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Wash crew / water truck (deionised water)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2058,7 +2064,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2091,42 +2097,41 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2014-03-08-partial_outage",
-    "event_id": "1430-2014-03-08-partial_outage",
+    "ticket_id": "T-1430-2014-03-08-snow",
+    "event_id": "1430-2014-03-08-snow",
     "site_id": 1430,
-    "kind": "partial_outage",
-    "title": "NREL Mesa 1-axis: partial outage (2014-03-08 to 2014-03-11)",
-    "priority": "P3",
-    "summary": "Partial outage detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2014-03-08 to 2014-03-11. Estimated cost so far: $60.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2014-03-08 to 2014-03-11)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2014-03-08 to 2014-03-11. Estimated cost so far: $60.",
     "evidence": [
       "The site produced 102% of its expected output in the two weeks before, and 95% during this problem (100% = producing what the weather allows).",
       "About 496 kWh lost (8% of what was expected over these days), worth roughly $60 at $0.12/kWh.",
       "The size of the drop suggests roughly 1% of the array went offline.",
-      "Performance stepped down abruptly and stayed flat, the signature of a share of the array going offline (an inverter, a combiner or a string)."
+      "Nearby NOAA weather stations recorded up to 7 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: partial outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 70 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "One inverter or inverter module offline",
-      "Blown combiner fuse / open string",
-      "Tripped DC disconnect in one block"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Compare inverter- and combiner-level currents to locate the offline section",
-      "Pull inverter fault logs for the start date",
-      "Inspect combiner-box fuses and string connectors in the affected block",
-      "Run IV-curve traces on suspect strings; replace failed fuses or components"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Combiner fuses (matching rating)",
-      "IV-curve tracer",
-      "MC4 connectors"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2158,7 +2163,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2190,7 +2195,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2225,7 +2230,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2260,7 +2265,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2294,7 +2299,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2328,7 +2333,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2360,42 +2365,41 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2014-11-14-partial_outage",
-    "event_id": "1430-2014-11-14-partial_outage",
+    "ticket_id": "T-1430-2014-11-14-snow",
+    "event_id": "1430-2014-11-14-snow",
     "site_id": 1430,
-    "kind": "partial_outage",
-    "title": "NREL Mesa 1-axis: partial outage (2014-11-14 to 2014-11-16)",
-    "priority": "P2",
-    "summary": "Partial outage detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2014-11-14 to 2014-11-16. Estimated cost so far: $217.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2014-11-14 to 2014-11-16)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2014-11-14 to 2014-11-16. Estimated cost so far: $217.",
     "evidence": [
       "The site produced 99% of its expected output in the two weeks before, and 43% during this problem (100% = producing what the weather allows).",
       "About 1,812 kWh lost (58% of what was expected over these days), worth roughly $217 at $0.12/kWh.",
       "The size of the drop suggests roughly 59% of the array went offline.",
-      "Performance stepped down abruptly and stayed flat, the signature of a share of the array going offline (an inverter, a combiner or a string)."
+      "Nearby NOAA weather stations recorded up to 10 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: partial outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 96 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "One inverter or inverter module offline",
-      "Blown combiner fuse / open string",
-      "Tripped DC disconnect in one block"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Compare inverter- and combiner-level currents to locate the offline section",
-      "Pull inverter fault logs for the start date",
-      "Inspect combiner-box fuses and string connectors in the affected block",
-      "Run IV-curve traces on suspect strings; replace failed fuses or components"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Combiner fuses (matching rating)",
-      "IV-curve tracer",
-      "MC4 connectors"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2430,7 +2434,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2462,7 +2466,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2494,7 +2498,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2527,41 +2531,42 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2015-01-04-soiling",
-    "event_id": "1430-2015-01-04-soiling",
+    "ticket_id": "T-1430-2015-01-04-snow",
+    "event_id": "1430-2015-01-04-snow",
     "site_id": 1430,
-    "kind": "soiling",
-    "title": "NREL Mesa 1-axis: soiling / gradual loss (2015-01-04 to 2015-01-09)",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2015-01-04 to 2015-01-09)",
     "priority": "P3",
-    "summary": "Soiling / gradual loss detected at NREL Mesa 1-axis (Golden, CO) over 6 day(s), 2015-01-04 to 2015-01-09. Estimated cost so far: $96.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 6 day(s), 2015-01-04 to 2015-01-09. Estimated cost so far: $96.",
     "evidence": [
       "The site produced 100% of its expected output in the two weeks before, and 80% during this problem (100% = producing what the weather allows).",
       "About 803 kWh lost (19% of what was expected over these days), worth roughly $96 at $0.12/kWh.",
       "The slide seems to have started around 2015-01-03, 1 days before it was big enough to raise an alert.",
       "In the week after, output recovered to 88% of the site's normal level.",
-      "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation)."
+      "Nearby NOAA weather stations recorded up to 18 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: soiling / gradual loss.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 184 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Dust or pollen build-up during a dry spell",
-      "Bird droppings",
-      "Gradual module degradation"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Visually inspect a sample of modules and photograph the soiling",
-      "Compare against the decline start date and the last rain or wash",
-      "Schedule a wash if the recoverable energy outweighs the cleaning cost; check the rain forecast first",
-      "After cleaning, confirm the performance index returns to its baseline"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Wash crew / water truck (deionised water)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2593,7 +2598,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2625,41 +2630,42 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2015-02-02-soiling",
-    "event_id": "1430-2015-02-02-soiling",
+    "ticket_id": "T-1430-2015-02-02-snow",
+    "event_id": "1430-2015-02-02-snow",
     "site_id": 1430,
-    "kind": "soiling",
-    "title": "NREL Mesa 1-axis: soiling / gradual loss (2015-02-02 to 2015-02-05)",
-    "priority": "P3",
-    "summary": "Soiling / gradual loss detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2015-02-02 to 2015-02-05. Estimated cost so far: $73.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2015-02-02 to 2015-02-05)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2015-02-02 to 2015-02-05. Estimated cost so far: $73.",
     "evidence": [
       "The site produced 104% of its expected output in the two weeks before, and 95% during this problem (100% = producing what the weather allows).",
       "About 606 kWh lost (12% of what was expected over these days), worth roughly $73 at $0.12/kWh.",
       "The slide seems to have started around 2015-01-30, 3 days before it was big enough to raise an alert.",
       "In the week after, output recovered to 102% of the site's normal level.",
-      "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning."
+      "Nearby NOAA weather stations recorded up to 4 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: soiling / gradual loss.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 38 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Dust or pollen build-up during a dry spell",
-      "Bird droppings",
-      "Gradual module degradation"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Visually inspect a sample of modules and photograph the soiling",
-      "Compare against the decline start date and the last rain or wash",
-      "Schedule a wash if the recoverable energy outweighs the cleaning cost; check the rain forecast first",
-      "After cleaning, confirm the performance index returns to its baseline"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Wash crew / water truck (deionised water)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2691,7 +2697,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2723,7 +2729,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2755,41 +2761,42 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2015-03-01-soiling",
-    "event_id": "1430-2015-03-01-soiling",
+    "ticket_id": "T-1430-2015-03-01-snow",
+    "event_id": "1430-2015-03-01-snow",
     "site_id": 1430,
-    "kind": "soiling",
-    "title": "NREL Mesa 1-axis: soiling / gradual loss (2015-03-01 to 2015-03-04)",
-    "priority": "P3",
-    "summary": "Soiling / gradual loss detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2015-03-01 to 2015-03-04. Estimated cost so far: $127.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2015-03-01 to 2015-03-04)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2015-03-01 to 2015-03-04. Estimated cost so far: $127.",
     "evidence": [
       "The site produced 106% of its expected output in the two weeks before, and 55% during this problem (100% = producing what the weather allows).",
       "About 1,061 kWh lost (25% of what was expected over these days), worth roughly $127 at $0.12/kWh.",
       "The slide seems to have started around 2015-02-25, 4 days before it was big enough to raise an alert.",
       "In the week after, output recovered to 98% of the site's normal level.",
-      "A slow, steady slide in performance with no sudden step, the signature of dust or pollen build-up (or gradual degradation), followed by a sharp recovery consistent with rain or cleaning."
+      "Nearby NOAA weather stations recorded up to 15 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: soiling / gradual loss.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 152 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Dust or pollen build-up during a dry spell",
-      "Bird droppings",
-      "Gradual module degradation"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Visually inspect a sample of modules and photograph the soiling",
-      "Compare against the decline start date and the last rain or wash",
-      "Schedule a wash if the recoverable energy outweighs the cleaning cost; check the rain forecast first",
-      "After cleaning, confirm the performance index returns to its baseline"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Wash crew / water truck (deionised water)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2823,7 +2830,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2858,7 +2865,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2892,7 +2899,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2927,39 +2934,40 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2015-11-27-outage",
-    "event_id": "1430-2015-11-27-outage",
+    "ticket_id": "T-1430-2015-11-27-snow",
+    "event_id": "1430-2015-11-27-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2015-11-27 to 2015-12-02)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 6 day(s), 2015-11-27 to 2015-12-02. Estimated cost so far: $312.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2015-11-27 to 2015-12-02)",
+    "priority": "P3",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 6 day(s), 2015-11-27 to 2015-12-02. Estimated cost so far: $312.",
     "evidence": [
       "The site produced 99% of its expected output in the two weeks before, and 6% during this problem (100% = producing what the weather allows).",
-      "About 2,601 kWh lost (63% of what was expected over these days), worth roughly $312 at $0.12/kWh."
+      "About 2,601 kWh lost (63% of what was expected over these days), worth roughly $312 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 16 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 159 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -2992,7 +3000,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3024,7 +3032,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3057,71 +3065,73 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2016-01-08-outage",
-    "event_id": "1430-2016-01-08-outage",
+    "ticket_id": "T-1430-2016-01-08-snow",
+    "event_id": "1430-2016-01-08-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2016-01-08 to 2016-01-09)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-01-08 to 2016-01-09. Estimated cost so far: $114.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2016-01-08 to 2016-01-09)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-01-08 to 2016-01-09. Estimated cost so far: $114.",
     "evidence": [
       "The site produced 98% of its expected output in the two weeks before, and 27% during this problem (100% = producing what the weather allows).",
-      "About 946 kWh lost (59% of what was expected over these days), worth roughly $114 at $0.12/kWh."
+      "About 946 kWh lost (59% of what was expected over these days), worth roughly $114 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 9 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 89 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2016-01-31-outage",
-    "event_id": "1430-2016-01-31-outage",
+    "ticket_id": "T-1430-2016-01-31-snow",
+    "event_id": "1430-2016-01-31-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2016-01-31 to 2016-02-01)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-01-31 to 2016-02-01. Estimated cost so far: $55.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2016-01-31 to 2016-02-01)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-01-31 to 2016-02-01. Estimated cost so far: $55.",
     "evidence": [
       "The site produced 102% of its expected output in the two weeks before, and 46% during this problem (100% = producing what the weather allows).",
-      "About 455 kWh lost (62% of what was expected over these days), worth roughly $55 at $0.12/kWh."
+      "About 455 kWh lost (62% of what was expected over these days), worth roughly $55 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 8 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 82 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3154,7 +3164,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3186,7 +3196,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3218,7 +3228,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3253,7 +3263,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3287,7 +3297,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3321,7 +3331,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3353,7 +3363,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3385,71 +3395,73 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2016-12-17-outage",
-    "event_id": "1430-2016-12-17-outage",
+    "ticket_id": "T-1430-2016-12-17-snow",
+    "event_id": "1430-2016-12-17-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2016-12-17 to 2016-12-18)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-12-17 to 2016-12-18. Estimated cost so far: $130.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2016-12-17 to 2016-12-18)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-12-17 to 2016-12-18. Estimated cost so far: $130.",
     "evidence": [
       "The site produced 105% of its expected output in the two weeks before, and 40% during this problem (100% = producing what the weather allows).",
-      "About 1,085 kWh lost (52% of what was expected over these days), worth roughly $130 at $0.12/kWh."
+      "About 1,085 kWh lost (52% of what was expected over these days), worth roughly $130 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 24 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 235 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2017-01-05-outage",
-    "event_id": "1430-2017-01-05-outage",
+    "ticket_id": "T-1430-2017-01-05-snow",
+    "event_id": "1430-2017-01-05-snow",
     "site_id": 1430,
-    "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2017-01-05 to 2017-01-07)",
-    "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2017-01-05 to 2017-01-07. Estimated cost so far: $262.",
+    "kind": "snow",
+    "title": "NREL Mesa 1-axis: snow cover (2017-01-05 to 2017-01-07)",
+    "priority": "P4",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2017-01-05 to 2017-01-07. Estimated cost so far: $262.",
     "evidence": [
       "The site produced 103% of its expected output in the two weeks before, and 30% during this problem (100% = producing what the weather allows).",
-      "About 2,180 kWh lost (67% of what was expected over these days), worth roughly $262 at $0.12/kWh."
+      "About 2,180 kWh lost (67% of what was expected over these days), worth roughly $262 at $0.12/kWh.",
+      "Nearby NOAA weather stations recorded up to 15 cm of snow on the ground during this problem.",
+      "From the meter alone this looked like: full outage.",
+      "Nearby NOAA weather stations recorded snow on the ground (up to 152 mm) while output was down: the panels were most likely buried, which looks just like a tripped inverter from the power data alone. Usually clears on its own as it melts."
     ],
     "likely_causes": [
-      "Inverter trip (ground fault, over-temperature, grid event)",
-      "Opened AC breaker or disconnect",
-      "Utility grid outage"
+      "Snow or ice covering the modules",
+      "Snow drift against low-tilt rows"
     ],
     "recommended_actions": [
-      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
-      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
-      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
-      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
+      "No dispatch yet: snow usually slides or melts off within a few days",
+      "Check the forecast; if a thaw is coming, re-check output the day after",
+      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
+      "Do not scrape modules; use only soft tools if clearing is required by contract"
     ],
     "parts_and_tools": [
-      "Inverter spare fuses",
-      "Insulation-resistance tester (ground-fault trips)"
+      "Soft foam snow rake (only if clearing is required)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3478,7 +3490,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3512,7 +3524,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3547,7 +3559,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3581,7 +3593,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3610,7 +3622,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3642,7 +3654,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "historical"
   },
   {
@@ -3676,7 +3688,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-12-01T00:01:04Z",
+    "drafted_at": "2026-12-01T10:07:26Z",
     "status": "pending_review"
   }
 ]

@@ -33,6 +33,14 @@ INCLUDE = ["meter", "irradiance", "environment"]  # prize-site files the pipelin
 CODE_DIR = Path(__file__).resolve().parent
 
 
+def site_files(site: Site) -> tuple[list[str] | None, list[str]]:
+    """(include, exclude) filename substrings for what to download. Basic sites: everything."""
+    if site.source != "prize":
+        return None, []
+    extra = [site.inverters["files"]] if site.inverters.get("files") else []
+    return INCLUDE + extra, list(site.inverters.get("exclude", []))
+
+
 def is_mapped(site: Site) -> bool:
     return {"ac_power", "poa_irradiance"} <= set(site.mapped_columns)
 
@@ -41,9 +49,11 @@ def source_listing(site: Site, client=None) -> list[dict]:
     """What NREL currently has for this site (only the files we'd download)."""
     from .ingest import site_objects
     objs = site_objects(site, client=client)
-    if site.source == "prize":
+    include, exclude = site_files(site)
+    if include:
         objs = [o for o in objs if "/metadata/" in o["Key"]
-                or any(s in o["Key"].rsplit("/", 1)[-1] for s in INCLUDE)]
+                or (any(s in o["Key"].rsplit("/", 1)[-1] for s in include)
+                    and not any(s in o["Key"].rsplit("/", 1)[-1] for s in exclude))]
     return sorted(({"key": o["Key"], "size": int(o["Size"]), "etag": str(o.get("ETag", "")).strip('"')}
                    for o in objs), key=lambda o: o["key"])
 
@@ -204,7 +214,12 @@ def update_site(system_id: int, force: bool = False, client=None) -> dict:
     from .pipeline import build
     from .preflight import FAIL, report, run
 
-    download_site(system_id, include=INCLUDE if site.source == "prize" else None)
+    include, exclude = site_files(site)
+    download_site(system_id, include=include, exclude=exclude)
+    from .weather import refresh
+    years = site.years_available
+    wx = refresh(site, f"{min(years)}-01-01", f"{max(years)}-12-31")
+    print(f"[{system_id}] {wx}")
     from .load import load_site
     from .qa import clean
     df = None
@@ -229,7 +244,8 @@ def update_site(system_id: int, force: bool = False, client=None) -> dict:
     return {"site": system_id, "status": "built",
             "detail": f"{meta['data_start']} to {meta['data_end']}, {meta['n_events']} events, "
                       f"nRMSE {meta['nrmse_healthy_pct']:.1f}%"
-                      + (f"; preflight warnings: {', '.join(warns)}" if warns else "")}
+                      + (f"; preflight warnings: {', '.join(warns)}" if warns else "")
+                      + (f"; {wx}" if "not refreshed" in wx else "")}
 
 
 def summary_markdown(results: list[dict]) -> str:

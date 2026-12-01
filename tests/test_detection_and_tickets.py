@@ -11,6 +11,7 @@ from solarmon.config import get_site
 from solarmon.demo import make_demo
 from solarmon.detect import backtest, detect_events, false_alarms
 from solarmon.expected import model_site
+from solarmon.inverters import analyse
 from solarmon.metrics import daily_performance
 from solarmon.tickets import TICKET_SCHEMA, claude_ticket, draft_ticket, template_ticket
 
@@ -19,9 +20,11 @@ from solarmon.tickets import TICKET_SCHEMA, claude_ticket, draft_ticket, templat
 def demo_run():
     site = get_site(2107)
     df, faults = make_demo(site)
+    inverters = df.attrs.pop("inverters")
     out = model_site(df, site)
     events, daily = detect_events(out, daily_performance(out), site.system_id,
                                   single_axis=site.mount == "single_axis")
+    events, _, _ = analyse(out, inverters, daily, events, site.system_id, 0.12)
     truth = pd.DataFrame([f.__dict__ for f in faults])
     return site, events, daily, truth
 

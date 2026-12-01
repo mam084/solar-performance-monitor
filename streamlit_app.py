@@ -50,6 +50,30 @@ def load_site_outputs(system_id: int, mtime: float):
     return meta, events, daily, intraday
 
 
+@st.cache_data
+def load_inverters_daily(system_id: int, mtime: float) -> pd.DataFrame | None:
+    f = PROCESSED / str(system_id) / "inverters_daily.parquet"
+    return pd.read_parquet(f) if f.exists() else None
+
+
+def inverter_chart(inv: pd.DataFrame, start, end) -> go.Figure | None:
+    """Each inverter's daily output vs its peers' median, as a heatmap (red = down)."""
+    cols = [c for c in inv.columns if c != "meter_vs_usual"]
+    x = inv.loc[start:end, cols].dropna(how="all")
+    if x.empty:
+        return None
+    if len(x) > 400:  # weekly medians keep a long range readable
+        x = x.resample("W").median()
+    fig = go.Figure(go.Heatmap(
+        z=x.T.to_numpy(), x=x.index, y=[f"Inv {c}" for c in cols], zmin=0, zmax=1.2,
+        colorscale=[[0, "#b42318"], [0.08, "#d9534f"], [0.5, "#f2c94c"], [0.8, "#eef3ee"], [1, "#ffffff"]],
+        colorbar=dict(title="vs peers", tickformat=".0%", len=0.8),
+        hovertemplate="%{y} · %{x|%b %d, %Y}<br>%{z:.0%} of its peers<extra></extra>"))
+    _style(fig, max(260, 14 * len(cols) + 80), "", legend=False)
+    fig.update_yaxes(autorange="reversed", tickfont=dict(size=10), gridcolor="rgba(0,0,0,0)")
+    return fig
+
+
 def site_dir(system_id: int) -> Path:
     return PROCESSED / str(system_id)
 
@@ -435,6 +459,30 @@ with tab_site:
                "the expectation uses the same day's sunlight. Shaded bands are detected problems: hover the ▼ "
                "markers for details." + (f" The data ends {nice_date(last)}." if meta["source"] != "demo" else ""))
 
+    # ---- inverters
+    inv_daily = load_inverters_daily(site_id, (site_dir(site_id) / "meta.json").stat().st_mtime)
+    inv_meta = meta.get("inverters") or {}
+    if inv_daily is not None and inv_meta:
+        st.markdown("#### Inverters and meter")
+        n_inv = inv_meta.get("count", 0)
+        fig = inverter_chart(inv_daily, start, last) if n_inv >= 3 else None
+        if fig is not None:
+            st.plotly_chart(fig, width="stretch")
+            st.caption(
+                f"Each row is one of the {n_inv} inverters; each column a day ({'weekly medians' if (last - start).days > 400 else 'daily'}). "
+                "Colour is its output that day compared with the median of all inverters: white is normal, red "
+                "means it was down while the others ran. "
+                + (f"On days the site looks normal, **{inv_meta['inverter_capacity_down_on_ok_days_pct']:.1f}%** of "
+                   "inverter capacity is down on average." if inv_meta.get("inverter_capacity_down_on_ok_days_pct") is not None else ""))
+        normal = inv_meta.get("meter_vs_inverters_normal")
+        if normal:
+            high = inv_meta.get("inverter_readings_high_days") or 0
+            st.caption(f"**Meter check:** the revenue meter normally records {normal:.1%} of the inverters' total. "
+                       f"It read more than 10% under that on **{inv_meta.get('meter_low_days', 0)}** days. Where the "
+                       "meter was the one off from expected, those stretches became metering-fault tickets"
+                       + (f"; on **{high}** of the days the meter matched expected and the inverters' own readings "
+                          "ran high instead, a monitoring quirk rather than a site problem." if high else "."))
+
     # ---- problems table
     st.markdown("#### Problems found")
     if events:
@@ -458,7 +506,8 @@ with tab_site:
                          "Energy lost": st.column_config.TextColumn(help=define("Energy lost and cost")),
                          "Est. cost": st.column_config.TextColumn(help=define("Energy lost and cost")),
                      })
-        st.caption("A blank loss means the true output is unknown (sensor faults and data gaps).")
+        st.caption("A blank loss means the true output is unknown (sensor faults and data gaps) or was produced "
+                   "but not recorded (metering faults).")
 
         # ---- one problem up close
         tour_callout(4)

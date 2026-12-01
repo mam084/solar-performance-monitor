@@ -663,15 +663,15 @@
    "recall_by_size": {
     "1-2 of 24 down": {
      "days": 972,
-     "in_an_event": 118
+     "in_an_event": 855
     },
     "3-5 of 24 down": {
      "days": 239,
-     "in_an_event": 45
+     "in_an_event": 223
     },
     "6-11 of 24 down": {
      "days": 19,
-     "in_an_event": 6
+     "in_an_event": 18
     },
     "12-24 of 24 down": {
      "days": 6,
@@ -689,6 +689,86 @@
      "meter_vs_inverters": 1.002
     },
     {
+     "kind": "inverter_outage",
+     "start": "2018-03-12",
+     "end": "2018-04-03",
+     "days": 23,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.065
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-12",
+     "end": "2018-04-03",
+     "days": 23,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.065
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-12",
+     "end": "2018-04-03",
+     "days": 23,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.065
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-19",
+     "end": "2018-04-03",
+     "days": 16,
+     "inverters_down_mean": 1.8,
+     "meter_vs_inverters": 1.112
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-19",
+     "end": "2018-04-03",
+     "days": 16,
+     "inverters_down_mean": 1.8,
+     "meter_vs_inverters": 1.112
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-19",
+     "end": "2018-04-03",
+     "days": 16,
+     "inverters_down_mean": 1.8,
+     "meter_vs_inverters": 1.112
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-26",
+     "end": "2018-04-13",
+     "days": 19,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.02
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-26",
+     "end": "2018-04-13",
+     "days": 19,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.02
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-26",
+     "end": "2018-04-13",
+     "days": 19,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.02
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-03-26",
+     "end": "2018-04-03",
+     "days": 9,
+     "inverters_down_mean": null,
+     "meter_vs_inverters": null
+    },
+    {
      "kind": "sensor_fault",
      "start": "2018-03-27",
      "end": "2018-03-29",
@@ -703,6 +783,14 @@
      "days": 3,
      "inverters_down_mean": null,
      "meter_vs_inverters": null
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-04-05",
+     "end": "2018-04-13",
+     "days": 9,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.001
     },
     {
      "kind": "partial_outage",
@@ -737,12 +825,92 @@
      "meter_vs_inverters": 1.015
     },
     {
+     "kind": "inverter_outage",
+     "start": "2018-04-23",
+     "end": "2018-05-07",
+     "days": 15,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.008
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-04-23",
+     "end": "2018-05-10",
+     "days": 18,
+     "inverters_down_mean": 2.3,
+     "meter_vs_inverters": 1.007
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-04-23",
+     "end": "2018-05-10",
+     "days": 18,
+     "inverters_down_mean": 2.3,
+     "meter_vs_inverters": 1.007
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-04-23",
+     "end": "2018-05-10",
+     "days": 18,
+     "inverters_down_mean": 2.3,
+     "meter_vs_inverters": 1.007
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2018-05-17",
+     "end": "2018-06-21",
+     "days": 36,
+     "inverters_down_mean": 0.7,
+     "meter_vs_inverters": 0.942
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-05-29",
+     "end": "2018-07-09",
+     "days": 42,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.953
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2018-06-30",
+     "end": "2018-07-07",
+     "days": 8,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.949
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-07-13",
+     "end": "2018-08-01",
+     "days": 20,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 0.995
+    },
+    {
      "kind": "partial_outage",
      "start": "2018-07-26",
      "end": "2018-08-14",
      "days": 20,
      "inverters_down_mean": 3.5,
      "meter_vs_inverters": 0.99
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-08-27",
+     "end": "2018-09-13",
+     "days": 18,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-08-27",
+     "end": "2018-09-13",
+     "days": 18,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.003
     },
     {
      "kind": "partial_outage",
@@ -761,6 +929,22 @@
      "meter_vs_inverters": 1.004
     },
     {
+     "kind": "inverter_outage",
+     "start": "2018-10-15",
+     "end": "2018-10-30",
+     "days": 16,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.004
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-10-15",
+     "end": "2018-10-30",
+     "days": 16,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.004
+    },
+    {
      "kind": "sensor_fault",
      "start": "2018-11-01",
      "end": "2018-11-03",
@@ -769,7 +953,23 @@
      "meter_vs_inverters": null
     },
     {
-     "kind": "soiling",
+     "kind": "inverter_outage",
+     "start": "2018-11-08",
+     "end": "2019-01-04",
+     "days": 58,
+     "inverters_down_mean": 1.8,
+     "meter_vs_inverters": 1.03
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2018-11-08",
+     "end": "2018-12-08",
+     "days": 31,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.043
+    },
+    {
+     "kind": "meter_fault",
      "start": "2018-11-13",
      "end": "2018-11-16",
      "days": 4,
@@ -777,12 +977,140 @@
      "meter_vs_inverters": 0.921
     },
     {
-     "kind": "outage",
+     "kind": "inverter_outage",
+     "start": "2019-01-10",
+     "end": "2019-03-14",
+     "days": 64,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-01-12",
+     "end": "2019-03-14",
+     "days": 62,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-01-27",
+     "end": "2019-03-14",
+     "days": 47,
+     "inverters_down_mean": 3.1,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "meter_fault",
      "start": "2019-02-22",
      "end": "2019-02-23",
      "days": 2,
      "inverters_down_mean": 3.0,
      "meter_vs_inverters": 0.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-03-20",
+     "end": "2019-04-12",
+     "days": 24,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-04-25",
+     "end": "2019-05-11",
+     "days": 17,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-04-25",
+     "end": "2019-05-11",
+     "days": 17,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-04-25",
+     "end": "2019-05-11",
+     "days": 17,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-05-23",
+     "end": "2019-05-31",
+     "days": 9,
+     "inverters_down_mean": 1.7,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-05-23",
+     "end": "2019-06-12",
+     "days": 21,
+     "inverters_down_mean": 1.3,
+     "meter_vs_inverters": 0.986
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-05-23",
+     "end": "2019-06-12",
+     "days": 21,
+     "inverters_down_mean": 1.3,
+     "meter_vs_inverters": 0.986
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2019-06-05",
+     "end": "2019-06-26",
+     "days": 22,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.93
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-06-18",
+     "end": "2019-06-26",
+     "days": 9,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 0.9
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-06-28",
+     "end": "2019-07-22",
+     "days": 25,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-06-28",
+     "end": "2019-07-19",
+     "days": 22,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 0.996
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-06-28",
+     "end": "2019-07-19",
+     "days": 22,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 0.996
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-07-06",
+     "end": "2019-07-27",
+     "days": 22,
+     "inverters_down_mean": 2.6,
+     "meter_vs_inverters": 1.035
     },
     {
      "kind": "sensor_fault",
@@ -793,6 +1121,86 @@
      "meter_vs_inverters": 1.027
     },
     {
+     "kind": "inverter_outage",
+     "start": "2019-08-01",
+     "end": "2019-08-11",
+     "days": 11,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-09-05",
+     "end": "2019-09-11",
+     "days": 7,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 0.991
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-09-19",
+     "end": "2019-09-22",
+     "days": 4,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.004
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-09-28",
+     "end": "2019-10-18",
+     "days": 21,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 1.01
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-10-11",
+     "end": "2019-10-17",
+     "days": 7,
+     "inverters_down_mean": 2.6,
+     "meter_vs_inverters": 1.014
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-10-11",
+     "end": "2019-10-18",
+     "days": 8,
+     "inverters_down_mean": 2.6,
+     "meter_vs_inverters": 1.02
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-10-12",
+     "end": "2019-10-14",
+     "days": 3,
+     "inverters_down_mean": 3.0,
+     "meter_vs_inverters": 1.03
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-10-15",
+     "end": "2019-10-23",
+     "days": 9,
+     "inverters_down_mean": 1.6,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-10-31",
+     "end": "2019-11-13",
+     "days": 14,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 0.991
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2019-10-31",
+     "end": "2019-11-13",
+     "days": 14,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 0.991
+    },
+    {
      "kind": "partial_outage",
      "start": "2019-11-11",
      "end": "2019-11-13",
@@ -801,7 +1209,15 @@
      "meter_vs_inverters": 0.94
     },
     {
-     "kind": "outage",
+     "kind": "inverter_outage",
+     "start": "2019-12-17",
+     "end": "2020-01-06",
+     "days": 21,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 0.995
+    },
+    {
+     "kind": "meter_fault",
      "start": "2020-01-09",
      "end": "2020-01-09",
      "days": 1,
@@ -809,7 +1225,7 @@
      "meter_vs_inverters": 0.0
     },
     {
-     "kind": "outage",
+     "kind": "meter_fault",
      "start": "2020-01-18",
      "end": "2020-01-18",
      "days": 1,
@@ -817,12 +1233,100 @@
      "meter_vs_inverters": 0.0
     },
     {
-     "kind": "soiling",
+     "kind": "inverter_outage",
+     "start": "2020-02-07",
+     "end": "2020-02-17",
+     "days": 11,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.043
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2020-02-21",
+     "end": "2020-03-03",
+     "days": 12,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.988
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-02-24",
+     "end": "2020-04-02",
+     "days": 39,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-03-06",
+     "end": "2020-03-10",
+     "days": 5,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.007
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-04-24",
+     "end": "2020-05-31",
+     "days": 38,
+     "inverters_down_mean": 0.9,
+     "meter_vs_inverters": 0.982
+    },
+    {
+     "kind": "meter_fault",
      "start": "2020-05-11",
      "end": "2020-05-14",
      "days": 4,
      "inverters_down_mean": 0.8,
      "meter_vs_inverters": 0.901
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-05-21",
+     "end": "2020-06-01",
+     "days": 12,
+     "inverters_down_mean": 1.6,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-06-03",
+     "end": "2020-06-08",
+     "days": 6,
+     "inverters_down_mean": 1.3,
+     "meter_vs_inverters": 0.982
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-07-23",
+     "end": "2020-07-28",
+     "days": 6,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.992
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-07-23",
+     "end": "2020-07-28",
+     "days": 6,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.992
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2020-09-15",
+     "end": "2020-10-13",
+     "days": 29,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-10-17",
+     "end": "2020-10-20",
+     "days": 4,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.991
     },
     {
      "kind": "soiling",
@@ -833,12 +1337,108 @@
      "meter_vs_inverters": 0.947
     },
     {
-     "kind": "partial_outage",
+     "kind": "meter_fault",
      "start": "2020-11-11",
      "end": "2020-11-13",
      "days": 3,
      "inverters_down_mean": 0.0,
      "meter_vs_inverters": 0.796
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2020-11-21",
+     "end": "2020-11-28",
+     "days": 8,
+     "inverters_down_mean": 0.1,
+     "meter_vs_inverters": 0.985
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-12-12",
+     "end": "2020-12-22",
+     "days": 11,
+     "inverters_down_mean": 1.3,
+     "meter_vs_inverters": 0.989
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2020-12-26",
+     "end": "2021-01-11",
+     "days": 17,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 0.994
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2021-03-20",
+     "end": "2021-04-03",
+     "days": 15,
+     "inverters_down_mean": 0.7,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-03-24",
+     "end": "2021-04-26",
+     "days": 34,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2021-04-12",
+     "end": "2021-05-24",
+     "days": 43,
+     "inverters_down_mean": 0.5,
+     "meter_vs_inverters": 0.926
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-05-17",
+     "end": "2021-05-31",
+     "days": 15,
+     "inverters_down_mean": 0.7,
+     "meter_vs_inverters": 0.997
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-05-17",
+     "end": "2021-06-18",
+     "days": 33,
+     "inverters_down_mean": 0.6,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-06-12",
+     "end": "2021-06-19",
+     "days": 8,
+     "inverters_down_mean": 0.8,
+     "meter_vs_inverters": 0.994
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-06-21",
+     "end": "2021-06-29",
+     "days": 9,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-06-29",
+     "end": "2021-07-21",
+     "days": 23,
+     "inverters_down_mean": 0.4,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-07-07",
+     "end": "2021-07-25",
+     "days": 19,
+     "inverters_down_mean": 0.6,
+     "meter_vs_inverters": 1.003
     },
     {
      "kind": "data_gap",
@@ -849,12 +1449,52 @@
      "meter_vs_inverters": null
     },
     {
+     "kind": "inverter_outage",
+     "start": "2021-07-31",
+     "end": "2021-08-27",
+     "days": 28,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 1.014
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-07-31",
+     "end": "2021-08-27",
+     "days": 28,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 1.014
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-07-31",
+     "end": "2021-08-27",
+     "days": 28,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 1.014
+    },
+    {
      "kind": "partial_outage",
      "start": "2021-08-06",
      "end": "2021-08-09",
      "days": 4,
      "inverters_down_mean": 1.0,
      "meter_vs_inverters": 1.011
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-08-14",
+     "end": "2021-08-27",
+     "days": 14,
+     "inverters_down_mean": 1.6,
+     "meter_vs_inverters": 1.017
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-08-20",
+     "end": "2021-09-12",
+     "days": 24,
+     "inverters_down_mean": 1.5,
+     "meter_vs_inverters": 1.004
     },
     {
      "kind": "partial_outage",
@@ -865,12 +1505,84 @@
      "meter_vs_inverters": 2.025
     },
     {
+     "kind": "inverter_outage",
+     "start": "2021-09-28",
+     "end": "2021-10-10",
+     "days": 13,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2021-09-29",
+     "end": "2021-10-06",
+     "days": 8,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 0.997
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-10-06",
+     "end": "2021-10-10",
+     "days": 5,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.002
+    },
+    {
      "kind": "outage",
      "start": "2021-10-20",
      "end": "2021-10-22",
      "days": 3,
      "inverters_down_mean": 0.0,
      "meter_vs_inverters": 0.968
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2021-11-05",
+     "end": "2021-11-17",
+     "days": 13,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.99
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-03-24",
+     "end": "2022-03-31",
+     "days": 8,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.004
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-04-02",
+     "end": "2022-04-15",
+     "days": 14,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 0.997
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-04-02",
+     "end": "2022-04-10",
+     "days": 9,
+     "inverters_down_mean": 2.1,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2022-04-04",
+     "end": "2022-04-30",
+     "days": 27,
+     "inverters_down_mean": 0.6,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-04-05",
+     "end": "2022-04-10",
+     "days": 6,
+     "inverters_down_mean": 2.2,
+     "meter_vs_inverters": 1.004
     },
     {
      "kind": "soiling",
@@ -881,12 +1593,164 @@
      "meter_vs_inverters": 1.001
     },
     {
+     "kind": "inverter_outage",
+     "start": "2022-05-12",
+     "end": "2022-06-04",
+     "days": 24,
+     "inverters_down_mean": 2.7,
+     "meter_vs_inverters": 1.006
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-05-12",
+     "end": "2022-06-04",
+     "days": 24,
+     "inverters_down_mean": 2.7,
+     "meter_vs_inverters": 1.006
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-05-12",
+     "end": "2022-06-04",
+     "days": 24,
+     "inverters_down_mean": 2.7,
+     "meter_vs_inverters": 1.006
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-05-12",
+     "end": "2022-06-07",
+     "days": 27,
+     "inverters_down_mean": 2.6,
+     "meter_vs_inverters": 1.004
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-05-12",
+     "end": "2022-06-07",
+     "days": 27,
+     "inverters_down_mean": 2.6,
+     "meter_vs_inverters": 1.004
+    },
+    {
      "kind": "sensor_fault",
      "start": "2022-06-08",
      "end": "2022-06-16",
      "days": 9,
      "inverters_down_mean": null,
      "meter_vs_inverters": null
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-06-17",
+     "end": "2022-06-28",
+     "days": 12,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 0.991
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-06-17",
+     "end": "2022-06-28",
+     "days": 12,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 0.991
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-06-17",
+     "end": "2022-06-29",
+     "days": 13,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 0.984
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-06-21",
+     "end": "2022-06-28",
+     "days": 8,
+     "inverters_down_mean": 3.1,
+     "meter_vs_inverters": 0.982
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-07-09",
+     "end": "2022-08-05",
+     "days": 28,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.073
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-07-09",
+     "end": "2022-08-05",
+     "days": 28,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.073
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-07-15",
+     "end": "2022-08-05",
+     "days": 22,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.088
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-07-15",
+     "end": "2022-08-03",
+     "days": 20,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.088
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-07-20",
+     "end": "2022-08-03",
+     "days": 15,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 1.086
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-08-16",
+     "end": "2022-09-09",
+     "days": 25,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-08-16",
+     "end": "2022-09-09",
+     "days": 25,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-08-16",
+     "end": "2022-09-09",
+     "days": 25,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-08-16",
+     "end": "2022-08-23",
+     "days": 8,
+     "inverters_down_mean": 1.8,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-08-16",
+     "end": "2022-09-09",
+     "days": 25,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.003
     },
     {
      "kind": "sensor_fault",
@@ -897,12 +1761,84 @@
      "meter_vs_inverters": 1.003
     },
     {
+     "kind": "inverter_outage",
+     "start": "2022-08-24",
+     "end": "2022-09-12",
+     "days": 20,
+     "inverters_down_mean": 2.5,
+     "meter_vs_inverters": 1.013
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-01",
+     "end": "2022-09-09",
+     "days": 9,
+     "inverters_down_mean": 3.2,
+     "meter_vs_inverters": 1.001
+    },
+    {
      "kind": "sensor_fault",
      "start": "2022-09-04",
      "end": "2022-09-06",
      "days": 3,
      "inverters_down_mean": 1.0,
      "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-24",
+     "end": "2022-09-26",
+     "days": 3,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-30",
+     "end": "2022-11-03",
+     "days": 35,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-30",
+     "end": "2022-11-01",
+     "days": 33,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-30",
+     "end": "2022-11-03",
+     "days": 35,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-30",
+     "end": "2022-11-01",
+     "days": 33,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-09-30",
+     "end": "2022-11-03",
+     "days": 35,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.005
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2022-10-06",
+     "end": "2022-10-10",
+     "days": 5,
+     "inverters_down_mean": 3.8,
+     "meter_vs_inverters": 1.223
     },
     {
      "kind": "sensor_fault",
@@ -913,7 +1849,39 @@
      "meter_vs_inverters": 1.001
     },
     {
-     "kind": "outage",
+     "kind": "inverter_outage",
+     "start": "2022-10-27",
+     "end": "2022-11-03",
+     "days": 8,
+     "inverters_down_mean": 2.6,
+     "meter_vs_inverters": 1.012
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2023-01-28",
+     "end": "2023-02-12",
+     "days": 16,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.997
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2023-02-16",
+     "end": "2023-02-22",
+     "days": 7,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2023-03-14",
+     "end": "2023-03-22",
+     "days": 9,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.998
+    },
+    {
+     "kind": "meter_fault",
      "start": "2023-03-18",
      "end": "2023-03-19",
      "days": 2,
@@ -929,7 +1897,15 @@
      "meter_vs_inverters": null
     },
     {
-     "kind": "soiling",
+     "kind": "inverter_outage",
+     "start": "2023-05-27",
+     "end": "2023-06-14",
+     "days": 19,
+     "inverters_down_mean": 1.5,
+     "meter_vs_inverters": 0.999
+    },
+    {
+     "kind": "meter_fault",
      "start": "2023-05-30",
      "end": "2023-06-02",
      "days": 4,
@@ -937,7 +1913,15 @@
      "meter_vs_inverters": 0.922
     },
     {
-     "kind": "partial_outage",
+     "kind": "inverter_outage",
+     "start": "2023-06-05",
+     "end": "2023-06-14",
+     "days": 10,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.981
+    },
+    {
+     "kind": "meter_fault",
      "start": "2023-06-07",
      "end": "2023-06-09",
      "days": 3,
@@ -953,12 +1937,44 @@
      "meter_vs_inverters": 1.002
     },
     {
-     "kind": "partial_outage",
+     "kind": "inverter_outage",
+     "start": "2023-07-03",
+     "end": "2023-07-31",
+     "days": 29,
+     "inverters_down_mean": 2.7,
+     "meter_vs_inverters": 0.918
+    },
+    {
+     "kind": "meter_fault",
      "start": "2023-07-26",
      "end": "2023-07-29",
      "days": 4,
      "inverters_down_mean": 1.0,
      "meter_vs_inverters": 0.826
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2023-09-22",
+     "end": "2023-10-02",
+     "days": 11,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2023-09-29",
+     "end": "2023-10-16",
+     "days": 18,
+     "inverters_down_mean": 0.9,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2023-10-23",
+     "end": "2023-10-30",
+     "days": 8,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.003
     },
     {
      "kind": "sensor_fault",
@@ -969,6 +1985,118 @@
      "meter_vs_inverters": null
     },
     {
+     "kind": "inverter_outage",
+     "start": "2024-01-01",
+     "end": "2024-01-07",
+     "days": 7,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 0.996
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-01-07",
+     "end": "2024-01-15",
+     "days": 9,
+     "inverters_down_mean": 1.2,
+     "meter_vs_inverters": 0.996
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-01-29",
+     "end": "2024-02-11",
+     "days": 14,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.983
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-04-02",
+     "end": "2024-04-09",
+     "days": 8,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-04-14",
+     "end": "2024-05-12",
+     "days": 29,
+     "inverters_down_mean": 1.1,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-05-09",
+     "end": "2024-05-12",
+     "days": 4,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-06-08",
+     "end": "2024-09-26",
+     "days": 111,
+     "inverters_down_mean": 1.6,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-06-15",
+     "end": "2024-06-24",
+     "days": 10,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-07-13",
+     "end": "2024-07-28",
+     "days": 16,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-08-11",
+     "end": "2024-09-11",
+     "days": 32,
+     "inverters_down_mean": 2.2,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-08-12",
+     "end": "2024-08-16",
+     "days": 5,
+     "inverters_down_mean": 3.0,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-08-31",
+     "end": "2024-09-05",
+     "days": 6,
+     "inverters_down_mean": 2.8,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-10-07",
+     "end": "2024-10-21",
+     "days": 15,
+     "inverters_down_mean": 0.9,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2024-10-19",
+     "end": "2024-10-21",
+     "days": 3,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.999
+    },
+    {
      "kind": "sensor_fault",
      "start": "2024-10-29",
      "end": "2024-11-02",
@@ -977,7 +2105,15 @@
      "meter_vs_inverters": 1.004
     },
     {
-     "kind": "partial_outage",
+     "kind": "inverter_outage",
+     "start": "2024-11-27",
+     "end": "2024-12-04",
+     "days": 8,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.992
+    },
+    {
+     "kind": "meter_fault",
      "start": "2025-05-06",
      "end": "2025-08-20",
      "days": 107,
@@ -985,7 +2121,31 @@
      "meter_vs_inverters": 0.833
     },
     {
-     "kind": "partial_outage",
+     "kind": "inverter_outage",
+     "start": "2025-05-12",
+     "end": "2025-05-21",
+     "days": 10,
+     "inverters_down_mean": 1.6,
+     "meter_vs_inverters": 0.997
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2025-05-16",
+     "end": "2025-06-01",
+     "days": 17,
+     "inverters_down_mean": 1.4,
+     "meter_vs_inverters": 0.828
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2025-06-16",
+     "end": "2025-07-01",
+     "days": 16,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.846
+    },
+    {
+     "kind": "meter_fault",
      "start": "2025-09-07",
      "end": "2025-09-09",
      "days": 3,
@@ -999,32 +2159,52 @@
      "days": 26,
      "inverters_down_mean": 2.4,
      "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2025-10-04",
+     "end": "2025-10-19",
+     "days": 16,
+     "inverters_down_mean": 2.9,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2025-10-05",
+     "end": "2025-10-19",
+     "days": 15,
+     "inverters_down_mean": 3.0,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "inverter_outage",
+     "start": "2025-10-28",
+     "end": "2025-11-09",
+     "days": 13,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.992
+    },
+    {
+     "kind": "meter_fault",
+     "start": "2025-10-28",
+     "end": "2025-11-04",
+     "days": 8,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.992
     }
    ]
   },
   "noaa": {
    "outages_with_snow_on_ground": [],
    "soiling": {
-    "events": 6,
-    "sharp_recoveries_with_5mm_rain": "1/2",
+    "events": 3,
+    "sharp_recoveries_with_5mm_rain": "0/1",
     "rows": [
      {
       "start": "2018-04-09",
       "end": "2018-04-11",
       "recovered_to": 0.726,
       "rain_mm_near_end": 7.9
-     },
-     {
-      "start": "2018-11-13",
-      "end": "2018-11-16",
-      "recovered_to": 1.026,
-      "rain_mm_near_end": 10.1
-     },
-     {
-      "start": "2020-05-11",
-      "end": "2020-05-14",
-      "recovered_to": 0.958,
-      "rain_mm_near_end": 8.9
      },
      {
       "start": "2020-10-20",
@@ -1037,12 +2217,6 @@
       "end": "2022-05-14",
       "recovered_to": 1.02,
       "rain_mm_near_end": 1.5
-     },
-     {
-      "start": "2023-05-30",
-      "end": "2023-06-02",
-      "recovered_to": 0.941,
-      "rain_mm_near_end": 0.1
      }
     ]
    }
@@ -1051,7 +2225,7 @@
  "1430": {
   "noaa": {
    "snow_events": {
-    "confirmed": "44/44",
+    "confirmed": "60/60",
     "no_station_report": 0,
     "rows": [
      {
@@ -1063,6 +2237,12 @@
      {
       "start": "2009-04-17",
       "end": "2009-04-17",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-10-25",
+      "end": "2009-10-26",
       "snow_recorded": true,
       "station_reported": true
      },
@@ -1151,6 +2331,24 @@
       "station_reported": true
      },
      {
+      "start": "2011-10-26",
+      "end": "2011-10-27",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2011-11-28",
+      "end": "2011-12-05",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2012-01-11",
+      "end": "2012-01-12",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2012-02-07",
       "end": "2012-02-08",
       "snow_recorded": true,
@@ -1217,6 +2415,12 @@
       "station_reported": true
      },
      {
+      "start": "2014-01-04",
+      "end": "2014-01-05",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2014-01-31",
       "end": "2014-02-04",
       "snow_recorded": true,
@@ -1229,14 +2433,32 @@
       "station_reported": true
      },
      {
+      "start": "2014-02-07",
+      "end": "2014-02-10",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2014-02-26",
       "end": "2014-03-02",
       "snow_recorded": true,
       "station_reported": true
      },
      {
+      "start": "2014-03-08",
+      "end": "2014-03-11",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2014-11-11",
       "end": "2014-11-13",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-11-14",
+      "end": "2014-11-16",
       "snow_recorded": true,
       "station_reported": true
      },
@@ -1259,6 +2481,12 @@
       "station_reported": true
      },
      {
+      "start": "2015-01-04",
+      "end": "2015-01-09",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2015-01-21",
       "end": "2015-01-22",
       "snow_recorded": true,
@@ -1267,6 +2495,12 @@
      {
       "start": "2015-02-01",
       "end": "2015-02-02",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-02",
+      "end": "2015-02-05",
       "snow_recorded": true,
       "station_reported": true
      },
@@ -1289,6 +2523,18 @@
       "station_reported": true
      },
      {
+      "start": "2015-03-01",
+      "end": "2015-03-04",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-11-27",
+      "end": "2015-12-02",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2015-12-13",
       "end": "2015-12-16",
       "snow_recorded": true,
@@ -1307,6 +2553,18 @@
       "station_reported": true
      },
      {
+      "start": "2016-01-08",
+      "end": "2016-01-09",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2016-01-31",
+      "end": "2016-02-01",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
       "start": "2016-02-02",
       "end": "2016-02-04",
       "snow_recorded": true,
@@ -1317,80 +2575,32 @@
       "end": "2016-12-09",
       "snow_recorded": true,
       "station_reported": true
+     },
+     {
+      "start": "2016-12-17",
+      "end": "2016-12-18",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2017-01-05",
+      "end": "2017-01-07",
+      "snow_recorded": true,
+      "station_reported": true
      }
     ]
    },
    "outages_with_snow_on_ground": [
     {
-     "kind": "outage",
-     "start": "2011-10-26",
-     "end": "2011-10-27",
-     "max_snow_depth_mm": 191.0
-    },
-    {
-     "kind": "outage",
-     "start": "2012-01-11",
-     "end": "2012-01-12",
-     "max_snow_depth_mm": 127.0
-    },
-    {
-     "kind": "outage",
-     "start": "2014-01-04",
-     "end": "2014-01-05",
-     "max_snow_depth_mm": 102.0
-    },
-    {
-     "kind": "partial_outage",
-     "start": "2014-03-08",
-     "end": "2014-03-11",
-     "max_snow_depth_mm": 76.0
-    },
-    {
-     "kind": "partial_outage",
-     "start": "2014-11-14",
-     "end": "2014-11-16",
-     "max_snow_depth_mm": 127.0
-    },
-    {
      "kind": "partial_outage",
      "start": "2015-03-31",
      "end": "2015-04-04",
      "max_snow_depth_mm": 64.0
-    },
-    {
-     "kind": "outage",
-     "start": "2015-11-27",
-     "end": "2015-12-02",
-     "max_snow_depth_mm": 191.0
-    },
-    {
-     "kind": "outage",
-     "start": "2016-01-08",
-     "end": "2016-01-09",
-     "max_snow_depth_mm": 102.0
-    },
-    {
-     "kind": "outage",
-     "start": "2016-01-31",
-     "end": "2016-02-01",
-     "max_snow_depth_mm": 89.0
-    },
-    {
-     "kind": "outage",
-     "start": "2016-12-17",
-     "end": "2016-12-18",
-     "max_snow_depth_mm": 292.0
-    },
-    {
-     "kind": "outage",
-     "start": "2017-01-05",
-     "end": "2017-01-07",
-     "max_snow_depth_mm": 152.0
     }
    ],
    "soiling": {
-    "events": 16,
-    "sharp_recoveries_with_5mm_rain": "6/12",
+    "events": 11,
+    "sharp_recoveries_with_5mm_rain": "6/8",
     "rows": [
      {
       "start": "2009-06-29",
@@ -1429,40 +2639,10 @@
       "rain_mm_near_end": 0.5
      },
      {
-      "start": "2011-11-28",
-      "end": "2011-12-05",
-      "recovered_to": 1.001,
-      "rain_mm_near_end": 3.6
-     },
-     {
       "start": "2013-02-07",
       "end": "2013-02-15",
       "recovered_to": 0.992,
       "rain_mm_near_end": 9.9
-     },
-     {
-      "start": "2014-02-07",
-      "end": "2014-02-10",
-      "recovered_to": 0.998,
-      "rain_mm_near_end": 0.0
-     },
-     {
-      "start": "2015-01-04",
-      "end": "2015-01-09",
-      "recovered_to": 0.88,
-      "rain_mm_near_end": 1.4
-     },
-     {
-      "start": "2015-02-02",
-      "end": "2015-02-05",
-      "recovered_to": 1.021,
-      "rain_mm_near_end": 3.5
-     },
-     {
-      "start": "2015-03-01",
-      "end": "2015-03-04",
-      "recovered_to": 0.985,
-      "rain_mm_near_end": 1.8
      },
      {
       "start": "2016-11-13",

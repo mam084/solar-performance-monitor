@@ -45,6 +45,7 @@ TRACKER = dict(axis_azimuth=180, max_angle=60, backtrack=True, gcr=0.35)
 @dataclass
 class InjectedFault:
     kind: str  # outage | partial_outage | soiling | sensor_fault | curtailment | data_gap | tracker_stall
+    #            | inverter_outage | meter_fault (sites with per-inverter data)
     start: str
     end: str
     note: str
@@ -77,6 +78,8 @@ def default_faults(start: pd.Timestamp, end: pd.Timestamp, system_id: int = 2107
             InjectedFault("soiling", r(45), r(0), "Desert dust build-up, no rain since late summer"),
         ]
     return [
+        InjectedFault("inverter_outage", d(220), d(245), "Inverter 07 locked out on an isolation fault, ~4% loss"),
+        InjectedFault("meter_fault", d(330), d(352), "Revenue meter CT on one phase failed: meter reads ~20% low"),
         InjectedFault("outage", d(400), d(401), "Inverter ground-fault trip, reset by technician on day 2"),
         InjectedFault("partial_outage", d(455), d(470), "1 of 4 inverters offline (failed IGBT), ~25% loss"),
         InjectedFault("soiling", d(520), d(585), "Dry-season dust build-up, cleared by first autumn rain"),
@@ -150,9 +153,11 @@ def make_demo(site: Site, start: str = "2023-01-01", end: str = "2025-01-01",
     measured_poa = df["poa_irradiance"].copy()
     day = df.index.normalize()
 
+    n_inv = n_inverters(site)
+    by_inverter = n_inv >= 3  # partial outages happen in individual inverters, not site-wide
     for f in faults:
         win = (day >= pd.Timestamp(f.start)) & (day <= pd.Timestamp(f.end))
-        if f.kind == "partial_outage":
+        if f.kind == "partial_outage" and not by_inverter:
             frac = 0.25 if "inverter" in f.note else 0.12
             dc[win] *= 1 - frac
         elif f.kind == "soiling":
@@ -184,19 +189,59 @@ def make_demo(site: Site, start: str = "2023-01-01", end: str = "2025-01-01",
     daily_err = pd.Series(rng.normal(0, 0.02, n_days), index=day.unique()).reindex(day).to_numpy()
     seasonal = 0.015 * np.sin(2 * np.pi * (df.index.dayofyear - 80) / 365)
     ac = ac * (1 + daily_err + seasonal) * rng.normal(1, 0.015, len(ac))
-    ac = np.where(df["poa_irradiance"] > 1, ac, 0.0)
+    ac = np.clip(np.where(df["poa_irradiance"] > 1, ac, 0.0), 0, None)
+
+    inverters = None
+    if n_inv:
+        inverters, ac = _split_inverters(site, ac, faults, day, df.index, rng)
 
     out = pd.DataFrame({
         "poa_irradiance": measured_poa,
         "ambient_temp": df["ambient_temp"],
         "wind_speed": df["wind_speed"],
-        "ac_power_kw": np.clip(ac, 0, None),
+        "ac_power_kw": ac,
     }, index=df.index)
     for f in faults:
         if f.kind == "data_gap":
             win = (day >= pd.Timestamp(f.start)) & (day <= pd.Timestamp(f.end))
             out.loc[win, "ac_power_kw"] = np.nan
+    if inverters is not None:
+        out.attrs["inverters"] = inverters
     return out, faults
+
+
+METER_SHARE = 0.985  # the meter reads a little under the inverters' total (AC wiring, transformer)
+
+
+def n_inverters(site: Site) -> int:
+    cfg = site.inverters
+    return int(cfg.get("count") or len(cfg.get("columns") or {})) if cfg else 0
+
+
+def _split_inverters(site: Site, ac: np.ndarray, faults: list[InjectedFault], day, index,
+                     rng) -> tuple[pd.DataFrame, np.ndarray]:
+    """Per-inverter AC power that adds up to the site's output, with inverter-level and
+    meter faults applied. Returns (inverters, what the revenue meter reads)."""
+    n = n_inverters(site)
+    ids = (list(map(str, site.inverters["columns"])) if site.inverters.get("columns")
+           else [f"{i + 1:02d}" for i in range(n)])
+    weight = rng.normal(1, 0.02, n)
+    inv = ac[:, None] * (weight / weight.sum())[None, :] * rng.normal(1, 0.01, (len(ac), n))
+    meter_scale = np.ones(len(ac))
+    for f in faults:
+        win = np.asarray((day >= pd.Timestamp(f.start)) & (day <= pd.Timestamp(f.end)))
+        if f.kind == "partial_outage" and n >= 3:
+            if "inverter" in f.note:  # e.g. 1 of 4 inverter blocks: a quarter of the inverters off
+                inv[win, : round(0.25 * n)] = 0.0
+            else:  # a blown combiner fuse: some strings on several inverters
+                inv[win, n // 2: n // 2 + round(0.25 * n)] *= 0.5
+        elif f.kind == "inverter_outage":
+            k = ids.index(f.note.split()[1]) if f.note.split()[1] in ids else 0
+            inv[win, k] = 0.0
+        elif f.kind == "meter_fault":
+            meter_scale[win] = 0.8
+    meter = inv.sum(axis=1) * METER_SHARE * meter_scale * rng.normal(1, 0.003, len(ac))
+    return pd.DataFrame(inv.astype("float32"), index=index, columns=ids), np.clip(meter, 0, None)
 
 
 def main(argv=None):
@@ -205,6 +250,7 @@ def main(argv=None):
     args = p.parse_args(argv)
     site = get_site(args.system_id)
     df, faults = make_demo(site)
+    df.attrs.pop("inverters", None)
     dest = DATA_DIR / "raw_demo"
     dest.mkdir(parents=True, exist_ok=True)
     df.to_parquet(dest / f"{site.system_id}.parquet")
