@@ -94,3 +94,17 @@ def test_buried_panels_are_snow_only_when_noaa_saw_snow(snow):
     if snow:
         assert hit[0].evidence["site_level_label"] == "Full outage"
         assert hit[0].evidence["snow_depth_max_mm"] == 150
+
+
+def test_inverters_reading_high_is_not_blamed_on_the_meter():
+    """Meter and inverters disagree, but the meter matches the physics model: the
+    inverters' own readings drifted high (seen on 2107's real data). No meter ticket."""
+    site = get_site(2107)
+    df, _ = make_demo(site, start="2023-01-01", end="2024-01-01", faults=[])
+    inv = df.attrs.pop("inverters")
+    inv.loc["2023-06-01":"2023-06-30"] *= 1.15
+    out = model_site(df, site)
+    events, d = detect_events(out, daily_performance(out), site.system_id)
+    events, _, summary = analyse(out, inv, d, events, site.system_id, 0.12)
+    assert not [e for e in events if e.kind == "meter_fault"]
+    assert summary["meter_low_days"] >= 25 and summary["inverter_readings_high_days"] >= 25

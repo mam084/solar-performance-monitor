@@ -41,6 +41,8 @@ METER_SEVERE = 0.50      # this low, one day is enough
 METER_MIN_DAYS = 3       # low days within one event (2107's meter faults come and go)
 METER_MAX_GAP = 7
 RELABEL_SHARE = 0.5      # share of a site event's days the meter must be low on to relabel it
+METER_MOVED = 0.05       # when meter and inverters disagree, the meter must be this far below
+                         # expected, and at least twice as far off as the inverters, to be the fault
 RELABEL_KINDS = ("outage", "partial_outage", "soiling")
 EXPLAINED = 0.7          # inverters down account for this share of a site-level dip: it's theirs
 
@@ -156,6 +158,21 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
     low = meter_dev < METER_LOW
     summary["meter_vs_inverters_normal"] = _r(normal)
     summary["meter_low_days"] = int(low.sum())
+    inv_exp = dv["inv_vs_expected"]
+    inv_exp_normal = float(inv_exp.median()) if inv_exp.notna().sum() >= 30 else np.nan
+
+    def meter_moved(s, e) -> bool:
+        """Meter and inverters disagree; the physics model says which one moved. If the
+        meter stayed on expected and the inverters read high, it's the inverters' data."""
+        days = low.loc[s:e]
+        days = days[days].index
+        site = d.loc[days, "dev"].median()
+        inv = (inv_exp.reindex(days) / inv_exp_normal).median()
+        if pd.isna(site):
+            return False
+        meter_shift = 1 - float(site)
+        inv_shift = abs(float(inv) - 1) if pd.notna(inv) else 0.0
+        return meter_shift >= METER_MOVED and meter_shift >= 2 * inv_shift
 
     def meter_evidence(s, e) -> dict:
         md = meter_dev.loc[s:e].dropna()
@@ -189,11 +206,13 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
     for ev in events:
         s, e = pd.Timestamp(ev.start), pd.Timestamp(ev.end)
         md = meter_dev.loc[s:e].dropna()
-        if ev.kind in RELABEL_KINDS and len(md) and (md < METER_LOW).mean() >= RELABEL_SHARE:
+        if (ev.kind in RELABEL_KINDS and len(md) and (md < METER_LOW).mean() >= RELABEL_SHARE
+                and meter_moved(s, e)):
             result.append(to_meter_fault(ev, s, e))
         else:
             result.append(ev)
     covered = [(pd.Timestamp(ev.start), pd.Timestamp(ev.end)) for ev in result]
+    readings_high = 0
     for s, e in _day_runs(low, max_gap=METER_MAX_GAP):
         n = int(low.loc[s:e].sum())
         severe = (meter_dev.loc[s:e] < METER_SEVERE).any()
@@ -201,7 +220,13 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
             continue
         if any(cs <= e and ce >= s for cs, ce in covered):
             continue  # a site-level event already covers it (relabelled above if the meter explains it)
+        if not meter_moved(s, e):
+            readings_high += int(low.loc[s:e].sum())
+            continue
         result.append(to_meter_fault(None, s, e))
+    # Days the inverters' own readings ran high against both the meter and the model:
+    # a monitoring-data quirk worth knowing about, but nothing to send a technician to
+    summary["inverter_readings_high_days"] = readings_high
 
     # ---- inverter outages
     table = None
