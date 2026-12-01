@@ -193,6 +193,10 @@ def _evidence_lines(event: dict) -> list[str]:
                      f"{100 * ev['meter_vs_inverters']:.0f}% of what it normally does for the inverters' output"
                      + (f", while the inverters made {100 * ev['inverters_vs_expected']:.0f}% of expected"
                         if ev.get("inverters_vs_expected") is not None else "") + ".")
+    if ev.get("meter_vs_its_usual") is not None and ev.get("inverters_vs_their_usual") is not None:
+        lines.append(f"Against the physics model, the meter read {100 * ev['meter_vs_its_usual']:.0f}% of its usual "
+                     f"level and the inverters {100 * ev['inverters_vs_their_usual']:.0f}% of theirs: the meter is the "
+                     "one that moved.")
     if ev.get("unrecorded_kwh_est"):
         lines.append(f"About {ev['unrecorded_kwh_est']:,.0f} kWh the inverters produced didn't show up on the meter.")
     if ev.get("snow_depth_max_mm") is not None:

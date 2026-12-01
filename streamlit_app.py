@@ -476,9 +476,12 @@ with tab_site:
                    "inverter capacity is down on average." if inv_meta.get("inverter_capacity_down_on_ok_days_pct") is not None else ""))
         normal = inv_meta.get("meter_vs_inverters_normal")
         if normal:
+            high = inv_meta.get("inverter_readings_high_days") or 0
             st.caption(f"**Meter check:** the revenue meter normally records {normal:.1%} of the inverters' total. "
-                       f"It read more than 10% under that on **{inv_meta.get('meter_low_days', 0)}** days; stretches of "
-                       "those become metering-fault tickets.")
+                       f"It read more than 10% under that on **{inv_meta.get('meter_low_days', 0)}** days. Where the "
+                       "meter was the one off from expected, those stretches became metering-fault tickets"
+                       + (f"; on **{high}** of the days the meter matched expected and the inverters' own readings "
+                          "ran high instead, a monitoring quirk rather than a site problem." if high else "."))
 
     # ---- problems table
     st.markdown("#### Problems found")

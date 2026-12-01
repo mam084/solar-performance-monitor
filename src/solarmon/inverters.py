@@ -158,21 +158,27 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
     low = meter_dev < METER_LOW
     summary["meter_vs_inverters_normal"] = _r(normal)
     summary["meter_low_days"] = int(low.sum())
+    # Each signal against its own recent level (90-day rolling median of agreeing days),
+    # as the site-level `dev` already is for the meter: the model's fit drifts with season
     inv_exp = dv["inv_vs_expected"]
-    inv_exp_normal = float(inv_exp.median()) if inv_exp.notna().sum() >= 30 else np.nan
+    inv_base = (inv_exp.where(~low).rolling("90D", min_periods=15).median().shift(1)
+                .fillna(inv_exp.where(~low).median()))
+    inv_dev = inv_exp / inv_base
+    shifts: dict = {}
 
     def meter_moved(s, e) -> bool:
         """Meter and inverters disagree; the physics model says which one moved. If the
-        meter stayed on expected and the inverters read high, it's the inverters' data."""
+        meter stayed on its usual level and the inverters read high, it's the inverters' data."""
         days = low.loc[s:e]
         days = days[days].index
-        site = d.loc[days, "dev"].median()
-        inv = (inv_exp.reindex(days) / inv_exp_normal).median()
+        site = d["dev"].reindex(days).median()
+        inv = inv_dev.reindex(days).median()
         if pd.isna(site):
             return False
         meter_shift = 1 - float(site)
-        inv_shift = abs(float(inv) - 1) if pd.notna(inv) else 0.0
-        return meter_shift >= METER_MOVED and meter_shift >= 2 * inv_shift
+        inv_shift = float(inv) - 1 if pd.notna(inv) else 0.0
+        shifts[s] = {"meter_vs_its_usual": _r(1 - meter_shift), "inverters_vs_their_usual": _r(1 + inv_shift)}
+        return meter_shift >= METER_MOVED and meter_shift >= 2 * abs(inv_shift)
 
     def meter_evidence(s, e) -> dict:
         md = meter_dev.loc[s:e].dropna()
@@ -195,6 +201,7 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
                     **meter_evidence(s, e)}
         if ev is not None:
             evidence["site_level_label"] = ev.label
+        evidence.update(shifts.get(s, {}))
         active = bool(e >= last_day - pd.Timedelta(days=1))
         return Event(site_id=site_id, kind="meter_fault", start=s.strftime("%Y-%m-%d"),
                      end=e.strftime("%Y-%m-%d"), days=(e - s).days + 1, active=active,
