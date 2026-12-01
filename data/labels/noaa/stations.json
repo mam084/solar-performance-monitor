@@ -1,0 +1,70 @@
+{
+ "2107": [
+  {
+   "station": "USC00041948",
+   "km": 23.2,
+   "name": "COLUSA 2 SSW"
+  },
+  {
+   "station": "USC00041806",
+   "km": 38.3,
+   "name": "CLEARLAKE 4 SE"
+  },
+  {
+   "station": "US1CACL0001",
+   "km": 39.4,
+   "name": "MAXWELL 5.1 N"
+  }
+ ],
+ "4902": [
+  {
+   "station": "US1MDMG0001",
+   "km": 3.6,
+   "name": "MONTGOMERY VILLAGE 1.3 SSW"
+  },
+  {
+   "station": "US1MDMG0062",
+   "km": 5.7,
+   "name": "ROCKVILLE 1.8 W"
+  },
+  {
+   "station": "US1MDMG0063",
+   "km": 5.8,
+   "name": "GAITHERSBURG 3.1 NE"
+  }
+ ],
+ "4903": [
+  {
+   "station": "US1MDMG0001",
+   "km": 3.3,
+   "name": "MONTGOMERY VILLAGE 1.3 SSW"
+  },
+  {
+   "station": "US1MDMG0063",
+   "km": 5.5,
+   "name": "GAITHERSBURG 3.1 NE"
+  },
+  {
+   "station": "US1MDMG0062",
+   "km": 6.1,
+   "name": "ROCKVILLE 1.8 W"
+  }
+ ],
+ "1430": [
+  {
+   "station": "US1COJF0330",
+   "km": 1.9,
+   "name": "GOLDEN 2.9 ENE"
+  },
+  {
+   "station": "US1COJF0290",
+   "km": 3.0,
+   "name": "WHEAT RIDGE 2.8 WSW"
+  },
+  {
+   "station": "USC00054762",
+   "km": 4.9,
+   "name": "LAKEWOOD"
+  }
+ ]
+}

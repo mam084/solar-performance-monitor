@@ -1,0 +1,1495 @@
+{
+ "4902": {
+  "inverter": {
+   "episodes": [
+    {
+     "start": "2015-02-20",
+     "end": "2015-02-20",
+     "days": 1,
+     "logged_down_share": 1.0,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2015-02-24",
+     "end": "2015-02-25",
+     "days": 2,
+     "logged_down_share": 0.88,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2015-03-29",
+     "end": "2015-03-29",
+     "days": 1,
+     "logged_down_share": 1.0,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2015-08-25",
+     "end": "2015-08-25",
+     "days": 1,
+     "logged_down_share": 0.62,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2017-05-28",
+     "end": "2017-05-29",
+     "days": 2,
+     "logged_down_share": 1.0,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    }
+   ],
+   "recall": "5/5",
+   "minor_fault_days": 17,
+   "minor_fault_days_in_an_event": 7,
+   "door_open_days": 27,
+   "outage_type_events": [
+    {
+     "kind": "outage",
+     "start": "2014-10-24",
+     "end": "2014-10-26",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-01-06",
+     "end": "2015-01-09",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-01-21",
+     "end": "2015-01-22",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-01-27",
+     "end": "2015-01-27",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-01-28",
+     "end": "2015-01-30",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-02-17",
+     "end": "2015-02-19",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-02-19",
+     "end": "2015-02-20",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-02-24",
+     "end": "2015-02-26",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-03-06",
+     "end": "2015-03-07",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-03-29",
+     "end": "2015-03-30",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-04-18",
+     "end": "2015-04-21",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2015-05-07",
+     "end": "2015-05-15",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2015-06-13",
+     "end": "2015-06-20",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-08-25",
+     "end": "2015-09-02",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": true
+    },
+    {
+     "kind": "outage",
+     "start": "2015-09-08",
+     "end": "2015-09-08",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": true
+    },
+    {
+     "kind": "outage",
+     "start": "2015-10-23",
+     "end": "2015-10-26",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-11-02",
+     "end": "2015-11-06",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-11-08",
+     "end": "2015-11-09",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-11-11",
+     "end": "2015-11-18",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2015-11-20",
+     "end": "2015-11-28",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": true
+    },
+    {
+     "kind": "outage",
+     "start": "2015-12-03",
+     "end": "2015-12-04",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2016-01-24",
+     "end": "2016-01-25",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2016-01-26",
+     "end": "2016-01-31",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2016-02-09",
+     "end": "2016-02-13",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2016-04-15",
+     "end": "2016-04-18",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2016-05-04",
+     "end": "2016-05-04",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2016-10-14",
+     "end": "2016-10-17",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2017-05-28",
+     "end": "2017-05-30",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2017-10-20",
+     "end": "2017-10-23",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2017-12-10",
+     "end": "2017-12-11",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    }
+   ]
+  },
+  "noaa": {
+   "snow_events": {
+    "confirmed": "8/8",
+    "no_station_report": 0,
+    "rows": [
+     {
+      "start": "2015-01-06",
+      "end": "2015-01-09",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-01-21",
+      "end": "2015-01-22",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-01-27",
+      "end": "2015-01-27",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-01-28",
+      "end": "2015-01-30",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-17",
+      "end": "2015-02-19",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2016-01-24",
+      "end": "2016-01-25",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2016-01-26",
+      "end": "2016-01-31",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2017-12-10",
+      "end": "2017-12-11",
+      "snow_recorded": true,
+      "station_reported": true
+     }
+    ]
+   },
+   "outages_with_snow_on_ground": [],
+   "soiling": {
+    "events": 1,
+    "sharp_recoveries_with_5mm_rain": "0/0",
+    "rows": [
+     {
+      "start": "2016-04-18",
+      "end": "2016-04-27",
+      "recovered_to": 0.904,
+      "rain_mm_near_end": 28.7
+     }
+    ]
+   }
+  }
+ },
+ "4903": {
+  "inverter": {
+   "episodes": [
+    {
+     "start": "2017-12-27",
+     "end": "2018-01-09",
+     "days": 14,
+     "logged_down_share": 0.93,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2018-01-18",
+     "end": "2018-01-25",
+     "days": 8,
+     "logged_down_share": 1.0,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2018-01-30",
+     "end": "2018-02-02",
+     "days": 4,
+     "logged_down_share": 0.66,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2018-02-06",
+     "end": "2018-02-09",
+     "days": 4,
+     "logged_down_share": 0.75,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    },
+    {
+     "start": "2018-02-12",
+     "end": "2018-02-13",
+     "days": 2,
+     "logged_down_share": 1.0,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": true
+    },
+    {
+     "start": "2018-03-02",
+     "end": "2018-03-14",
+     "days": 13,
+     "logged_down_share": 1.0,
+     "detected": true,
+     "detected_as": "Full outage",
+     "door_opened_within_3d": false
+    }
+   ],
+   "recall": "6/6",
+   "minor_fault_days": 17,
+   "minor_fault_days_in_an_event": 9,
+   "door_open_days": 13,
+   "outage_type_events": [
+    {
+     "kind": "outage",
+     "start": "2015-01-06",
+     "end": "2015-01-09",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-01-27",
+     "end": "2015-01-27",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-01-28",
+     "end": "2015-01-30",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-02-15",
+     "end": "2015-02-20",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-02-22",
+     "end": "2015-02-28",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-03-02",
+     "end": "2015-03-04",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2015-03-06",
+     "end": "2015-03-08",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2016-01-27",
+     "end": "2016-02-02",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2016-02-09",
+     "end": "2016-02-11",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2017-03-14",
+     "end": "2017-03-17",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2017-06-02",
+     "end": "2017-06-04",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2017-10-20",
+     "end": "2017-10-23",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": true,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "snow",
+     "start": "2017-12-10",
+     "end": "2017-12-11",
+     "inverter_logged_fault": false,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2017-12-27",
+     "end": "2018-01-09",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2018-01-17",
+     "end": "2018-01-25",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2018-01-30",
+     "end": "2018-01-31",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2018-02-06",
+     "end": "2018-02-06",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2018-02-08",
+     "end": "2018-02-09",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    },
+    {
+     "kind": "outage",
+     "start": "2018-02-12",
+     "end": "2018-02-13",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": true
+    },
+    {
+     "kind": "outage",
+     "start": "2018-03-01",
+     "end": "2018-03-14",
+     "inverter_logged_fault": true,
+     "inverter_log_missing": false,
+     "door_opened_within_3d": false
+    }
+   ]
+  },
+  "noaa": {
+   "snow_events": {
+    "confirmed": "9/9",
+    "no_station_report": 0,
+    "rows": [
+     {
+      "start": "2015-01-27",
+      "end": "2015-01-27",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-01-28",
+      "end": "2015-01-30",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-15",
+      "end": "2015-02-20",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-22",
+      "end": "2015-02-28",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-03-02",
+      "end": "2015-03-04",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-03-06",
+      "end": "2015-03-08",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2016-02-09",
+      "end": "2016-02-11",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2017-03-14",
+      "end": "2017-03-17",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2017-12-10",
+      "end": "2017-12-11",
+      "snow_recorded": true,
+      "station_reported": true
+     }
+    ]
+   },
+   "outages_with_snow_on_ground": []
+  }
+ },
+ "2107": {
+  "inverters": {
+   "days_scored": 2628,
+   "days_with_an_inverter_down": 1236,
+   "inverter_capacity_down_on_ok_days_pct": 3.2,
+   "chronic_shortfall_pct": 6.76,
+   "recall_by_size": {
+    "1-2 of 24 down": {
+     "days": 972,
+     "in_an_event": 118
+    },
+    "3-5 of 24 down": {
+     "days": 239,
+     "in_an_event": 45
+    },
+    "6-11 of 24 down": {
+     "days": 19,
+     "in_an_event": 6
+    },
+    "12-24 of 24 down": {
+     "days": 6,
+     "in_an_event": 6
+    }
+   },
+   "meter_vs_inverters_normal": 0.984,
+   "events": [
+    {
+     "kind": "sensor_fault",
+     "start": "2018-01-17",
+     "end": "2018-01-22",
+     "days": 6,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2018-03-27",
+     "end": "2018-03-29",
+     "days": 3,
+     "inverters_down_mean": null,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2018-03-31",
+     "end": "2018-04-02",
+     "days": 3,
+     "inverters_down_mean": null,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2018-04-05",
+     "end": "2018-04-07",
+     "days": 3,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.982
+    },
+    {
+     "kind": "outage",
+     "start": "2018-04-07",
+     "end": "2018-04-09",
+     "days": 3,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.982
+    },
+    {
+     "kind": "soiling",
+     "start": "2018-04-09",
+     "end": "2018-04-11",
+     "days": 3,
+     "inverters_down_mean": 4.0,
+     "meter_vs_inverters": 0.831
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2018-04-13",
+     "end": "2018-04-22",
+     "days": 10,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 1.015
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2018-07-26",
+     "end": "2018-08-14",
+     "days": 20,
+     "inverters_down_mean": 3.5,
+     "meter_vs_inverters": 0.99
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2018-09-25",
+     "end": "2018-09-27",
+     "days": 3,
+     "inverters_down_mean": 0.3,
+     "meter_vs_inverters": 0.986
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2018-10-02",
+     "end": "2018-10-24",
+     "days": 23,
+     "inverters_down_mean": 0.4,
+     "meter_vs_inverters": 1.004
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2018-11-01",
+     "end": "2018-11-03",
+     "days": 3,
+     "inverters_down_mean": null,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "soiling",
+     "start": "2018-11-13",
+     "end": "2018-11-16",
+     "days": 4,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.921
+    },
+    {
+     "kind": "outage",
+     "start": "2019-02-22",
+     "end": "2019-02-23",
+     "days": 2,
+     "inverters_down_mean": 3.0,
+     "meter_vs_inverters": 0.0
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2019-07-25",
+     "end": "2019-07-30",
+     "days": 6,
+     "inverters_down_mean": 0.5,
+     "meter_vs_inverters": 1.027
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2019-11-11",
+     "end": "2019-11-13",
+     "days": 3,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.94
+    },
+    {
+     "kind": "outage",
+     "start": "2020-01-09",
+     "end": "2020-01-09",
+     "days": 1,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.0
+    },
+    {
+     "kind": "outage",
+     "start": "2020-01-18",
+     "end": "2020-01-18",
+     "days": 1,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.0
+    },
+    {
+     "kind": "soiling",
+     "start": "2020-05-11",
+     "end": "2020-05-14",
+     "days": 4,
+     "inverters_down_mean": 0.8,
+     "meter_vs_inverters": 0.901
+    },
+    {
+     "kind": "soiling",
+     "start": "2020-10-20",
+     "end": "2020-10-23",
+     "days": 4,
+     "inverters_down_mean": 0.2,
+     "meter_vs_inverters": 0.947
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2020-11-11",
+     "end": "2020-11-13",
+     "days": 3,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": 0.796
+    },
+    {
+     "kind": "data_gap",
+     "start": "2021-07-16",
+     "end": "2021-07-17",
+     "days": 2,
+     "inverters_down_mean": null,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2021-08-06",
+     "end": "2021-08-09",
+     "days": 4,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.011
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2021-09-18",
+     "end": "2021-09-21",
+     "days": 4,
+     "inverters_down_mean": 2.3,
+     "meter_vs_inverters": 2.025
+    },
+    {
+     "kind": "outage",
+     "start": "2021-10-20",
+     "end": "2021-10-22",
+     "days": 3,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": 0.968
+    },
+    {
+     "kind": "soiling",
+     "start": "2022-05-09",
+     "end": "2022-05-14",
+     "days": 6,
+     "inverters_down_mean": 1.8,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2022-06-08",
+     "end": "2022-06-16",
+     "days": 9,
+     "inverters_down_mean": null,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2022-08-18",
+     "end": "2022-08-21",
+     "days": 4,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.003
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2022-09-04",
+     "end": "2022-09-06",
+     "days": 3,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 1.0
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2022-10-23",
+     "end": "2022-10-25",
+     "days": 3,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": 1.001
+    },
+    {
+     "kind": "outage",
+     "start": "2023-03-18",
+     "end": "2023-03-19",
+     "days": 2,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.0
+    },
+    {
+     "kind": "data_gap",
+     "start": "2023-05-12",
+     "end": "2023-05-12",
+     "days": 1,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "soiling",
+     "start": "2023-05-30",
+     "end": "2023-06-02",
+     "days": 4,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.922
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2023-06-07",
+     "end": "2023-06-09",
+     "days": 3,
+     "inverters_down_mean": 2.0,
+     "meter_vs_inverters": 0.943
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2023-06-30",
+     "end": "2023-07-11",
+     "days": 12,
+     "inverters_down_mean": 5.6,
+     "meter_vs_inverters": 1.002
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2023-07-26",
+     "end": "2023-07-29",
+     "days": 4,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.826
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2023-11-02",
+     "end": "2023-11-09",
+     "days": 8,
+     "inverters_down_mean": 22.0,
+     "meter_vs_inverters": null
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2024-10-29",
+     "end": "2024-11-02",
+     "days": 5,
+     "inverters_down_mean": 0.0,
+     "meter_vs_inverters": 1.004
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2025-05-06",
+     "end": "2025-08-20",
+     "days": 107,
+     "inverters_down_mean": 0.6,
+     "meter_vs_inverters": 0.833
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2025-09-07",
+     "end": "2025-09-09",
+     "days": 3,
+     "inverters_down_mean": 1.0,
+     "meter_vs_inverters": 0.746
+    },
+    {
+     "kind": "sensor_fault",
+     "start": "2025-09-11",
+     "end": "2025-10-06",
+     "days": 26,
+     "inverters_down_mean": 2.4,
+     "meter_vs_inverters": 1.001
+    }
+   ]
+  },
+  "noaa": {
+   "outages_with_snow_on_ground": [],
+   "soiling": {
+    "events": 6,
+    "sharp_recoveries_with_5mm_rain": "1/2",
+    "rows": [
+     {
+      "start": "2018-04-09",
+      "end": "2018-04-11",
+      "recovered_to": 0.726,
+      "rain_mm_near_end": 7.9
+     },
+     {
+      "start": "2018-11-13",
+      "end": "2018-11-16",
+      "recovered_to": 1.026,
+      "rain_mm_near_end": 10.1
+     },
+     {
+      "start": "2020-05-11",
+      "end": "2020-05-14",
+      "recovered_to": 0.958,
+      "rain_mm_near_end": 8.9
+     },
+     {
+      "start": "2020-10-20",
+      "end": "2020-10-23",
+      "recovered_to": 0.928,
+      "rain_mm_near_end": 0.0
+     },
+     {
+      "start": "2022-05-09",
+      "end": "2022-05-14",
+      "recovered_to": 1.02,
+      "rain_mm_near_end": 1.5
+     },
+     {
+      "start": "2023-05-30",
+      "end": "2023-06-02",
+      "recovered_to": 0.941,
+      "rain_mm_near_end": 0.1
+     }
+    ]
+   }
+  }
+ },
+ "1430": {
+  "noaa": {
+   "snow_events": {
+    "confirmed": "44/44",
+    "no_station_report": 0,
+    "rows": [
+     {
+      "start": "2009-04-04",
+      "end": "2009-04-04",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-04-17",
+      "end": "2009-04-17",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-11-14",
+      "end": "2009-11-16",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-12-02",
+      "end": "2009-12-02",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-12-04",
+      "end": "2009-12-06",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-12-05",
+      "end": "2009-12-07",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2009-12-08",
+      "end": "2009-12-10",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2010-01-04",
+      "end": "2010-01-12",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2010-02-07",
+      "end": "2010-02-09",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2010-02-19",
+      "end": "2010-02-22",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2010-03-19",
+      "end": "2010-03-19",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2010-12-17",
+      "end": "2010-12-19",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2011-01-09",
+      "end": "2011-01-11",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2011-01-31",
+      "end": "2011-02-04",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2011-02-03",
+      "end": "2011-02-06",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2011-02-08",
+      "end": "2011-02-08",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2012-02-07",
+      "end": "2012-02-08",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2012-10-25",
+      "end": "2012-10-26",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2012-11-11",
+      "end": "2012-11-11",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-01-12",
+      "end": "2013-01-14",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-01-29",
+      "end": "2013-01-30",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-03-23",
+      "end": "2013-03-25",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-04-15",
+      "end": "2013-04-17",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-11-21",
+      "end": "2013-11-21",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-11-22",
+      "end": "2013-11-30",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-12-04",
+      "end": "2013-12-05",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2013-12-06",
+      "end": "2013-12-08",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-01-31",
+      "end": "2014-02-04",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-02-04",
+      "end": "2014-02-07",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-02-26",
+      "end": "2014-03-02",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-11-11",
+      "end": "2014-11-13",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-12-22",
+      "end": "2014-12-23",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-12-26",
+      "end": "2014-12-27",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2014-12-29",
+      "end": "2014-12-31",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-01-21",
+      "end": "2015-01-22",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-01",
+      "end": "2015-02-02",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-16",
+      "end": "2015-02-17",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-21",
+      "end": "2015-02-23",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-02-26",
+      "end": "2015-03-01",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-12-13",
+      "end": "2015-12-16",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-12-26",
+      "end": "2015-12-26",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2015-12-27",
+      "end": "2015-12-29",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2016-02-02",
+      "end": "2016-02-04",
+      "snow_recorded": true,
+      "station_reported": true
+     },
+     {
+      "start": "2016-12-07",
+      "end": "2016-12-09",
+      "snow_recorded": true,
+      "station_reported": true
+     }
+    ]
+   },
+   "outages_with_snow_on_ground": [
+    {
+     "kind": "outage",
+     "start": "2011-10-26",
+     "end": "2011-10-27",
+     "max_snow_depth_mm": 191.0
+    },
+    {
+     "kind": "outage",
+     "start": "2012-01-11",
+     "end": "2012-01-12",
+     "max_snow_depth_mm": 127.0
+    },
+    {
+     "kind": "outage",
+     "start": "2014-01-04",
+     "end": "2014-01-05",
+     "max_snow_depth_mm": 102.0
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2014-03-08",
+     "end": "2014-03-11",
+     "max_snow_depth_mm": 76.0
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2014-11-14",
+     "end": "2014-11-16",
+     "max_snow_depth_mm": 127.0
+    },
+    {
+     "kind": "partial_outage",
+     "start": "2015-03-31",
+     "end": "2015-04-04",
+     "max_snow_depth_mm": 64.0
+    },
+    {
+     "kind": "outage",
+     "start": "2015-11-27",
+     "end": "2015-12-02",
+     "max_snow_depth_mm": 191.0
+    },
+    {
+     "kind": "outage",
+     "start": "2016-01-08",
+     "end": "2016-01-09",
+     "max_snow_depth_mm": 102.0
+    },
+    {
+     "kind": "outage",
+     "start": "2016-01-31",
+     "end": "2016-02-01",
+     "max_snow_depth_mm": 89.0
+    },
+    {
+     "kind": "outage",
+     "start": "2016-12-17",
+     "end": "2016-12-18",
+     "max_snow_depth_mm": 292.0
+    },
+    {
+     "kind": "outage",
+     "start": "2017-01-05",
+     "end": "2017-01-07",
+     "max_snow_depth_mm": 152.0
+    }
+   ],
+   "soiling": {
+    "events": 16,
+    "sharp_recoveries_with_5mm_rain": "6/12",
+    "rows": [
+     {
+      "start": "2009-06-29",
+      "end": "2009-07-05",
+      "recovered_to": 0.994,
+      "rain_mm_near_end": 12.6
+     },
+     {
+      "start": "2009-08-04",
+      "end": "2009-08-07",
+      "recovered_to": 1.004,
+      "rain_mm_near_end": 3.3
+     },
+     {
+      "start": "2009-10-21",
+      "end": "2009-10-25",
+      "recovered_to": 0.984,
+      "rain_mm_near_end": 17.8
+     },
+     {
+      "start": "2009-12-21",
+      "end": "2009-12-23",
+      "recovered_to": 1.031,
+      "rain_mm_near_end": 7.2
+     },
+     {
+      "start": "2010-10-07",
+      "end": "2010-11-02",
+      "recovered_to": 0.885,
+      "rain_mm_near_end": 0.0
+     },
+     {
+      "start": "2010-11-04",
+      "end": "2010-12-14",
+      "recovered_to": null,
+      "rain_mm_near_end": 0.5
+     },
+     {
+      "start": "2011-11-28",
+      "end": "2011-12-05",
+      "recovered_to": 1.001,
+      "rain_mm_near_end": 3.6
+     },
+     {
+      "start": "2013-02-07",
+      "end": "2013-02-15",
+      "recovered_to": 0.992,
+      "rain_mm_near_end": 9.9
+     },
+     {
+      "start": "2014-02-07",
+      "end": "2014-02-10",
+      "recovered_to": 0.998,
+      "rain_mm_near_end": 0.0
+     },
+     {
+      "start": "2015-01-04",
+      "end": "2015-01-09",
+      "recovered_to": 0.88,
+      "rain_mm_near_end": 1.4
+     },
+     {
+      "start": "2015-02-02",
+      "end": "2015-02-05",
+      "recovered_to": 1.021,
+      "rain_mm_near_end": 3.5
+     },
+     {
+      "start": "2015-03-01",
+      "end": "2015-03-04",
+      "recovered_to": 0.985,
+      "rain_mm_near_end": 1.8
+     },
+     {
+      "start": "2016-11-13",
+      "end": "2016-11-16",
+      "recovered_to": 0.962,
+      "rain_mm_near_end": 5.5
+     },
+     {
+      "start": "2017-02-23",
+      "end": "2017-02-27",
+      "recovered_to": 0.992,
+      "rain_mm_near_end": 4.5
+     },
+     {
+      "start": "2017-04-01",
+      "end": "2017-04-04",
+      "recovered_to": 0.996,
+      "rain_mm_near_end": 15.2
+     },
+     {
+      "start": "2017-10-06",
+      "end": "2017-10-09",
+      "recovered_to": 1.001,
+      "rain_mm_near_end": 17.0
+     }
+    ]
+   }
+  }
+ }
+}
