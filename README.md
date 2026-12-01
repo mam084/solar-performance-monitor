@@ -12,10 +12,10 @@ Built on NREL's public [PVDAQ](https://data.openei.org/submissions/4568) dataset
 
 | Site | Data | Model error, full-health days | Chronic shortfall | Events | Notes |
 |---|---|---|---|---|---|
-| 2107 Farm Solar Array, CA (fixed) | 2018–2025 | 4.5% (ML adopted) | 6.8%, ~108 MWh/yr | 40 | sensor dropouts; 107-day shortfall in 2025 that inverter data traces to the meter |
+| 2107 Farm Solar Array, CA (fixed) | 2018–2025 | 4.5% (ML adopted) | 6.8%, ~108 MWh/yr | 189 | 24 inverters logged: 138 single-inverter outages, 23 metering faults (incl. 107 days in 2025); sensor dropouts |
 | 4902 NIST Ground, MD (fixed) | 2014–2018 | 3.3% (ML adopted) | 2.5% | 31 | 8 snow events; logger on standard time |
 | 4903 NIST Roof, MD (fixed) | 2014–2018 | 2.7% | 2.1% | 20 | 9 snow events |
-| 1430 NREL Mesa, CO (tracker) | 2009–2017 | 4.4% (ML adopted) | 3.0% | 112 | 41 snow events; one of two inverters metered |
+| 1430 NREL Mesa, CO (tracker) | 2009–2017 | 4.4% (ML adopted) | 3.0% | 112 | 60 snow events (NOAA snow depth catches buried panels); one of two inverters metered |
 
 **What it does on the demo fleet:**
 
