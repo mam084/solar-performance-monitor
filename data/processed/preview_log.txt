@@ -222,7 +222,6 @@ Buildable, but review the warnings first: python -m solarmon.pipeline build 2107
   2020-05-11 to 2020-05-14  Metering fault             medium           0 kWh
   2020-05-21 to 2020-06-01  Inverter outage            medium         984 kWh
   2020-06-03 to 2020-06-08  Inverter outage            low            948 kWh
-  2020-06-10 to 2020-09-04  Metering fault             medium           0 kWh
   2020-07-23 to 2020-07-28  Inverter outage            low            794 kWh
   2020-07-23 to 2020-07-28  Inverter outage            low            805 kWh
   2020-09-15 to 2020-10-13  Metering fault             medium           0 kWh
@@ -426,7 +425,7 @@ Ready: python -m solarmon.pipeline build 4903
 |---|---|---|
 | ➖ 1367 | skipped | no column mapping yet (stays on demo data) |
 | ✅ 1430 | built | 2009-02-13 to 2017-11-21, 112 events, nRMSE 6.4%; preflight warnings: file clocks, coverage |
-| ✅ 2107 | built | 2018-01-17 to 2025-12-31, 191 events, nRMSE 9.8%; preflight warnings: accuracy |
+| ✅ 2107 | built | 2018-01-17 to 2025-12-31, 190 events, nRMSE 9.8%; preflight warnings: accuracy |
 | ✅ 4902 | built | 2014-07-29 to 2018-03-15, 31 events, nRMSE 7.8% |
 | ✅ 4903 | built | 2014-07-29 to 2018-03-15, 20 events, nRMSE 4.0% |
 
@@ -438,7 +437,7 @@ tests/test_warehouse.py: 1 warning
 
 tests/test_detection_and_tickets.py: 16 warnings
 tests/test_health.py: 2 warnings
-tests/test_inverters_and_weather.py: 7 warnings
+tests/test_inverters_and_weather.py: 8 warnings
 tests/test_ml.py: 2 warnings
 tests/test_pipeline.py: 1 warning
 tests/test_preflight.py: 2 warnings
@@ -459,4 +458,4 @@ tests/test_warehouse.py: 40 warnings
     object_cols = df.select_dtypes(include=["object"]).columns
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-77 passed, 247 warnings in 88.14s (0:01:28)
+78 passed, 252 warnings in 100.71s (0:01:40)
