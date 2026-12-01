@@ -1,4 +1,4 @@
-_Last run: 2026-12-01 09:45 UTC_
+_Last run: 2026-12-01 09:53 UTC_
 
 ### Data update
 
@@ -6,6 +6,6 @@ _Last run: 2026-12-01 09:45 UTC_
 |---|---|---|
 | ➖ 1367 | skipped | no column mapping yet (stays on demo data) |
 | ✅ 1430 | built | 2009-02-13 to 2017-11-21, 112 events, nRMSE 6.4%; preflight warnings: file clocks, coverage |
-| ✅ 2107 | built | 2018-01-17 to 2025-12-31, 295 events, nRMSE 9.8%; preflight warnings: accuracy |
+| ✅ 2107 | built | 2018-01-17 to 2025-12-31, 191 events, nRMSE 9.8%; preflight warnings: accuracy |
 | ✅ 4902 | built | 2014-07-29 to 2018-03-15, 31 events, nRMSE 7.8% |
 | ✅ 4903 | built | 2014-07-29 to 2018-03-15, 20 events, nRMSE 4.0% |

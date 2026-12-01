@@ -146,269 +146,172 @@ Buildable, but review the warnings first: python -m solarmon.pipeline build 2107
   model error on full-health days 4.5%, chronic shortfall 6.8% (~108 MWh/yr)
   ML residual model: adopted (cut held-out 15-min error by 14% without making daily scatter worse)
   2018-01-17 to 2018-01-22  Irradiance sensor fault    medium           0 kWh
-  2018-03-19 to 2018-03-26  Inverter outage            medium         878 kWh
-  2018-03-19 to 2018-03-26  Inverter outage            medium         929 kWh
+  2018-03-12 to 2018-04-03  Inverter outage            medium         155 kWh
+  2018-03-12 to 2018-04-03  Inverter outage            medium       1,020 kWh
+  2018-03-12 to 2018-04-03  Inverter outage            medium       1,068 kWh
+  2018-03-19 to 2018-04-03  Inverter outage            medium          46 kWh
+  2018-03-19 to 2018-04-03  Inverter outage            medium          48 kWh
+  2018-03-19 to 2018-04-03  Inverter outage            medium          46 kWh
+  2018-03-26 to 2018-04-13  Inverter outage            medium         901 kWh
+  2018-03-26 to 2018-04-13  Inverter outage            medium         368 kWh
+  2018-03-26 to 2018-04-13  Inverter outage            medium         367 kWh
+  2018-03-26 to 2018-04-03  Inverter outage            medium          24 kWh
   2018-03-27 to 2018-03-29  Irradiance sensor fault    medium           0 kWh
   2018-03-31 to 2018-04-02  Irradiance sensor fault    medium           0 kWh
-  2018-04-03 to 2018-04-13  Inverter outage            medium         892 kWh
-  2018-04-03 to 2018-04-05  Inverter outage            low             85 kWh
-  2018-04-03 to 2018-04-05  Inverter outage            low             85 kWh
+  2018-04-05 to 2018-04-13  Inverter outage            medium         349 kWh
   2018-04-05 to 2018-04-07  Partial outage             high         2,107 kWh
   2018-04-07 to 2018-04-09  Full outage                high        10,166 kWh
   2018-04-09 to 2018-04-11  Soiling / gradual loss     medium       4,933 kWh
-  2018-04-11 to 2018-04-13  Inverter outage            low            280 kWh
-  2018-04-11 to 2018-04-13  Inverter outage            low            283 kWh
-  2018-04-11 to 2018-04-13  Inverter outage            low            281 kWh
   2018-04-13 to 2018-04-22  Irradiance sensor fault    medium           0 kWh
-  2018-04-23 to 2018-05-03  Inverter outage            medium       1,332 kWh
+  2018-04-23 to 2018-05-07  Inverter outage            medium       1,558 kWh
   2018-04-23 to 2018-05-10  Inverter outage            medium       4,001 kWh
-  2018-04-23 to 2018-05-03  Inverter outage            medium       1,337 kWh
-  2018-04-23 to 2018-05-03  Inverter outage            medium       1,332 kWh
-  2018-05-07 to 2018-05-10  Inverter outage            low            397 kWh
-  2018-05-07 to 2018-05-10  Inverter outage            low            392 kWh
-  2018-05-17 to 2018-06-01  Metering fault             medium           0 kWh
+  2018-04-23 to 2018-05-10  Inverter outage            medium       1,734 kWh
+  2018-04-23 to 2018-05-10  Inverter outage            medium       1,724 kWh
+  2018-05-17 to 2018-06-21  Metering fault             medium           0 kWh
   2018-05-29 to 2018-07-09  Inverter outage            medium       9,180 kWh
-  2018-07-05 to 2018-07-07  Metering fault             medium           0 kWh
-  2018-07-23 to 2018-07-26  Inverter outage            low            501 kWh
+  2018-06-30 to 2018-07-07  Metering fault             medium           0 kWh
+  2018-07-13 to 2018-08-01  Inverter outage            medium       1,059 kWh
   2018-07-26 to 2018-08-14  Partial outage             medium       7,943 kWh
-  2018-08-27 to 2018-08-31  Inverter outage            low            684 kWh
-  2018-08-27 to 2018-08-31  Inverter outage            low            709 kWh
-  2018-08-28 to 2018-08-29  Inverter outage            low            327 kWh
-  2018-09-05 to 2018-09-09  Inverter outage            low            452 kWh
-  2018-09-05 to 2018-09-09  Inverter outage            low            459 kWh
+  2018-08-27 to 2018-09-13  Inverter outage            medium       1,287 kWh
+  2018-08-27 to 2018-09-13  Inverter outage            medium       1,326 kWh
   2018-09-25 to 2018-09-27  Partial outage             high         2,513 kWh
   2018-10-02 to 2018-10-24  Irradiance sensor fault    medium           0 kWh
-  2018-10-15 to 2018-10-16  Inverter outage            low            426 kWh
-  2018-10-15 to 2018-10-16  Inverter outage            low            430 kWh
-  2018-10-22 to 2018-10-30  Inverter outage            medium         727 kWh
-  2018-10-22 to 2018-10-30  Inverter outage            medium         741 kWh
+  2018-10-15 to 2018-10-30  Inverter outage            medium       1,153 kWh
+  2018-10-15 to 2018-10-30  Inverter outage            medium       1,170 kWh
   2018-11-01 to 2018-11-03  Irradiance sensor fault    medium           0 kWh
-  2018-11-08 to 2018-12-13  Inverter outage            medium       3,641 kWh
+  2018-11-08 to 2019-01-04  Inverter outage            medium       5,662 kWh
   2018-11-08 to 2018-12-08  Inverter outage            medium       3,073 kWh
   2018-11-13 to 2018-11-16  Metering fault             medium           0 kWh
-  2018-12-17 to 2019-01-04  Inverter outage            medium       2,022 kWh
-  2019-01-10 to 2019-01-13  Inverter outage            low            385 kWh
-  2019-01-12 to 2019-01-13  Inverter outage            low            246 kWh
-  2019-01-17 to 2019-03-14  Inverter outage            medium       6,718 kWh
-  2019-01-17 to 2019-03-14  Inverter outage            medium       6,756 kWh
+  2019-01-10 to 2019-03-14  Inverter outage            medium       7,141 kWh
+  2019-01-12 to 2019-03-14  Inverter outage            medium       6,964 kWh
   2019-01-27 to 2019-03-14  Inverter outage            medium       5,410 kWh
-  2019-02-05 to 2019-02-06  Inverter outage            low            358 kWh
-  2019-02-15 to 2019-02-16  Inverter outage            low            355 kWh
   2019-02-22 to 2019-02-23  Metering fault             medium           0 kWh
-  2019-03-20 to 2019-04-02  Inverter outage            medium       2,171 kWh
-  2019-04-08 to 2019-04-12  Inverter outage            low            988 kWh
-  2019-04-30 to 2019-05-04  Inverter outage            low            651 kWh
-  2019-04-30 to 2019-05-04  Inverter outage            low            663 kWh
-  2019-05-03 to 2019-05-04  Inverter outage            low            470 kWh
-  2019-05-08 to 2019-05-11  Inverter outage            low            908 kWh
-  2019-05-08 to 2019-05-11  Inverter outage            low            943 kWh
-  2019-05-08 to 2019-05-11  Inverter outage            low            946 kWh
-  2019-05-23 to 2019-05-24  Inverter outage            low            482 kWh
-  2019-05-23 to 2019-05-24  Inverter outage            low            480 kWh
-  2019-05-23 to 2019-05-24  Inverter outage            low            485 kWh
-  2019-05-28 to 2019-05-31  Inverter outage            low            659 kWh
-  2019-05-28 to 2019-05-31  Inverter outage            low            677 kWh
-  2019-05-28 to 2019-05-31  Inverter outage            low            688 kWh
-  2019-06-05 to 2019-06-12  Inverter outage            medium       1,378 kWh
-  2019-06-05 to 2019-06-12  Inverter outage            medium       1,411 kWh
-  2019-06-17 to 2019-06-26  Metering fault             medium           0 kWh
+  2019-03-20 to 2019-04-12  Inverter outage            medium       3,159 kWh
+  2019-04-25 to 2019-05-11  Inverter outage            medium       1,600 kWh
+  2019-04-25 to 2019-05-11  Inverter outage            medium       1,824 kWh
+  2019-04-25 to 2019-05-11  Inverter outage            medium       1,840 kWh
+  2019-05-23 to 2019-05-31  Inverter outage            medium       1,141 kWh
+  2019-05-23 to 2019-06-12  Inverter outage            medium       2,535 kWh
+  2019-05-23 to 2019-06-12  Inverter outage            medium       2,584 kWh
+  2019-06-05 to 2019-06-26  Metering fault             medium           0 kWh
   2019-06-18 to 2019-06-26  Inverter outage            medium       2,176 kWh
   2019-06-28 to 2019-07-22  Inverter outage            medium       5,616 kWh
-  2019-07-03 to 2019-07-13  Inverter outage            medium       2,036 kWh
-  2019-07-03 to 2019-07-13  Inverter outage            medium       2,072 kWh
+  2019-06-28 to 2019-07-19  Inverter outage            medium       2,950 kWh
+  2019-06-28 to 2019-07-19  Inverter outage            medium       2,999 kWh
   2019-07-06 to 2019-07-27  Inverter outage            medium       4,571 kWh
-  2019-07-17 to 2019-07-19  Inverter outage            low            676 kWh
-  2019-07-17 to 2019-07-19  Inverter outage            low            683 kWh
   2019-07-25 to 2019-07-30  Irradiance sensor fault    medium           0 kWh
   2019-08-01 to 2019-08-11  Inverter outage            medium       2,150 kWh
   2019-09-05 to 2019-09-11  Inverter outage            medium       1,372 kWh
-  2019-09-11 to 2019-09-12  Inverter outage            low            363 kWh
-  2019-09-11 to 2019-09-12  Inverter outage            low            376 kWh
-  2019-09-11 to 2019-09-12  Inverter outage            low            380 kWh
   2019-09-19 to 2019-09-22  Inverter outage            low            846 kWh
+  2019-09-28 to 2019-10-18  Inverter outage            medium       1,318 kWh
   2019-10-11 to 2019-10-17  Inverter outage            medium         559 kWh
   2019-10-11 to 2019-10-18  Inverter outage            medium         933 kWh
-  2019-10-11 to 2019-10-18  Inverter outage            medium         974 kWh
   2019-10-12 to 2019-10-14  Inverter outage            low            596 kWh
   2019-10-15 to 2019-10-23  Inverter outage            medium       1,620 kWh
-  2019-10-31 to 2019-11-01  Inverter outage            low            356 kWh
-  2019-10-31 to 2019-11-04  Inverter outage            low            530 kWh
-  2019-10-31 to 2019-11-04  Inverter outage            low            543 kWh
+  2019-10-31 to 2019-11-13  Inverter outage            medium         767 kWh
+  2019-10-31 to 2019-11-13  Inverter outage            medium         781 kWh
   2019-11-11 to 2019-11-13  Partial outage             medium       1,225 kWh
-  2019-12-23 to 2020-01-06  Inverter outage            medium       1,511 kWh
-  2020-01-06 to 2020-01-07  Inverter outage            low            266 kWh
+  2019-12-17 to 2020-01-06  Inverter outage            medium       1,587 kWh
   2020-01-09 to 2020-01-09  Metering fault             medium           0 kWh
   2020-01-18 to 2020-01-18  Metering fault             medium           0 kWh
-  2020-01-28 to 2020-01-29  Inverter outage            low            221 kWh
   2020-02-07 to 2020-02-17  Inverter outage            medium       2,130 kWh
+  2020-02-21 to 2020-03-03  Metering fault             medium           0 kWh
   2020-02-24 to 2020-04-02  Inverter outage            medium       7,028 kWh
-  2020-02-27 to 2020-03-03  Metering fault             medium           0 kWh
   2020-03-06 to 2020-03-10  Inverter outage            low            779 kWh
-  2020-03-12 to 2020-03-14  Metering fault             medium           0 kWh
-  2020-04-24 to 2020-04-30  Inverter outage            medium       1,550 kWh
-  2020-04-27 to 2020-04-30  Metering fault             medium           0 kWh
-  2020-05-04 to 2020-05-07  Metering fault             medium           0 kWh
-  2020-05-08 to 2020-05-13  Inverter outage            low          1,097 kWh
+  2020-04-24 to 2020-05-31  Inverter outage            medium       6,038 kWh
   2020-05-11 to 2020-05-14  Metering fault             medium           0 kWh
-  2020-05-17 to 2020-05-31  Inverter outage            medium       3,391 kWh
-  2020-05-29 to 2020-06-01  Inverter outage            low            552 kWh
+  2020-05-21 to 2020-06-01  Inverter outage            medium         984 kWh
   2020-06-03 to 2020-06-08  Inverter outage            low            948 kWh
-  2020-06-03 to 2020-06-04  Inverter outage            low            481 kWh
-  2020-06-10 to 2020-06-13  Metering fault             medium           0 kWh
-  2020-06-20 to 2020-07-02  Metering fault             medium           0 kWh
-  2020-07-06 to 2020-07-13  Metering fault             medium           0 kWh
-  2020-07-07 to 2020-07-08  Inverter outage            low            471 kWh
-  2020-07-17 to 2020-07-22  Metering fault             medium           0 kWh
+  2020-06-10 to 2020-09-04  Metering fault             medium           0 kWh
   2020-07-23 to 2020-07-28  Inverter outage            low            794 kWh
   2020-07-23 to 2020-07-28  Inverter outage            low            805 kWh
-  2020-08-03 to 2020-08-06  Metering fault             medium           0 kWh
-  2020-08-12 to 2020-08-13  Metering fault             medium           0 kWh
-  2020-08-20 to 2020-08-23  Metering fault             medium           0 kWh
-  2020-08-27 to 2020-09-04  Metering fault             medium           0 kWh
-  2020-09-15 to 2020-09-16  Metering fault             medium           0 kWh
-  2020-09-30 to 2020-10-05  Metering fault             medium           0 kWh
+  2020-09-15 to 2020-10-13  Metering fault             medium           0 kWh
   2020-10-17 to 2020-10-20  Inverter outage            low            636 kWh
   2020-10-20 to 2020-10-23  Soiling / gradual loss     medium       2,173 kWh
   2020-11-11 to 2020-11-13  Metering fault             medium           0 kWh
-  2020-11-25 to 2020-11-28  Metering fault             medium           0 kWh
-  2020-12-08 to 2020-12-09  Metering fault             medium           0 kWh
+  2020-11-21 to 2020-11-28  Metering fault             medium           0 kWh
   2020-12-12 to 2020-12-22  Inverter outage            medium       1,200 kWh
-  2020-12-12 to 2020-12-14  Inverter outage            low            244 kWh
   2020-12-26 to 2021-01-11  Inverter outage            medium       1,472 kWh
-  2020-12-29 to 2020-12-30  Metering fault             medium           0 kWh
-  2021-02-18 to 2021-02-20  Metering fault             medium           0 kWh
   2021-03-03 to 2021-03-05  Metering fault             medium           0 kWh
-  2021-03-20 to 2021-03-22  Metering fault             medium           0 kWh
+  2021-03-20 to 2021-04-03  Metering fault             medium           0 kWh
   2021-03-24 to 2021-04-26  Inverter outage            medium       7,793 kWh
-  2021-03-26 to 2021-03-29  Metering fault             medium           0 kWh
-  2021-04-12 to 2021-04-13  Metering fault             medium           0 kWh
-  2021-04-17 to 2021-04-24  Metering fault             medium           0 kWh
-  2021-04-28 to 2021-04-30  Metering fault             medium           0 kWh
-  2021-05-04 to 2021-05-12  Metering fault             medium           0 kWh
-  2021-05-19 to 2021-05-24  Metering fault             medium           0 kWh
-  2021-05-25 to 2021-05-31  Inverter outage            medium         932 kWh
-  2021-05-25 to 2021-05-31  Inverter outage            medium         941 kWh
-  2021-06-07 to 2021-06-18  Inverter outage            medium       1,339 kWh
-  2021-06-18 to 2021-06-19  Inverter outage            low             62 kWh
+  2021-04-12 to 2021-05-24  Metering fault             medium           0 kWh
+  2021-05-17 to 2021-05-31  Inverter outage            medium       1,156 kWh
+  2021-05-17 to 2021-06-18  Inverter outage            medium       2,521 kWh
+  2021-06-12 to 2021-06-19  Inverter outage            medium         290 kWh
   2021-06-21 to 2021-06-29  Inverter outage            medium         839 kWh
-  2021-07-05 to 2021-07-08  Inverter outage            low             60 kWh
-  2021-07-07 to 2021-07-08  Inverter outage            low             35 kWh
-  2021-07-07 to 2021-07-08  Inverter outage            low             37 kWh
-  2021-07-07 to 2021-07-18  Inverter outage            medium         714 kWh
+  2021-06-29 to 2021-07-21  Inverter outage            medium         130 kWh
+  2021-07-07 to 2021-07-25  Inverter outage            medium         919 kWh
   2021-07-16 to 2021-07-17  Monitoring data gap        low              0 kWh
-  2021-07-16 to 2021-07-17  Inverter outage            low             19 kWh
-  2021-07-31 to 2021-08-06  Inverter outage            medium          65 kWh
-  2021-07-31 to 2021-08-06  Inverter outage            medium          66 kWh
-  2021-08-04 to 2021-08-06  Inverter outage            low             42 kWh
+  2021-07-31 to 2021-08-27  Inverter outage            medium         503 kWh
+  2021-07-31 to 2021-08-27  Inverter outage            medium         482 kWh
+  2021-07-31 to 2021-08-27  Inverter outage            medium         512 kWh
   2021-08-06 to 2021-08-09  Partial outage             medium       1,408 kWh
-  2021-08-20 to 2021-09-02  Inverter outage            medium       2,131 kWh
-  2021-08-26 to 2021-08-27  Inverter outage            low            281 kWh
-  2021-08-26 to 2021-08-27  Inverter outage            low            270 kWh
-  2021-08-26 to 2021-08-27  Inverter outage            low            285 kWh
-  2021-08-26 to 2021-08-27  Inverter outage            low            284 kWh
-  2021-08-26 to 2021-08-27  Inverter outage            low            297 kWh
-  2021-09-10 to 2021-09-12  Inverter outage            low            505 kWh
+  2021-08-14 to 2021-08-27  Inverter outage            medium         430 kWh
+  2021-08-20 to 2021-09-12  Inverter outage            medium       2,636 kWh
   2021-09-18 to 2021-09-21  Partial outage             high         3,735 kWh
   2021-09-28 to 2021-10-10  Inverter outage            medium       2,394 kWh
-  2021-10-05 to 2021-10-06  Metering fault             medium           0 kWh
+  2021-09-29 to 2021-10-06  Metering fault             medium           0 kWh
   2021-10-06 to 2021-10-10  Inverter outage            low            813 kWh
   2021-10-20 to 2021-10-22  Full outage                high        19,057 kWh
   2021-11-05 to 2021-11-17  Inverter outage            medium       1,419 kWh
-  2022-03-18 to 2022-03-19  Metering fault             medium           0 kWh
   2022-03-24 to 2022-03-31  Inverter outage            medium       1,282 kWh
-  2022-04-02 to 2022-04-04  Inverter outage            low            364 kWh
+  2022-04-02 to 2022-04-15  Inverter outage            medium         754 kWh
   2022-04-02 to 2022-04-10  Inverter outage            medium       2,006 kWh
+  2022-04-04 to 2022-04-30  Metering fault             medium           0 kWh
   2022-04-05 to 2022-04-10  Inverter outage            low          1,409 kWh
-  2022-04-14 to 2022-04-15  Metering fault             medium           0 kWh
-  2022-04-21 to 2022-04-22  Metering fault             medium           0 kWh
-  2022-04-29 to 2022-04-30  Metering fault             medium           0 kWh
   2022-05-09 to 2022-05-14  Soiling / gradual loss     medium       3,649 kWh
-  2022-05-12 to 2022-05-19  Inverter outage            medium       1,807 kWh
-  2022-05-18 to 2022-05-19  Inverter outage            low            426 kWh
-  2022-05-18 to 2022-05-19  Inverter outage            low            435 kWh
-  2022-05-18 to 2022-05-19  Inverter outage            low            436 kWh
-  2022-05-18 to 2022-05-19  Inverter outage            low            441 kWh
-  2022-05-24 to 2022-06-04  Inverter outage            medium       1,386 kWh
-  2022-05-24 to 2022-06-04  Inverter outage            medium       1,345 kWh
-  2022-05-24 to 2022-06-04  Inverter outage            medium       1,425 kWh
-  2022-05-24 to 2022-06-07  Inverter outage            medium       1,630 kWh
-  2022-05-24 to 2022-06-07  Inverter outage            medium       1,680 kWh
-  2022-06-05 to 2022-06-06  Inverter outage            low            419 kWh
+  2022-05-12 to 2022-06-04  Inverter outage            medium       2,217 kWh
+  2022-05-12 to 2022-06-04  Inverter outage            medium       3,152 kWh
+  2022-05-12 to 2022-06-04  Inverter outage            medium       2,274 kWh
+  2022-05-12 to 2022-06-07  Inverter outage            medium       2,475 kWh
+  2022-05-12 to 2022-06-07  Inverter outage            medium       2,537 kWh
   2022-06-08 to 2022-06-16  Irradiance sensor fault    medium           0 kWh
   2022-06-17 to 2022-06-28  Inverter outage            medium       1,981 kWh
   2022-06-17 to 2022-06-28  Inverter outage            medium       1,990 kWh
   2022-06-17 to 2022-06-29  Inverter outage            medium       2,980 kWh
   2022-06-21 to 2022-06-28  Inverter outage            medium       1,104 kWh
-  2022-07-04 to 2022-07-05  Metering fault             medium           0 kWh
-  2022-07-09 to 2022-07-15  Inverter outage            medium         624 kWh
-  2022-07-15 to 2022-07-28  Inverter outage            medium       1,570 kWh
-  2022-07-15 to 2022-07-28  Inverter outage            medium       1,596 kWh
-  2022-07-20 to 2022-07-28  Inverter outage            medium       1,394 kWh
-  2022-07-25 to 2022-07-26  Inverter outage            low            335 kWh
-  2022-07-25 to 2022-07-28  Inverter outage            low            572 kWh
-  2022-08-02 to 2022-08-05  Inverter outage            low            772 kWh
-  2022-08-03 to 2022-08-05  Inverter outage            low            379 kWh
-  2022-08-03 to 2022-08-05  Inverter outage            low            397 kWh
-  2022-08-16 to 2022-08-19  Inverter outage            low            427 kWh
-  2022-08-16 to 2022-08-19  Inverter outage            low            406 kWh
-  2022-08-16 to 2022-08-19  Inverter outage            low            542 kWh
-  2022-08-16 to 2022-08-19  Inverter outage            low            416 kWh
-  2022-08-16 to 2022-08-19  Inverter outage            low            550 kWh
+  2022-07-09 to 2022-08-05  Inverter outage            medium       2,216 kWh
+  2022-07-09 to 2022-08-05  Inverter outage            medium       2,790 kWh
+  2022-07-15 to 2022-08-05  Inverter outage            medium       1,949 kWh
+  2022-07-15 to 2022-08-03  Inverter outage            medium         934 kWh
+  2022-07-20 to 2022-08-03  Inverter outage            medium         967 kWh
+  2022-08-16 to 2022-09-09  Inverter outage            medium       1,372 kWh
+  2022-08-16 to 2022-09-09  Inverter outage            medium       1,132 kWh
+  2022-08-16 to 2022-09-09  Inverter outage            medium       2,301 kWh
+  2022-08-16 to 2022-08-23  Inverter outage            medium         610 kWh
+  2022-08-16 to 2022-09-09  Inverter outage            medium       2,532 kWh
   2022-08-18 to 2022-08-21  Irradiance sensor fault    medium           0 kWh
-  2022-08-23 to 2022-08-24  Inverter outage            low            388 kWh
-  2022-08-23 to 2022-08-27  Inverter outage            low            612 kWh
-  2022-08-23 to 2022-08-27  Inverter outage            low            810 kWh
   2022-08-24 to 2022-09-12  Inverter outage            medium       3,903 kWh
-  2022-08-31 to 2022-09-03  Inverter outage            low            801 kWh
-  2022-08-31 to 2022-09-03  Inverter outage            low            822 kWh
-  2022-09-01 to 2022-09-02  Inverter outage            low            402 kWh
-  2022-09-01 to 2022-09-02  Inverter outage            low            388 kWh
-  2022-09-01 to 2022-09-03  Inverter outage            low            588 kWh
+  2022-09-01 to 2022-09-09  Inverter outage            medium         739 kWh
   2022-09-04 to 2022-09-06  Irradiance sensor fault    medium           0 kWh
-  2022-09-08 to 2022-09-09  Inverter outage            low            346 kWh
-  2022-09-08 to 2022-09-09  Inverter outage            low            350 kWh
   2022-09-24 to 2022-09-26  Inverter outage            low            659 kWh
-  2022-10-04 to 2022-10-11  Inverter outage            medium         952 kWh
-  2022-10-04 to 2022-10-11  Inverter outage            medium         942 kWh
-  2022-10-04 to 2022-10-11  Inverter outage            medium         950 kWh
-  2022-10-04 to 2022-10-11  Inverter outage            medium         922 kWh
-  2022-10-04 to 2022-10-11  Inverter outage            medium         949 kWh
+  2022-09-30 to 2022-11-03  Inverter outage            medium       1,854 kWh
+  2022-09-30 to 2022-11-01  Inverter outage            medium       1,658 kWh
+  2022-09-30 to 2022-11-03  Inverter outage            medium       1,870 kWh
+  2022-09-30 to 2022-11-01  Inverter outage            medium       1,648 kWh
+  2022-09-30 to 2022-11-03  Inverter outage            medium       2,010 kWh
   2022-10-06 to 2022-10-10  Inverter outage            low            381 kWh
-  2022-10-07 to 2022-10-10  Inverter outage            low            228 kWh
-  2022-10-18 to 2022-10-19  Inverter outage            low            308 kWh
-  2022-10-18 to 2022-10-19  Inverter outage            low            306 kWh
-  2022-10-18 to 2022-10-19  Inverter outage            low            313 kWh
-  2022-10-18 to 2022-10-19  Inverter outage            low            311 kWh
-  2022-10-18 to 2022-10-19  Inverter outage            low            316 kWh
   2022-10-23 to 2022-10-25  Irradiance sensor fault    medium           0 kWh
   2022-10-27 to 2022-11-03  Inverter outage            medium       1,160 kWh
-  2022-11-01 to 2022-11-03  Inverter outage            low            239 kWh
-  2022-11-01 to 2022-11-03  Inverter outage            low            251 kWh
-  2022-11-01 to 2022-11-03  Inverter outage            low            388 kWh
   2023-01-28 to 2023-02-12  Inverter outage            medium       2,286 kWh
   2023-02-16 to 2023-02-22  Inverter outage            medium       1,252 kWh
   2023-03-14 to 2023-03-22  Inverter outage            medium       1,219 kWh
   2023-03-18 to 2023-03-19  Metering fault             medium           0 kWh
-  2023-04-19 to 2023-04-22  Metering fault             medium           0 kWh
   2023-05-12 to 2023-05-12  Monitoring data gap        low              0 kWh
-  2023-05-19 to 2023-05-20  Metering fault             medium           0 kWh
   2023-05-27 to 2023-06-14  Inverter outage            medium       4,225 kWh
   2023-05-30 to 2023-06-02  Metering fault             medium           0 kWh
   2023-06-05 to 2023-06-14  Inverter outage            medium       2,127 kWh
   2023-06-07 to 2023-06-09  Metering fault             medium           0 kWh
-  2023-06-13 to 2023-06-17  Metering fault             medium           0 kWh
-  2023-06-21 to 2023-06-22  Metering fault             medium           0 kWh
   2023-06-30 to 2023-07-11  Partial outage             high        17,616 kWh
   2023-07-03 to 2023-07-31  Inverter outage            medium       5,771 kWh
-  2023-07-14 to 2023-07-22  Metering fault             medium           0 kWh
   2023-07-26 to 2023-07-29  Metering fault             medium           0 kWh
   2023-09-22 to 2023-10-02  Inverter outage            medium       2,008 kWh
-  2023-09-29 to 2023-10-02  Inverter outage            low            686 kWh
-  2023-10-07 to 2023-10-16  Inverter outage            medium         938 kWh
+  2023-09-29 to 2023-10-16  Inverter outage            medium       1,624 kWh
   2023-10-23 to 2023-10-30  Inverter outage            medium       1,406 kWh
   2023-11-02 to 2023-11-09  Irradiance sensor fault    medium           0 kWh
   2024-01-01 to 2024-01-07  Inverter outage            medium         680 kWh
-  2024-01-07 to 2024-01-11  Inverter outage            low            417 kWh
+  2024-01-07 to 2024-01-15  Inverter outage            medium         460 kWh
   2024-01-29 to 2024-02-11  Inverter outage            medium       1,560 kWh
   2024-04-02 to 2024-04-09  Inverter outage            medium       1,551 kWh
   2024-04-14 to 2024-05-12  Inverter outage            medium       6,477 kWh
@@ -419,27 +322,20 @@ Buildable, but review the warnings first: python -m solarmon.pipeline build 2107
   2024-08-11 to 2024-09-11  Inverter outage            medium       5,662 kWh
   2024-08-12 to 2024-08-16  Inverter outage            low          1,076 kWh
   2024-08-31 to 2024-09-05  Inverter outage            low          1,298 kWh
-  2024-10-07 to 2024-10-11  Inverter outage            low            788 kWh
-  2024-10-19 to 2024-10-21  Inverter outage            low            479 kWh
+  2024-10-07 to 2024-10-21  Inverter outage            medium       1,268 kWh
   2024-10-19 to 2024-10-21  Inverter outage            low            479 kWh
   2024-10-29 to 2024-11-02  Irradiance sensor fault    medium           0 kWh
   2024-11-27 to 2024-12-04  Inverter outage            medium       1,076 kWh
-  2025-04-02 to 2025-04-03  Metering fault             medium           0 kWh
-  2025-04-08 to 2025-04-09  Metering fault             medium           0 kWh
-  2025-04-15 to 2025-04-16  Metering fault             medium           0 kWh
-  2025-04-24 to 2025-04-25  Metering fault             medium           0 kWh
-  2025-04-30 to 2025-05-01  Metering fault             medium           0 kWh
   2025-05-06 to 2025-08-20  Metering fault             medium           0 kWh
   2025-05-12 to 2025-05-21  Inverter outage            medium       2,391 kWh
   2025-05-16 to 2025-06-01  Inverter outage            medium       3,960 kWh
   2025-06-16 to 2025-07-01  Inverter outage            medium       3,685 kWh
-  2025-08-26 to 2025-08-29  Metering fault             medium           0 kWh
   2025-09-07 to 2025-09-09  Metering fault             medium           0 kWh
   2025-09-11 to 2025-10-06  Irradiance sensor fault    medium           0 kWh
   2025-10-04 to 2025-10-19  Inverter outage            medium       2,712 kWh
   2025-10-05 to 2025-10-19  Inverter outage            medium       2,494 kWh
   2025-10-28 to 2025-11-09  Inverter outage            medium       2,007 kWh
-  2025-10-28 to 2025-10-29  Metering fault             medium           0 kWh
+  2025-10-28 to 2025-11-04  Metering fault             medium           0 kWh
   wrote /home/runner/work/solar-performance-monitor/solar-performance-monitor/data/processed/2107
 [4902] NIST Ground Array: 1323 files, 430.6 MB
 [4902] weather: 1750 days from US1MDMG0001, US1MDMG0062, US1MDMG0063
@@ -530,7 +426,7 @@ Ready: python -m solarmon.pipeline build 4903
 |---|---|---|
 | ➖ 1367 | skipped | no column mapping yet (stays on demo data) |
 | ✅ 1430 | built | 2009-02-13 to 2017-11-21, 112 events, nRMSE 6.4%; preflight warnings: file clocks, coverage |
-| ✅ 2107 | built | 2018-01-17 to 2025-12-31, 295 events, nRMSE 9.8%; preflight warnings: accuracy |
+| ✅ 2107 | built | 2018-01-17 to 2025-12-31, 191 events, nRMSE 9.8%; preflight warnings: accuracy |
 | ✅ 4902 | built | 2014-07-29 to 2018-03-15, 31 events, nRMSE 7.8% |
 | ✅ 4903 | built | 2014-07-29 to 2018-03-15, 20 events, nRMSE 4.0% |
 
@@ -563,4 +459,4 @@ tests/test_warehouse.py: 40 warnings
     object_cols = df.select_dtypes(include=["object"]).columns
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-77 passed, 247 warnings in 106.94s (0:01:46)
+77 passed, 247 warnings in 88.14s (0:01:28)

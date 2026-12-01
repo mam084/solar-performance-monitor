@@ -12,7 +12,7 @@
     "azimuth": 180
   },
   "source": "pvdaq",
-  "built_at": "2026-12-01T09:44:38Z",
+  "built_at": "2026-12-01T09:52:43Z",
   "data_start": "2018-01-17",
   "data_end": "2025-12-31",
   "calibration_scale": 0.8226,
@@ -28,7 +28,7 @@
   ],
   "nrmse_healthy_pct": 9.82,
   "price_usd_kwh": 0.12,
-  "n_events": 295,
+  "n_events": 191,
   "ticket_window_days": 45,
   "ml": {
     "adopted": true,
