@@ -189,8 +189,8 @@ def _evidence_lines(event: dict) -> list[str]:
         lines.append("Inverter data shows these inverters down during this problem: "
                      + ", ".join(ev["inverters_down"]) + ".")
     if ev.get("meter_vs_inverters") is not None:
-        lines.append(f"The meter recorded {100 * ev['meter_vs_inverters']:.0f}% of what it normally does for the "
-                     "inverters' output"
+        lines.append(f"On {ev.get('meter_low_days', '?')} of these days the meter recorded a median "
+                     f"{100 * ev['meter_vs_inverters']:.0f}% of what it normally does for the inverters' output"
                      + (f", while the inverters made {100 * ev['inverters_vs_expected']:.0f}% of expected"
                         if ev.get("inverters_vs_expected") is not None else "") + ".")
     if ev.get("unrecorded_kwh_est"):

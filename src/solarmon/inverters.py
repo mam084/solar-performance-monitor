@@ -34,11 +34,12 @@ MIN_SUNNY_INTERVALS = 8  # 2 hours of 15-min data
 MIN_COVERAGE = 0.8       # an inverter must report this share of a day's sunny intervals
 DOWN_RATIO = 0.10        # under this share of its peers' median = down
 MIN_PEERS = 3
-INVERTER_MIN_DAYS = 2    # a one-day dip is usually a trip that reset itself
-INVERTER_MAX_GAP = 2     # bridge this many days (data missing or briefly back) within one outage
+INVERTER_MIN_DAYS = 3    # days down within one outage; shorter is usually a trip that reset itself
+INVERTER_MAX_GAP = 7     # an inverter back up for under a week in between is the same problem
 METER_LOW = 0.90         # meter under 90% of its usual share of the inverters' total
 METER_SEVERE = 0.50      # this low, one day is enough
-METER_MIN_DAYS = 2
+METER_MIN_DAYS = 3       # low days within one event (2107's meter faults come and go)
+METER_MAX_GAP = 7
 RELABEL_SHARE = 0.5      # share of a site event's days the meter must be low on to relabel it
 RELABEL_KINDS = ("outage", "partial_outage", "soiling")
 EXPLAINED = 0.7          # inverters down account for this share of a site-level dip: it's theirs
@@ -158,10 +159,13 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
 
     def meter_evidence(s, e) -> dict:
         md = meter_dev.loc[s:e].dropna()
+        n_low = int((md < METER_LOW).sum())
+        md = md[md < METER_LOW] if n_low else md  # how low it read on its bad days
         ie = dv["inv_vs_expected"].loc[s:e].dropna()
         full_inv = dv["energy_full"].loc[s:e].sum(axis=1, min_count=1)
         unrec = (full_inv * normal - d.loc[s:e, "actual_kwh_day"]).clip(lower=0).sum() if pd.notna(normal) else None
         return {"meter_vs_inverters": _r(md.median()), "meter_vs_inverters_normal": _r(normal),
+                "meter_low_days": n_low,
                 "inverters_vs_expected": _r(ie.median()), "unrecorded_kwh_est": _r(unrec, 0),
                 "reason": ("The inverters kept producing, but the revenue meter recorded "
                            f"{_pct(1 - md.median())} less than usual for their output. The shortfall is at the "
@@ -190,8 +194,8 @@ def analyse(out: pd.DataFrame, inv: pd.DataFrame | None, d: pd.DataFrame, events
         else:
             result.append(ev)
     covered = [(pd.Timestamp(ev.start), pd.Timestamp(ev.end)) for ev in result]
-    for s, e in _day_runs(low, max_gap=2):
-        n = (e - s).days + 1
+    for s, e in _day_runs(low, max_gap=METER_MAX_GAP):
+        n = int(low.loc[s:e].sum())
         severe = (meter_dev.loc[s:e] < METER_SEVERE).any()
         if n < METER_MIN_DAYS and not severe:
             continue
