@@ -50,9 +50,9 @@ All numbers below are on the demo fleet. Its weather is physics-based (each site
 | | Result |
 |---|---|
 | Model error on healthy days (15-min nRMSE) | 2.6–2.9% at every site (target < 5%) |
-| Faults found | 477 of 480 over 300 simulated site-years (5 sites × 30 weather seeds × 2 years) |
-| Labelled correctly | 474 of 480 |
-| False alarms | 4 in 300 site-years |
+| Faults found | 536 of 540 over 300 simulated site-years (5 sites × 30 weather seeds × 2 years), including 60 of 60 single-inverter outages and 60 of 60 metering faults at 2107 |
+| Labelled correctly | 533 of 540 |
+| False alarms | 3 in 300 site-years |
 | Detection delay | same day for abrupt faults; ~5 weeks for soiling, with the start of the slide traced back |
 
 Reproduce with `python -m solarmon.backtest --seeds 30 --site all`.
@@ -164,6 +164,6 @@ Steps 1–4 run today as a GitHub Actions job (`.github/workflows/update-data.ym
 
 1. Compare site 2107's detected events with its maintenance records, if the owner will share them.
 2. The other four sites onboarded and mapped from the column reports the update job writes.
-3. Inverter-level data for 2107, to turn the chronic shortfall into specific inverters or strings to inspect.
+3. ~~Inverter-level data for 2107~~ Done: per-inverter outages and a meter check ([`solarmon/inverters.py`](../src/solarmon/inverters.py), results in [real_data_validation.md](real_data_validation.md)).
 4. Snowflake as the store, with approvals moved to the decisions table.
 5. Ticket drafting only for events not seen before, so a daily rebuild doesn't redraft (or reset) existing tickets.

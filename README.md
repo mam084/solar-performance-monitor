@@ -20,8 +20,9 @@ Built on NREL's public [PVDAQ](https://data.openei.org/submissions/4568) dataset
 **What it does on the demo fleet:**
 
 - **Real data:** four sites, 2008–2025. See the table above and [what the real data taught us](docs/scaling.md#what-the-real-data-taught-us)
-- **Demo fleet:** 2.6–2.9% nRMSE on healthy days. Backtest over 300 simulated site-years (5 sites × 30 weather seeds × 2 years): **477 of 480** injected faults found, **474** labelled correctly, **4** false alarms. Abrupt faults are flagged the day they start; soiling about 5 weeks in, with the start of the slide traced back
-- Recognises seven fault types, including tracker stalls on the single-axis site
+- **Demo fleet:** 2.6–2.9% nRMSE on healthy days. Backtest over 300 simulated site-years (5 sites × 30 weather seeds × 2 years): **536 of 540** injected faults found, **533** labelled correctly, **3** false alarms. Abrupt faults are flagged the day they start; soiling about 5 weeks in, with the start of the slide traced back
+- Recognises nine fault types, including tracker stalls on the single-axis site, and, where each inverter is logged, **single dead inverters** (found by comparing inverters with each other) and **metering faults** (the meter disagreeing with the inverters' total)
+- Uses nearby NOAA weather stations to tell snow-buried panels from a tripped inverter
 - **Scored on real evidence it never sees** ([details](docs/real_data_validation.md)): found all 11 inverter-logged fault episodes at the NIST sites; NOAA confirms snow for all 61 snow events. 2107's 24 per-inverter meters show dead inverters explain about half its everyday shortfall, and that several "outages" there were the revenue meter, not the plant
 - Drafts a maintenance ticket per event (template offline, Claude with an API key). Recent and ongoing events go to the review queue; older ones are filed under History. Every approve / edit / reject is logged with who did it
 
@@ -152,6 +153,8 @@ src/solarmon/
   metrics.py             daily performance index
   qa.py                  physical-limit cleaning and timestamp checks
   detect.py              baseline, daily flags, event detection and classification
+  inverters.py           per-inverter outages (vs peers) and the meter-vs-inverters check
+  weather.py             NOAA snow depth / snowfall / rain, to label snow-buried panels
   tickets.py             evidence packet, template drafter, Claude drafter
   review.py              approve / edit / reject log
   pipeline.py            raw -> expected -> PI -> events -> tickets -> data/processed/
@@ -182,10 +185,10 @@ tests/                   offline tests on synthetic data, plus an app smoke test
   - [x] ML residual layer adopted at 2107 on held-out data (12.2% → 10.3% at 15 min)
   - [x] Model error separated from plant losses: 4.6% on full-health days; 6.8% chronic shortfall (`solarmon.health`)
 - [ ] **Phase 2: Fleet + detection**
-  - [x] Underperformance detection and event classification, backtested on injected faults (477/480 found over 300 site-years)
+  - [x] Underperformance detection and event classification, backtested on injected faults (536/540 found over 300 site-years)
   - [x] Demo histories for all 5 sites, including single-axis tracker physics
   - [x] Scored on real evidence: NIST inverter fault logs, 2107's per-inverter power, NOAA snow and rain ([`docs/real_data_validation.md`](docs/real_data_validation.md))
-  - [ ] Inverter-level detection and a meter-vs-inverters check where per-inverter data exists; snow from a weather feed
+  - [x] Inverter-level detection and a meter-vs-inverters check where per-inverter data exists (2107, NIST); snow labels from NOAA weather
   - [x] 4 of 5 sites on real data (1367's irradiance channel is unusable)
   - [x] ML residual model (gradient boosting), adopted per site only if it beats physics on held-out data
   - [x] Column reports for unmapped sites written by the update job (`data/processed/<id>/inspect.md`)

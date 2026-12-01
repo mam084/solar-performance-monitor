@@ -85,6 +85,25 @@ PLAYBOOK = {
         ],
         "parts": ["Soft foam snow rake (only if clearing is required)"],
     },
+    "inverter_outage": {
+        "actions": [
+            "Read the named inverter's display or portal for its fault code and the time it stopped",
+            "If the code allows, attempt one remote or on-site restart",
+            "On site: check the inverter's AC breaker and DC disconnect, and measure string voltages at its input",
+            "If it trips again, run an insulation-resistance test on its strings and contact the manufacturer for warranty",
+        ],
+        "parts": ["Inverter spare (or warranty RMA)", "Insulation-resistance tester", "DC clamp meter"],
+    },
+    "meter_fault": {
+        "actions": [
+            "Compare the revenue meter's readings with the inverters' totals for the same days (in the evidence)",
+            "Check the meter's current transformers (CTs) and potential transformers: a failed or reversed CT on "
+            "one phase under-reads by about a third",
+            "Check the meter's communication link and configuration (CT ratio, scaling)",
+            "If it's the billing meter, contact the utility to reconcile the under-recorded energy",
+        ],
+        "parts": ["Spare CTs (matching ratio)", "Power-quality analyser / clamp meter"],
+    },
     "data_gap": {
         "actions": [
             "Check data-logger power and network/modem connectivity",
@@ -162,6 +181,25 @@ def _evidence_lines(event: dict) -> list[str]:
     if ev.get("plateau_frac") is not None and event["kind"] == "curtailment":
         lines.append(f"On clear days, output sat pinned at one level for {100 * ev['plateau_frac']:.0f}% of the "
                      "high-output hours while expected output kept rising above it.")
+    if event["kind"] == "inverter_outage" and ev.get("inverter"):
+        lines.append(f"Inverter {ev['inverter']} (of {ev.get('inverters_total', '?')}) was down on "
+                     f"{ev.get('days_down', '?')} days, making {100 * (ev.get('output_vs_peers') or 0):.0f}% of its "
+                     "neighbours' output.")
+    if ev.get("inverters_down"):
+        lines.append("Inverter data shows these inverters down during this problem: "
+                     + ", ".join(ev["inverters_down"]) + ".")
+    if ev.get("meter_vs_inverters") is not None:
+        lines.append(f"The meter recorded {100 * ev['meter_vs_inverters']:.0f}% of what it normally does for the "
+                     "inverters' output"
+                     + (f", while the inverters made {100 * ev['inverters_vs_expected']:.0f}% of expected"
+                        if ev.get("inverters_vs_expected") is not None else "") + ".")
+    if ev.get("unrecorded_kwh_est"):
+        lines.append(f"About {ev['unrecorded_kwh_est']:,.0f} kWh the inverters produced didn't show up on the meter.")
+    if ev.get("snow_depth_max_mm") is not None:
+        lines.append(f"Nearby NOAA weather stations recorded up to {ev['snow_depth_max_mm'] / 10:.0f} cm of snow on "
+                     "the ground during this problem.")
+    if ev.get("site_level_label"):
+        lines.append(f"From the meter alone this looked like: {ev['site_level_label'].lower()}.")
     if ev.get("poa_coverage") is not None:
         lines.append(f"The sunlight sensor reported for only {100 * ev['poa_coverage']:.0f}% of the time the site "
                      "was producing power.")
@@ -178,8 +216,11 @@ def template_ticket(event: dict, site: dict) -> dict:
     status = "ongoing" if event.get("active") else f"{event['start']} to {event['end']}"
     pb = PLAYBOOK.get(kind, {"actions": [], "parts": []})
     cost = f" Estimated cost so far: ${event['est_cost_usd']:,.0f}." if event.get("est_cost_usd") else ""
+    what = event["label"].lower()
+    if kind == "inverter_outage" and event.get("evidence", {}).get("inverter"):
+        what = f"inverter {event['evidence']['inverter']} outage"
     return _finish({
-        "title": f"{site['name']}: {event['label'].lower()} ({status})",
+        "title": f"{site['name']}: {what} ({status})",
         "priority": PRIORITY.get(event["severity"], "P3"),
         "summary": (f"{event['label']} detected at {site['name']} ({site['location']}) "
                     f"over {event['days']} day(s), {status}.{cost}"),
@@ -205,6 +246,11 @@ def _likely_causes(kind: str) -> list[str]:
                           "Failed drive motor or row power supply"],
         "snow": ["Snow or ice covering the modules", "Snow drift against low-tilt rows"],
         "data_gap": ["Data-logger power loss", "Network or cellular modem outage", "Logger storage full"],
+        "inverter_outage": ["Inverter tripped and locked out (isolation, ground or grid fault)",
+                            "Opened AC breaker or DC disconnect for that inverter", "Failed inverter power stage or fan"],
+        "meter_fault": ["Failed, loose or reversed current transformer on one phase",
+                        "Meter configuration or communication fault", "Loss in the AC wiring or transformer between "
+                        "the inverters and the meter"],
     }.get(kind, [])
 
 

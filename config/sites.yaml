@@ -39,6 +39,14 @@ sites:
     utc_files: [irradiance_15m_data_2025]
     file_offsets_h: {}   # e.g. {irradiance_data_2024: -1.5}
     ac_capacity_kw: null # inferred from the clipping ceiling (~705 kW in the scatter)
+    # 24 ABB TRIO string inverters, each logged in the prize folder's electrical_data
+    # files (the _v1 file duplicates the main one). Feeds the inverter and meter checks.
+    inverters:
+      pattern: '^inv_(\d+)_ac_power'
+      files: electrical_data
+      exclude: [_v1]
+      count: 24
+      rated_kw: 27.6
     columns:
       ac_power: meter_revenue_grade_ac_output_meter_149578   # revenue meter, kW AC
       poa_irradiance: poa_irradiance_o_149574                # W/m², 5-min
@@ -65,6 +73,8 @@ sites:
     # PVDAQ metrics table (data/processed/4902/inspect.md). 1-min data.
     # Logged on standard time all year: output centre sits -1 h off solar noon only under DST
     clock: standard
+    inverters:                      # one inverter: no peers, but the meter check works
+      columns: {"1": metric_82607}  # InvPAC_kW_Avg
     columns:
       ac_power: metric_82633        # PwrMtrP_kW_Avg, revenue meter, kW (peaks ~246 kW)
       poa_irradiance: metric_82622  # SEWSPOAIrrad_Wm2_Avg, plane of array, W/m2
@@ -88,6 +98,8 @@ sites:
     # PVDAQ metrics table (data/processed/4903/inspect.md). 1-min data.
     # Logged on standard time all year: output centre sits -1 h off solar noon only under DST
     clock: standard
+    inverters:
+      columns: {"1": metric_82728}  # InvPAC_kW_Avg
     columns:
       ac_power: metric_82754        # PwrMtrP_kW_Avg, revenue meter, kW (peaks ~67 kW)
       poa_irradiance: metric_82743  # SEWSPOAIrrad_Wm2_Avg, plane of array, W/m2

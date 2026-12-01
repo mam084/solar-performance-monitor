@@ -56,7 +56,7 @@ def test_decisions_table_is_never_loaded(processed):
 def test_marts_content(processed):
     f = mart_frames(processed)
     assert f["MARTS.DAILY_PERFORMANCE"]["DAY"].is_unique
-    assert f["MARTS.EVENTS"]["EVENT_ID"].is_unique and len(f["MARTS.EVENTS"]) == 7
+    assert f["MARTS.EVENTS"]["EVENT_ID"].is_unique and len(f["MARTS.EVENTS"]) == 9
     assert set(f["MARTS.TICKETS"]["EVENT_ID"]) == set(f["MARTS.EVENTS"]["EVENT_ID"])
     assert f["MARTS.PIPELINE_RUNS"]["RUN_ID"].iloc[0] == f["MARTS.EVENTS"]["RUN_ID"].iloc[0]
 

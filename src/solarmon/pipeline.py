@@ -7,6 +7,8 @@ Writes everything the app needs to data/processed/<id>/, small enough to commit:
     events.json        detected events with evidence
     tickets.json       a draft ticket per event (status: pending_review)
     meta.json          site info, calibration, model accuracy, data source
+    inverters_daily.parquet   sites with per-inverter data: each inverter's output vs its
+                              peers, and the meter vs the inverters' total, per day
 
 Usage:
     python -m solarmon.pipeline build 2107            # real PVDAQ data in data/raw/2107
@@ -50,12 +52,14 @@ def site_dict(site: Site) -> dict:
 def build(system_id: int, demo: bool = False, reference: slice | None = None,
           use_claude: bool = False, out_dir: Path | None = None, verbose: bool = True,
           preflight: list[dict] | None = None, use_ml: bool = True,
-          raw: pd.DataFrame | None = None) -> dict:
+          raw: pd.DataFrame | None = None, inverters: pd.DataFrame | None = None,
+          weather: pd.DataFrame | None = None) -> dict:
     site = get_site(system_id)
     truth = None
     if demo:
         from .demo import make_demo
         raw, faults = make_demo(site)
+        inverters = raw.attrs.pop("inverters", None)  # parquet can't store a frame in attrs
         truth = pd.DataFrame([f.__dict__ for f in faults])
         source = "demo"
     else:
@@ -63,14 +67,21 @@ def build(system_id: int, demo: bool = False, reference: slice | None = None,
         from .qa import clean, trim_to_sensor_start
         if raw is None:  # the update job passes the frame it already loaded for preflight
             raw = clean(load_site(site), site)
+        inverters = inverters if inverters is not None else raw.attrs.pop("inverters", None)
         raw = trim_to_sensor_start(raw)
         source = "pvdaq"
+        if inverters is None and site.inverters:
+            from .inverters import load_inverters
+            inverters = load_inverters(site)
+        if weather is None:
+            from .weather import load as load_weather
+            weather = load_weather(site)
 
     out = model_site(raw, site, reference=reference)
     single_axis = site.mount == "single_axis"
     daily = daily_performance(out)
     events, d = detect_events(out, daily, site.system_id, price_usd_kwh=DEFAULT_PRICE_USD_KWH,
-                              single_axis=single_axis)
+                              single_axis=single_axis, weather=weather)
 
     # ML residual layer: trained on the days physics calls healthy, kept only if it beats
     # physics on held-out data (see solarmon.ml). If adopted, detect again with it.
@@ -84,7 +95,16 @@ def build(system_id: int, demo: bool = False, reference: slice | None = None,
             out["expected_ac_kw"] = ml_expected
             daily = daily_performance(out)
             events, d = detect_events(out, daily, site.system_id, price_usd_kwh=DEFAULT_PRICE_USD_KWH,
-                                      single_axis=single_axis)
+                                      single_axis=single_axis, weather=weather)
+
+    # Inverter-level checks (solarmon.inverters): single dead inverters, and site-level
+    # "outages" that were really the meter
+    from .inverters import analyse
+    events, inv_table, inv_summary = analyse(out, inverters, d, events, site.system_id, DEFAULT_PRICE_USD_KWH)
+    d["event_kind"] = None
+    for e in events:
+        if e.kind != "inverter_outage":  # a single inverter doesn't make the site's day a problem day
+            d.loc[e.start:e.end, "event_kind"] = e.kind
 
     # Honest model error: productive intervals on days with no event
     healthy_days = d.index[(d["flag"] == "ok")]
@@ -126,6 +146,11 @@ def build(system_id: int, demo: bool = False, reference: slice | None = None,
         "ml": ml_report,
         "health": health,
     }
+    if inv_summary:
+        meta["inverters"] = inv_summary
+    if weather is not None and not weather.empty:
+        meta["weather"] = {"source": "NOAA GHCN-Daily", "days": int(len(weather)),
+                           "stations": int(weather["stations"].max()) if "stations" in weather else None}
     if preflight is not None:
         meta["preflight"] = preflight
     if truth is not None:
@@ -149,6 +174,10 @@ def build(system_id: int, demo: bool = False, reference: slice | None = None,
     _dump(dest / "events.json", event_dicts)
     _dump(dest / "tickets.json", tickets)
     _dump(dest / "meta.json", meta)
+    if inv_table is not None:
+        inv_table.to_parquet(dest / "inverters_daily.parquet", compression="zstd")
+    else:
+        (dest / "inverters_daily.parquet").unlink(missing_ok=True)
     if truth is not None:
         truth.to_csv(dest / "injected_faults.csv", index=False)
     else:  # a real build replacing an earlier demo build: its planted faults don't apply

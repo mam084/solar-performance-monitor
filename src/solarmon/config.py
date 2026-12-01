@@ -46,6 +46,10 @@ class Site:
     # Share of the array the mapped power channel covers, e.g. 0.5 when only one of two
     # equal inverters is metered. The model sizes itself to this share of dc_capacity_kw.
     metered_fraction: float = 1.0
+    # Per-inverter AC power, for the inverter and meter checks (solarmon.inverters). Either
+    # {"columns": {id: raw column}} or {"pattern": regex with the inverter id as group 1,
+    # "files": filename substring}. Optional "rated_kw" and "units" ("W" or "kW", default kW).
+    inverters: dict = field(default_factory=dict)
 
     @property
     def raw_dir(self) -> Path:
@@ -72,8 +76,9 @@ def load_sites(path: Path = CONFIG_PATH) -> dict[int, Site]:
         units = cfg.pop("units", None) or {}
         utc = cfg.pop("utc_files", None) or []
         offsets = cfg.pop("file_offsets_h", None) or {}
+        inverters = cfg.pop("inverters", None) or {}
         sites[int(sid)] = Site(system_id=int(sid), columns=cols, units=units, utc_files=utc,
-                               file_offsets_h=offsets, **cfg)
+                               file_offsets_h=offsets, inverters=inverters, **cfg)
     return sites
 
 

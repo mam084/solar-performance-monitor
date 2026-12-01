@@ -96,15 +96,18 @@ def local_path(site: Site, key: str) -> Path:
 
 def download_site(system_id: int, fmt: str = "parquet", start: date | None = None,
                   end: date | None = None, dry_run: bool = False,
-                  include: list[str] | None = None) -> list[Path]:
+                  include: list[str] | None = None, exclude: list[str] | None = None) -> list[Path]:
     """Download a site. `include` keeps only files whose name contains one of the given
-    substrings (metadata is always kept), e.g. include=["meter", "irradiance", "environment"]."""
+    substrings (metadata is always kept), e.g. include=["meter", "irradiance", "environment"];
+    `exclude` then drops names containing any of its substrings."""
     site = get_site(system_id)
     client = s3_client()
     objs = site_objects(site, fmt, start, end, client)
     if include:
         objs = [o for o in objs if "/metadata/" in o["Key"]
                 or any(s in o["Key"].rsplit("/", 1)[-1] for s in include)]
+    if exclude:
+        objs = [o for o in objs if not any(s in o["Key"].rsplit("/", 1)[-1] for s in exclude)]
     total_mb = sum(o["Size"] for o in objs) / 1e6
     print(f"[{site.system_id}] {site.name}: {len(objs)} files, {total_mb:,.1f} MB")
     if site.source == "prize" and (start or end):

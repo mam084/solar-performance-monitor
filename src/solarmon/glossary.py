@@ -73,12 +73,20 @@ GLOSSARY: dict[str, dict[str, str]] = {
             "On sun-tracking sites: fine at midday but short in the morning and evening, because rows "
             "stopped turning to follow the sun."),
         "Snow cover": (
-            "Output collapsed but didn't switch off, right after freezing weather: snow on the panels. "
-            "Usually clears on its own."),
+            "Output collapsed right after freezing weather, or while nearby NOAA weather stations recorded snow "
+            "on the ground: snow on the panels. Usually clears on its own."),
         "Irradiance sensor fault": (
             "The sunlight sensor stopped reporting, or reads low (output above what it says is possible). "
             "Performance numbers aren't reliable until it's fixed."),
         "Monitoring data gap": "No power readings during daylight, so output is unknown for that stretch.",
+        "Inverter outage": (
+            "On sites that log each inverter: one inverter made almost nothing (under 10% of its neighbours) "
+            "while the others ran normally. Too small to see in the site's total, so it's found by comparing "
+            "inverters with each other."),
+        "Metering fault": (
+            "The inverters kept producing but the revenue meter recorded much less than usual for their output. "
+            "The problem is the meter (or the wiring between), not the panels, so the ticket goes to the meter. "
+            "Shows no energy lost: the inverters made it, the meter didn't record it."),
         "Ongoing": (
             "The problem was still happening on the last day of data. For sites whose public data ended "
             "years ago, that means 'ongoing when the data ends', not today."),
@@ -87,7 +95,8 @@ GLOSSARY: dict[str, dict[str, str]] = {
             "costs and whether it's ongoing."),
         "Energy lost and cost": (
             "The gap between expected and actual energy over the problem's days. Cost assumes $0.12 per kWh. "
-            "Sensor faults and data gaps show no loss, because the true output is unknown."),
+            "Sensor faults, data gaps and metering faults show no loss, because the true output is unknown "
+            "(or, for the meter, was produced but not recorded)."),
     },
     "Tickets": {
         "Ticket": (

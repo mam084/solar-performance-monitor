@@ -53,6 +53,8 @@ KIND_LABELS = {
     "tracker_stall": "Tracker stall",
     "snow": "Snow cover",
     "data_gap": "Monitoring data gap",
+    "inverter_outage": "Inverter outage",
+    "meter_fault": "Metering fault",
 }
 
 
@@ -74,7 +76,8 @@ class Event:
 
     @property
     def id(self) -> str:
-        return f"{self.site_id}-{self.start}-{self.kind}"
+        base = f"{self.site_id}-{self.start}-{self.kind}"
+        return f"{base}-{self.evidence['inverter']}" if self.kind == "inverter_outage" else base
 
     @property
     def label(self) -> str:
@@ -127,6 +130,9 @@ def _zero_frac(out: pd.DataFrame, cap: float) -> pd.Series:
 SNOW_MONTHS = (10, 11, 12, 1, 2, 3, 4, 5)
 SNOW_TMAX_C = 3.0      # a day this cold within two days before the event
 SNOW_MAX_ZERO = 0.8    # covered panels still trickle some power; a tripped inverter makes none
+SNOW_DEPTH_MM = 25     # NOAA snow on the ground that counts (1 inch)
+SNOW_SHARE = 0.5       # ...on at least this share of the event's reported days
+SNOW_FRESH_MM = 25     # or this much fresh snowfall in the two days before it began
 
 
 def _looks_like_snow(d: pd.DataFrame, s, e) -> tuple[bool, dict]:
@@ -275,12 +281,19 @@ def _runs(flags: pd.Series, kind: str, max_gap: int) -> list[tuple[pd.Timestamp,
 
 def detect_events(out: pd.DataFrame, daily: pd.DataFrame, site_id: int,
                   price_usd_kwh: float = DEFAULT_PRICE_USD_KWH,
-                  single_axis: bool = False) -> tuple[list[Event], pd.DataFrame]:
+                  single_axis: bool = False, weather: pd.DataFrame | None = None) -> tuple[list[Event], pd.DataFrame]:
     """Find and classify events. Returns (events, the daily table with baseline and flags).
 
     `single_axis` allows tracker-stall events; on a fixed array that shape means something else.
+    `weather` (solarmon.weather: daily snow_depth_mm, snowfall_mm) lets buried panels be
+    labelled snow; without it the detector judges snow from the power data alone.
     """
     d = add_baseline(daily_frame(out, daily))
+    if weather is not None and not weather.empty:
+        cols = [c for c in ("snow_depth_mm", "snowfall_mm") if c in weather]
+        attrs = dict(d.attrs)  # the alert thresholds live here; a join may not carry them
+        d = d.join(weather[cols].reindex(d.index))
+        d.attrs.update(attrs)
     d["flag"] = flag_days(d, single_axis=single_axis)
     last_day = d.index[d["flag"] != "none"].max()
 
@@ -348,6 +361,23 @@ def _merge_fragments(events: list[Event], d, site_id, last_day, price, max_gap_d
     return out
 
 
+def _snow_reported(d: pd.DataFrame, s, e) -> tuple[bool, dict]:
+    """Snow per nearby NOAA stations: on the ground through most of the event, or freshly
+    fallen just before it. Catches fully buried panels, which make zero output and so
+    fail the trickle test in `_looks_like_snow`."""
+    if "snow_depth_mm" not in d:
+        return False, {}
+    depth = d.loc[s:e, "snow_depth_mm"].dropna()
+    if depth.empty:
+        return False, {}
+    share = float((depth >= SNOW_DEPTH_MM).mean())
+    fresh = d.loc[s - pd.Timedelta(days=2): s, "snowfall_mm"].max() if "snowfall_mm" in d else np.nan
+    at_start = d.loc[s - pd.Timedelta(days=1): s + pd.Timedelta(days=1), "snow_depth_mm"].max()
+    snowy = share >= SNOW_SHARE or (pd.notna(fresh) and fresh >= SNOW_FRESH_MM and (at_start or 0) > 0)
+    return bool(snowy), {"snow_depth_max_mm": _r(depth.max(), 0), "snow_days_share": _r(share, 2),
+                         "fresh_snow_mm": _r(fresh, 0)}
+
+
 def _build_event(d, s, e, flag, site_id, last_day, price, force_kind: str | None = None) -> Event:
     win = d.loc[s:e]
     before = d.loc[s - pd.Timedelta(days=14): s - pd.Timedelta(days=1)]
@@ -409,6 +439,16 @@ def _build_event(d, s, e, flag, site_id, last_day, price, force_kind: str | None
             evidence["reason"] = ("Output collapsed but didn't switch off, right after freezing weather, while the "
                                   "irradiance sensor still saw sun: the panels are most likely covered by snow. "
                                   "Usually clears on its own as it melts.")
+    if kind in ("outage", "partial_outage", "soiling"):
+        snowy, feats = _snow_reported(d, s, e)
+        if snowy:
+            evidence["site_level_label"] = KIND_LABELS[kind]
+            kind = "snow"
+            evidence.update(feats)
+            evidence["reason"] = ("Nearby NOAA weather stations recorded snow on the ground "
+                                  f"(up to {feats['snow_depth_max_mm']:.0f} mm) while output was down: the panels "
+                                  "were most likely buried, which looks just like a tripped inverter from the power "
+                                  "data alone. Usually clears on its own as it melts.")
 
     if kind in ("data_gap", "sensor_fault"):
         lost_kwh, loss_pct = 0.0, None  # unknown / no production lost
