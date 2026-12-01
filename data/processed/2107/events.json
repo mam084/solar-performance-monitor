@@ -597,7 +597,9 @@
       "meter_low_days": 12,
       "inverters_vs_expected": 1.024,
       "unrecorded_kwh_est": 17786.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.882,
+      "inverters_vs_their_usual": 1.053
     }
   },
   {
@@ -654,7 +656,9 @@
       "meter_low_days": 4,
       "inverters_vs_expected": 1.049,
       "unrecorded_kwh_est": 3630.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 12% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 12% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.945,
+      "inverters_vs_their_usual": 1.013
     }
   },
   {
@@ -1000,7 +1004,9 @@
       "inverters_vs_expected": 0.947,
       "unrecorded_kwh_est": 1233.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 23% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Soiling / gradual loss"
+      "site_level_label": "Soiling / gradual loss",
+      "meter_vs_its_usual": 0.737,
+      "inverters_vs_their_usual": 0.984
     }
   },
   {
@@ -1098,7 +1104,9 @@
       "inverters_vs_expected": 0.929,
       "unrecorded_kwh_est": 6016.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 100% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Full outage"
+      "site_level_label": "Full outage",
+      "meter_vs_its_usual": 0.0,
+      "inverters_vs_their_usual": 0.977
     }
   },
   {
@@ -1307,7 +1315,9 @@
       "meter_low_days": 10,
       "inverters_vs_expected": 1.061,
       "unrecorded_kwh_est": 12168.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.907,
+      "inverters_vs_their_usual": 1.033
     }
   },
   {
@@ -1765,7 +1775,9 @@
       "inverters_vs_expected": 0.976,
       "unrecorded_kwh_est": 1446.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 100% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Full outage"
+      "site_level_label": "Full outage",
+      "meter_vs_its_usual": 0.0,
+      "inverters_vs_their_usual": 0.932
     }
   },
   {
@@ -1793,7 +1805,9 @@
       "inverters_vs_expected": 0.97,
       "unrecorded_kwh_est": 3168.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 100% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Full outage"
+      "site_level_label": "Full outage",
+      "meter_vs_its_usual": 0.0,
+      "inverters_vs_their_usual": 0.926
     }
   },
   {
@@ -1854,7 +1868,9 @@
       "meter_low_days": 4,
       "inverters_vs_expected": 1.017,
       "unrecorded_kwh_est": 2925.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 14% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 14% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.863,
+      "inverters_vs_their_usual": 1.008
     }
   },
   {
@@ -1954,7 +1970,9 @@
       "inverters_vs_expected": 1.021,
       "unrecorded_kwh_est": 1523.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 19% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Soiling / gradual loss"
+      "site_level_label": "Soiling / gradual loss",
+      "meter_vs_its_usual": 0.752,
+      "inverters_vs_their_usual": 0.968
     }
   },
   {
@@ -2088,7 +2106,9 @@
       "meter_low_days": 8,
       "inverters_vs_expected": 1.067,
       "unrecorded_kwh_est": 6368.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 17% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 17% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.864,
+      "inverters_vs_their_usual": 0.975
     }
   },
   {
@@ -2177,7 +2197,9 @@
       "inverters_vs_expected": 0.933,
       "unrecorded_kwh_est": 1241.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 19% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Partial outage"
+      "site_level_label": "Partial outage",
+      "meter_vs_its_usual": 0.777,
+      "inverters_vs_their_usual": 0.913
     }
   },
   {
@@ -2211,7 +2233,9 @@
       "meter_low_days": 3,
       "inverters_vs_expected": 1.017,
       "unrecorded_kwh_est": 1758.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 15% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 15% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.897,
+      "inverters_vs_their_usual": 1.018
     }
   },
   {
@@ -2261,35 +2285,6 @@
     }
   },
   {
-    "id": "2107-2021-03-03-meter_fault",
-    "label": "Metering fault",
-    "site_id": 2107,
-    "kind": "meter_fault",
-    "start": "2021-03-03",
-    "end": "2021-03-05",
-    "days": 3,
-    "active": false,
-    "severity": "medium",
-    "pi_before": null,
-    "pi_during": 0.897,
-    "energy_lost_kwh": 0.0,
-    "est_cost_usd": 0.0,
-    "loss_pct": null,
-    "evidence": {
-      "daily_pi": {
-        "2021-03-03": 0.816,
-        "2021-03-04": 0.912,
-        "2021-03-05": 0.897
-      },
-      "meter_vs_inverters": 0.875,
-      "meter_vs_inverters_normal": 0.982,
-      "meter_low_days": 3,
-      "inverters_vs_expected": 1.076,
-      "unrecorded_kwh_est": 2577.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
-    }
-  },
-  {
     "id": "2107-2021-03-20-meter_fault",
     "label": "Metering fault",
     "site_id": 2107,
@@ -2327,7 +2322,9 @@
       "meter_low_days": 5,
       "inverters_vs_expected": 1.051,
       "unrecorded_kwh_est": 4635.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 13% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.884,
+      "inverters_vs_their_usual": 1.018
     }
   },
   {
@@ -2419,7 +2416,9 @@
       "meter_low_days": 19,
       "inverters_vs_expected": 1.065,
       "unrecorded_kwh_est": 20667.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 14% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 14% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.86,
+      "inverters_vs_their_usual": 1.026
     }
   },
   {
@@ -2822,7 +2821,9 @@
       "meter_low_days": 3,
       "inverters_vs_expected": 1.043,
       "unrecorded_kwh_est": 1697.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 11% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 11% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.799,
+      "inverters_vs_their_usual": 0.955
     }
   },
   {
@@ -3014,7 +3015,9 @@
       "meter_low_days": 8,
       "inverters_vs_expected": 1.042,
       "unrecorded_kwh_est": 6240.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 14% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 14% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.798,
+      "inverters_vs_their_usual": 0.94
     }
   },
   {
@@ -3939,7 +3942,9 @@
       "inverters_vs_expected": 1.033,
       "unrecorded_kwh_est": 4041.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 100% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Full outage"
+      "site_level_label": "Full outage",
+      "meter_vs_its_usual": 0.0,
+      "inverters_vs_their_usual": 0.982
     }
   },
   {
@@ -4014,7 +4019,9 @@
       "inverters_vs_expected": 1.051,
       "unrecorded_kwh_est": 2318.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 19% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Soiling / gradual loss"
+      "site_level_label": "Soiling / gradual loss",
+      "meter_vs_its_usual": 0.78,
+      "inverters_vs_their_usual": 0.973
     }
   },
   {
@@ -4067,7 +4074,9 @@
       "inverters_vs_expected": 1.013,
       "unrecorded_kwh_est": 1953.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 16% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Partial outage"
+      "site_level_label": "Partial outage",
+      "meter_vs_its_usual": 0.78,
+      "inverters_vs_their_usual": 0.939
     }
   },
   {
@@ -4174,7 +4183,9 @@
       "inverters_vs_expected": 1.109,
       "unrecorded_kwh_est": 5214.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 22% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Partial outage"
+      "site_level_label": "Partial outage",
+      "meter_vs_its_usual": 0.809,
+      "inverters_vs_their_usual": 1.031
     }
   },
   {
@@ -4771,7 +4782,9 @@
       "inverters_vs_expected": 1.079,
       "unrecorded_kwh_est": 87472.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 22% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Partial outage"
+      "site_level_label": "Partial outage",
+      "meter_vs_its_usual": 0.765,
+      "inverters_vs_their_usual": 0.988
     }
   },
   {
@@ -4870,7 +4883,9 @@
       "inverters_vs_expected": 1.075,
       "unrecorded_kwh_est": 3988.0,
       "reason": "The inverters kept producing, but the revenue meter recorded 30% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
-      "site_level_label": "Partial outage"
+      "site_level_label": "Partial outage",
+      "meter_vs_its_usual": 0.748,
+      "inverters_vs_their_usual": 1.001
     }
   },
   {
@@ -5021,7 +5036,9 @@
       "meter_low_days": 3,
       "inverters_vs_expected": 1.001,
       "unrecorded_kwh_est": 2758.0,
-      "reason": "The inverters kept producing, but the revenue meter recorded 23% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels."
+      "reason": "The inverters kept producing, but the revenue meter recorded 23% less than usual for their output. The shortfall is at the meter (a failed current transformer, a wiring or communication fault) or between the inverters and the meter, not at the panels.",
+      "meter_vs_its_usual": 0.792,
+      "inverters_vs_their_usual": 0.959
     }
   }
 ]
