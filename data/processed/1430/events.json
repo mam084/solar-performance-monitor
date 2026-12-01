@@ -169,19 +169,20 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2009-08-03",
-    "end": "2009-08-03",
-    "days": 1,
+    "end": "2009-08-04",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 1.022,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 2029.2,
-    "est_cost_usd": 243.5,
-    "loss_pct": 100.0,
+    "pi_during": 0.328,
+    "energy_lost_kwh": 2922.1,
+    "est_cost_usd": 350.66,
+    "loss_pct": 64.864,
     "evidence": {
       "baseline_pi": 1.037,
       "daily_pi": {
-        "2009-08-03": 0.0
+        "2009-08-03": 0.0,
+        "2009-08-04": 0.657
       }
     }
   },
@@ -275,23 +276,24 @@
     }
   },
   {
-    "id": "1430-2009-10-26-outage",
+    "id": "1430-2009-10-25-outage",
     "label": "Full outage",
     "site_id": 1430,
     "kind": "outage",
-    "start": "2009-10-26",
+    "start": "2009-10-25",
     "end": "2009-10-26",
-    "days": 1,
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.999,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 1924.7,
-    "est_cost_usd": 230.97,
-    "loss_pct": 100.0,
+    "pi_during": 0.298,
+    "energy_lost_kwh": 2006.9,
+    "est_cost_usd": 240.83,
+    "loss_pct": 91.464,
     "evidence": {
-      "baseline_pi": 1.003,
+      "baseline_pi": 1.004,
       "daily_pi": {
+        "2009-10-25": 0.595,
         "2009-10-26": 0.0
       }
     }
@@ -383,19 +385,21 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2009-12-04",
-    "end": "2009-12-04",
-    "days": 1,
+    "end": "2009-12-06",
+    "days": 3,
     "active": false,
     "severity": "low",
     "pi_before": 1.009,
-    "pi_during": 0.047,
-    "energy_lost_kwh": 651.9,
-    "est_cost_usd": 78.23,
-    "loss_pct": 94.025,
+    "pi_during": 0.42,
+    "energy_lost_kwh": 1411.2,
+    "est_cost_usd": 169.35,
+    "loss_pct": 59.921,
     "evidence": {
       "baseline_pi": 1.003,
       "daily_pi": {
-        "2009-12-04": 0.047
+        "2009-12-04": 0.047,
+        "2009-12-05": 0.635,
+        "2009-12-06": 0.42
       },
       "coldest_max_temp_c": -11.5,
       "zero_output_share": 0.0,
@@ -403,26 +407,28 @@
     }
   },
   {
-    "id": "1430-2009-12-07-snow",
+    "id": "1430-2009-12-05-snow",
     "label": "Snow cover",
     "site_id": 1430,
     "kind": "snow",
-    "start": "2009-12-07",
+    "start": "2009-12-05",
     "end": "2009-12-07",
-    "days": 1,
+    "days": 3,
     "active": false,
     "severity": "low",
-    "pi_before": 1.003,
-    "pi_during": 0.14,
-    "energy_lost_kwh": 651.4,
-    "est_cost_usd": 78.17,
-    "loss_pct": 85.954,
+    "pi_before": 1.007,
+    "pi_during": 0.42,
+    "energy_lost_kwh": 1410.7,
+    "est_cost_usd": 169.28,
+    "loss_pct": 58.301,
     "evidence": {
-      "baseline_pi": 1.002,
+      "baseline_pi": 1.003,
       "daily_pi": {
+        "2009-12-05": 0.635,
+        "2009-12-06": 0.42,
         "2009-12-07": 0.14
       },
-      "coldest_max_temp_c": -13.7,
+      "coldest_max_temp_c": -11.5,
       "zero_output_share": 0.0,
       "reason": "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     }
@@ -581,27 +587,28 @@
     }
   },
   {
-    "id": "1430-2010-02-08-snow",
+    "id": "1430-2010-02-07-snow",
     "label": "Snow cover",
     "site_id": 1430,
     "kind": "snow",
-    "start": "2010-02-08",
+    "start": "2010-02-07",
     "end": "2010-02-09",
-    "days": 2,
+    "days": 3,
     "active": false,
     "severity": "low",
-    "pi_before": 1.039,
-    "pi_during": 0.068,
-    "energy_lost_kwh": 1327.6,
-    "est_cost_usd": 159.31,
-    "loss_pct": 73.376,
+    "pi_before": 1.015,
+    "pi_during": 0.136,
+    "energy_lost_kwh": 1595.7,
+    "est_cost_usd": 191.48,
+    "loss_pct": 72.971,
     "evidence": {
-      "baseline_pi": 1.011,
+      "baseline_pi": 1.012,
       "daily_pi": {
+        "2010-02-07": 0.269,
         "2010-02-08": 0.0,
         "2010-02-09": 0.136
       },
-      "coldest_max_temp_c": -5.1,
+      "coldest_max_temp_c": -1.1,
       "zero_output_share": 0.58,
       "reason": "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     }
@@ -612,21 +619,22 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2010-02-19",
-    "end": "2010-02-21",
-    "days": 3,
+    "end": "2010-02-22",
+    "days": 4,
     "active": false,
     "severity": "low",
     "pi_before": 1.003,
-    "pi_during": 0.019,
-    "energy_lost_kwh": 1923.0,
-    "est_cost_usd": 230.76,
-    "loss_pct": 97.928,
+    "pi_during": 0.03,
+    "energy_lost_kwh": 3197.8,
+    "est_cost_usd": 383.74,
+    "loss_pct": 77.399,
     "evidence": {
-      "baseline_pi": 1.004,
+      "baseline_pi": 1.003,
       "daily_pi": {
         "2010-02-19": 0.019,
         "2010-02-20": 0.0,
-        "2010-02-21": 0.041
+        "2010-02-21": 0.041,
+        "2010-02-22": 0.412
       },
       "coldest_max_temp_c": -5.1,
       "zero_output_share": 0.61,
@@ -717,20 +725,21 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2010-06-08",
-    "end": "2010-06-09",
-    "days": 2,
+    "end": "2010-06-10",
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 1.011,
     "pi_during": 0.0,
-    "energy_lost_kwh": 4207.1,
-    "est_cost_usd": 504.85,
-    "loss_pct": 100.0,
+    "energy_lost_kwh": 5687.2,
+    "est_cost_usd": 682.47,
+    "loss_pct": 84.741,
     "evidence": {
       "baseline_pi": 0.999,
       "daily_pi": {
         "2010-06-08": 0.0,
-        "2010-06-09": 0.0
+        "2010-06-09": 0.0,
+        "2010-06-10": 0.393
       }
     }
   },
@@ -970,25 +979,28 @@
     }
   },
   {
-    "id": "1430-2011-02-01-snow",
+    "id": "1430-2011-01-31-snow",
     "label": "Snow cover",
     "site_id": 1430,
     "kind": "snow",
-    "start": "2011-02-01",
-    "end": "2011-02-02",
-    "days": 2,
+    "start": "2011-01-31",
+    "end": "2011-02-04",
+    "days": 5,
     "active": false,
     "severity": "low",
     "pi_before": 0.906,
-    "pi_during": 0.075,
-    "energy_lost_kwh": 2837.4,
-    "est_cost_usd": 340.49,
-    "loss_pct": 92.829,
+    "pi_during": 0.139,
+    "energy_lost_kwh": 3703.7,
+    "est_cost_usd": 444.44,
+    "loss_pct": 74.851,
     "evidence": {
       "baseline_pi": 0.9,
       "daily_pi": {
+        "2011-01-31": 0.168,
         "2011-02-01": 0.09,
-        "2011-02-02": 0.06
+        "2011-02-02": 0.06,
+        "2011-02-03": 0.139,
+        "2011-02-04": 0.733
       },
       "coldest_max_temp_c": -3.6,
       "zero_output_share": 0.34,
@@ -1121,19 +1133,20 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2011-10-26",
-    "end": "2011-10-26",
-    "days": 1,
+    "end": "2011-10-27",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 1.014,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 397.4,
-    "est_cost_usd": 47.69,
-    "loss_pct": 100.0,
+    "pi_during": 0.202,
+    "energy_lost_kwh": 1449.4,
+    "est_cost_usd": 173.93,
+    "loss_pct": 65.13,
     "evidence": {
       "baseline_pi": 0.97,
       "daily_pi": {
-        "2011-10-26": 0.0
+        "2011-10-26": 0.0,
+        "2011-10-27": 0.404
       }
     }
   },
@@ -1180,19 +1193,20 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2012-01-11",
-    "end": "2012-01-11",
-    "days": 1,
+    "end": "2012-01-12",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.986,
-    "pi_during": 0.103,
-    "energy_lost_kwh": 521.2,
-    "est_cost_usd": 62.54,
-    "loss_pct": 90.751,
+    "pi_during": 0.363,
+    "energy_lost_kwh": 941.8,
+    "est_cost_usd": 113.01,
+    "loss_pct": 54.613,
     "evidence": {
       "baseline_pi": 1.002,
       "daily_pi": {
-        "2012-01-11": 0.103
+        "2012-01-11": 0.103,
+        "2012-01-12": 0.622
       }
     }
   },
@@ -1202,19 +1216,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2012-02-07",
-    "end": "2012-02-07",
-    "days": 1,
+    "end": "2012-02-08",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.008,
-    "pi_during": 0.081,
-    "energy_lost_kwh": 586.5,
-    "est_cost_usd": 70.39,
-    "loss_pct": 92.394,
+    "pi_during": 0.408,
+    "energy_lost_kwh": 952.8,
+    "est_cost_usd": 114.33,
+    "loss_pct": 47.224,
     "evidence": {
       "baseline_pi": 1.004,
       "daily_pi": {
-        "2012-02-07": 0.081
+        "2012-02-07": 0.081,
+        "2012-02-08": 0.735
       },
       "coldest_max_temp_c": -5.3,
       "zero_output_share": 0.27,
@@ -1259,19 +1274,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2012-10-25",
-    "end": "2012-10-25",
-    "days": 1,
+    "end": "2012-10-26",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 0.999,
-    "pi_during": 0.082,
-    "energy_lost_kwh": 263.4,
-    "est_cost_usd": 31.6,
-    "loss_pct": 85.79,
+    "pi_during": 0.453,
+    "energy_lost_kwh": 537.1,
+    "est_cost_usd": 64.46,
+    "loss_pct": 30.024,
     "evidence": {
       "baseline_pi": 0.993,
       "daily_pi": {
-        "2012-10-25": 0.082
+        "2012-10-25": 0.082,
+        "2012-10-26": 0.825
       },
       "coldest_max_temp_c": -1.0,
       "zero_output_share": 0.59,
@@ -1362,19 +1378,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2013-01-29",
-    "end": "2013-01-29",
-    "days": 1,
+    "end": "2013-01-30",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.011,
-    "pi_during": 0.01,
-    "energy_lost_kwh": 757.6,
-    "est_cost_usd": 90.91,
-    "loss_pct": 99.105,
+    "pi_during": 0.087,
+    "energy_lost_kwh": 1584.6,
+    "est_cost_usd": 190.15,
+    "loss_pct": 88.748,
     "evidence": {
       "baseline_pi": 1.003,
       "daily_pi": {
-        "2013-01-29": 0.01
+        "2013-01-29": 0.01,
+        "2013-01-30": 0.164
       },
       "coldest_max_temp_c": -3.1,
       "zero_output_share": 0.67,
@@ -1684,19 +1701,20 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2014-01-04",
-    "end": "2014-01-04",
-    "days": 1,
+    "end": "2014-01-05",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.999,
-    "pi_during": 0.036,
-    "energy_lost_kwh": 364.0,
-    "est_cost_usd": 43.68,
-    "loss_pct": 98.036,
+    "pi_during": 0.169,
+    "energy_lost_kwh": 998.4,
+    "est_cost_usd": 119.8,
+    "loss_pct": 77.0,
     "evidence": {
       "baseline_pi": 0.997,
       "daily_pi": {
-        "2014-01-04": 0.036
+        "2014-01-04": 0.036,
+        "2014-01-05": 0.303
       }
     }
   },
@@ -1734,27 +1752,29 @@
     }
   },
   {
-    "id": "1430-2014-02-05-snow",
+    "id": "1430-2014-02-04-snow",
     "label": "Snow cover",
     "site_id": 1430,
     "kind": "snow",
-    "start": "2014-02-05",
-    "end": "2014-02-06",
-    "days": 2,
+    "start": "2014-02-04",
+    "end": "2014-02-07",
+    "days": 4,
     "active": false,
     "severity": "low",
-    "pi_before": 1.022,
-    "pi_during": 0.054,
-    "energy_lost_kwh": 3004.2,
-    "est_cost_usd": 360.51,
-    "loss_pct": 94.609,
+    "pi_before": 1.021,
+    "pi_during": 0.18,
+    "energy_lost_kwh": 3711.4,
+    "est_cost_usd": 445.37,
+    "loss_pct": 66.728,
     "evidence": {
-      "baseline_pi": 1.005,
+      "baseline_pi": 1.006,
       "daily_pi": {
+        "2014-02-04": 0.301,
         "2014-02-05": 0.058,
-        "2014-02-06": 0.05
+        "2014-02-06": 0.05,
+        "2014-02-07": 0.931
       },
-      "coldest_max_temp_c": -7.0,
+      "coldest_max_temp_c": -4.8,
       "zero_output_share": 0.77,
       "reason": "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     }
@@ -1922,20 +1942,21 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2014-08-13",
-    "end": "2014-08-14",
-    "days": 2,
+    "end": "2014-08-15",
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 1.018,
-    "pi_during": 0.143,
-    "energy_lost_kwh": 3107.4,
-    "est_cost_usd": 372.89,
-    "loss_pct": 85.08,
+    "pi_during": 0.147,
+    "energy_lost_kwh": 3229.1,
+    "est_cost_usd": 387.49,
+    "loss_pct": 61.475,
     "evidence": {
       "baseline_pi": 1.011,
       "daily_pi": {
         "2014-08-13": 0.14,
-        "2014-08-14": 0.147
+        "2014-08-14": 0.147,
+        "2014-08-15": 0.936
       }
     }
   },
@@ -2167,19 +2188,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2014-12-22",
-    "end": "2014-12-22",
-    "days": 1,
+    "end": "2014-12-23",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.033,
-    "pi_during": 0.017,
-    "energy_lost_kwh": 211.9,
-    "est_cost_usd": 25.43,
-    "loss_pct": 98.304,
+    "pi_during": 0.086,
+    "energy_lost_kwh": 837.3,
+    "est_cost_usd": 100.47,
+    "loss_pct": 87.992,
     "evidence": {
       "baseline_pi": 0.993,
       "daily_pi": {
-        "2014-12-22": 0.017
+        "2014-12-22": 0.017,
+        "2014-12-23": 0.155
       },
       "coldest_max_temp_c": 0.9,
       "zero_output_share": 0.64,
@@ -2285,19 +2307,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2015-01-21",
-    "end": "2015-01-21",
-    "days": 1,
+    "end": "2015-01-22",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.056,
-    "pi_during": 0.012,
-    "energy_lost_kwh": 350.8,
-    "est_cost_usd": 42.09,
-    "loss_pct": 98.84,
+    "pi_during": 0.229,
+    "energy_lost_kwh": 1172.3,
+    "est_cost_usd": 140.68,
+    "loss_pct": 63.86,
     "evidence": {
-      "baseline_pi": 0.999,
+      "baseline_pi": 1.0,
       "daily_pi": {
-        "2015-01-21": 0.012
+        "2015-01-21": 0.012,
+        "2015-01-22": 0.446
       },
       "coldest_max_temp_c": -2.4,
       "zero_output_share": 0.77,
@@ -2310,19 +2333,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2015-02-01",
-    "end": "2015-02-01",
-    "days": 1,
+    "end": "2015-02-02",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.046,
-    "pi_during": 0.055,
-    "energy_lost_kwh": 595.3,
-    "est_cost_usd": 71.44,
-    "loss_pct": 95.184,
+    "pi_during": 0.5,
+    "energy_lost_kwh": 730.2,
+    "est_cost_usd": 87.63,
+    "loss_pct": 32.503,
     "evidence": {
       "baseline_pi": 1.018,
       "daily_pi": {
-        "2015-02-01": 0.055
+        "2015-02-01": 0.055,
+        "2015-02-02": 0.946
       },
       "coldest_max_temp_c": -4.0,
       "zero_output_share": 0.27,
@@ -2368,19 +2392,20 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2015-02-16",
-    "end": "2015-02-16",
-    "days": 1,
+    "end": "2015-02-17",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.051,
-    "pi_during": 0.063,
-    "energy_lost_kwh": 679.5,
-    "est_cost_usd": 81.55,
-    "loss_pct": 90.592,
+    "pi_during": 0.441,
+    "energy_lost_kwh": 1127.1,
+    "est_cost_usd": 135.25,
+    "loss_pct": 40.123,
     "evidence": {
-      "baseline_pi": 1.038,
+      "baseline_pi": 1.039,
       "daily_pi": {
-        "2015-02-16": 0.063
+        "2015-02-16": 0.063,
+        "2015-02-17": 0.819
       },
       "coldest_max_temp_c": -2.6,
       "zero_output_share": 0.58,
@@ -2388,27 +2413,28 @@
     }
   },
   {
-    "id": "1430-2015-02-22-snow",
+    "id": "1430-2015-02-21-snow",
     "label": "Snow cover",
     "site_id": 1430,
     "kind": "snow",
-    "start": "2015-02-22",
+    "start": "2015-02-21",
     "end": "2015-02-23",
-    "days": 2,
+    "days": 3,
     "active": false,
     "severity": "low",
-    "pi_before": 1.057,
-    "pi_during": 0.059,
-    "energy_lost_kwh": 2468.8,
-    "est_cost_usd": 296.26,
-    "loss_pct": 94.071,
+    "pi_before": 1.054,
+    "pi_during": 0.073,
+    "energy_lost_kwh": 2632.7,
+    "est_cost_usd": 315.93,
+    "loss_pct": 89.486,
     "evidence": {
       "baseline_pi": 1.044,
       "daily_pi": {
+        "2015-02-21": 0.534,
         "2015-02-22": 0.044,
         "2015-02-23": 0.073
       },
-      "coldest_max_temp_c": -11.2,
+      "coldest_max_temp_c": -1.8,
       "zero_output_share": 0.36,
       "reason": "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     }
@@ -2419,21 +2445,22 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2015-02-26",
-    "end": "2015-02-28",
-    "days": 3,
+    "end": "2015-03-01",
+    "days": 4,
     "active": false,
     "severity": "low",
     "pi_before": 1.061,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 4206.7,
-    "est_cost_usd": 504.8,
-    "loss_pct": 99.178,
+    "pi_during": 0.009,
+    "energy_lost_kwh": 4709.1,
+    "est_cost_usd": 565.1,
+    "loss_pct": 88.895,
     "evidence": {
-      "baseline_pi": 1.044,
+      "baseline_pi": 1.045,
       "daily_pi": {
         "2015-02-26": 0.0,
         "2015-02-27": 0.0,
-        "2015-02-28": 0.018
+        "2015-02-28": 0.018,
+        "2015-03-01": 0.551
       },
       "coldest_max_temp_c": -7.4,
       "zero_output_share": 0.75,
@@ -2591,22 +2618,24 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2015-11-27",
-    "end": "2015-11-30",
-    "days": 4,
+    "end": "2015-12-02",
+    "days": 6,
     "active": false,
     "severity": "high",
     "pi_before": 0.991,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 2266.2,
-    "est_cost_usd": 271.95,
-    "loss_pct": 93.995,
+    "pi_during": 0.063,
+    "energy_lost_kwh": 2601.4,
+    "est_cost_usd": 312.17,
+    "loss_pct": 63.374,
     "evidence": {
       "baseline_pi": 0.994,
       "daily_pi": {
         "2015-11-27": 0.0,
         "2015-11-28": 0.0,
         "2015-11-29": 0.0,
-        "2015-11-30": 0.127
+        "2015-11-30": 0.127,
+        "2015-12-01": 0.57,
+        "2015-12-02": 0.916
       }
     }
   },
@@ -2706,40 +2735,42 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2016-01-08",
-    "end": "2016-01-08",
-    "days": 1,
+    "end": "2016-01-09",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.985,
-    "pi_during": 0.008,
-    "energy_lost_kwh": 405.4,
-    "est_cost_usd": 48.64,
-    "loss_pct": 99.242,
+    "pi_during": 0.272,
+    "energy_lost_kwh": 946.3,
+    "est_cost_usd": 113.56,
+    "loss_pct": 59.349,
     "evidence": {
       "baseline_pi": 0.986,
       "daily_pi": {
-        "2016-01-08": 0.008
+        "2016-01-08": 0.008,
+        "2016-01-09": 0.537
       }
     }
   },
   {
-    "id": "1430-2016-02-01-outage",
+    "id": "1430-2016-01-31-outage",
     "label": "Full outage",
     "site_id": 1430,
     "kind": "outage",
-    "start": "2016-02-01",
+    "start": "2016-01-31",
     "end": "2016-02-01",
-    "days": 1,
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 1.016,
-    "pi_during": 0.0,
+    "pi_during": 0.459,
     "energy_lost_kwh": 455.2,
     "est_cost_usd": 54.62,
-    "loss_pct": 100.0,
+    "loss_pct": 62.345,
     "evidence": {
       "baseline_pi": 0.994,
       "daily_pi": {
+        "2016-01-31": 0.918,
         "2016-02-01": 0.0
       }
     }
@@ -2946,28 +2977,26 @@
     }
   },
   {
-    "id": "1430-2016-11-17-snow",
-    "label": "Snow cover",
+    "id": "1430-2016-11-16-outage",
+    "label": "Full outage",
     "site_id": 1430,
-    "kind": "snow",
-    "start": "2016-11-17",
+    "kind": "outage",
+    "start": "2016-11-16",
     "end": "2016-11-17",
-    "days": 1,
+    "days": 2,
     "active": false,
-    "severity": "low",
-    "pi_before": 1.046,
-    "pi_during": 0.09,
-    "energy_lost_kwh": 110.4,
-    "est_cost_usd": 13.25,
-    "loss_pct": 83.973,
+    "severity": "high",
+    "pi_before": 1.05,
+    "pi_during": 0.522,
+    "energy_lost_kwh": 253.5,
+    "est_cost_usd": 30.42,
+    "loss_pct": 16.534,
     "evidence": {
       "baseline_pi": 1.06,
       "daily_pi": {
+        "2016-11-16": 0.953,
         "2016-11-17": 0.09
-      },
-      "coldest_max_temp_c": 2.4,
-      "zero_output_share": 0.25,
-      "reason": "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
+      }
     }
   },
   {
@@ -2976,20 +3005,21 @@
     "site_id": 1430,
     "kind": "snow",
     "start": "2016-12-07",
-    "end": "2016-12-08",
-    "days": 2,
+    "end": "2016-12-09",
+    "days": 3,
     "active": false,
     "severity": "low",
     "pi_before": 1.016,
-    "pi_during": 0.108,
-    "energy_lost_kwh": 1645.8,
-    "est_cost_usd": 197.5,
-    "loss_pct": 88.742,
+    "pi_during": 0.137,
+    "energy_lost_kwh": 1866.5,
+    "est_cost_usd": 223.98,
+    "loss_pct": 65.76,
     "evidence": {
       "baseline_pi": 1.044,
       "daily_pi": {
         "2016-12-07": 0.079,
-        "2016-12-08": 0.137
+        "2016-12-08": 0.137,
+        "2016-12-09": 0.823
       },
       "coldest_max_temp_c": -9.9,
       "zero_output_share": 0.05,
@@ -3002,19 +3032,20 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2016-12-17",
-    "end": "2016-12-17",
-    "days": 1,
+    "end": "2016-12-18",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 1.053,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 703.5,
-    "est_cost_usd": 84.42,
-    "loss_pct": 100.0,
+    "pi_during": 0.402,
+    "energy_lost_kwh": 1084.7,
+    "est_cost_usd": 130.16,
+    "loss_pct": 51.758,
     "evidence": {
       "baseline_pi": 1.043,
       "daily_pi": {
-        "2016-12-17": 0.0
+        "2016-12-17": 0.0,
+        "2016-12-18": 0.803
       }
     }
   },
@@ -3024,19 +3055,21 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2017-01-05",
-    "end": "2017-01-05",
-    "days": 1,
+    "end": "2017-01-07",
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 1.035,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 439.0,
-    "est_cost_usd": 52.67,
-    "loss_pct": 100.0,
+    "pi_during": 0.299,
+    "energy_lost_kwh": 2180.3,
+    "est_cost_usd": 261.64,
+    "loss_pct": 67.194,
     "evidence": {
       "baseline_pi": 1.037,
       "daily_pi": {
-        "2017-01-05": 0.0
+        "2017-01-05": 0.0,
+        "2017-01-06": 0.299,
+        "2017-01-07": 0.504
       }
     }
   },
@@ -3185,19 +3218,20 @@
     "site_id": 1430,
     "kind": "outage",
     "start": "2017-10-05",
-    "end": "2017-10-05",
-    "days": 1,
+    "end": "2017-10-06",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.979,
-    "pi_during": 0.136,
-    "energy_lost_kwh": 1401.9,
-    "est_cost_usd": 168.23,
-    "loss_pct": 86.35,
+    "pi_during": 0.439,
+    "energy_lost_kwh": 1802.4,
+    "est_cost_usd": 216.29,
+    "loss_pct": 57.371,
     "evidence": {
       "baseline_pi": 0.984,
       "daily_pi": {
-        "2017-10-05": 0.136
+        "2017-10-05": 0.136,
+        "2017-10-06": 0.742
       }
     }
   },

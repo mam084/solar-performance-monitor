@@ -96,24 +96,26 @@
     }
   },
   {
-    "id": "2107-2018-04-08-outage",
+    "id": "2107-2018-04-07-outage",
     "label": "Full outage",
     "site_id": 2107,
     "kind": "outage",
-    "start": "2018-04-08",
-    "end": "2018-04-08",
-    "days": 1,
+    "start": "2018-04-07",
+    "end": "2018-04-09",
+    "days": 3,
     "active": false,
     "severity": "high",
-    "pi_before": 0.936,
-    "pi_during": 0.006,
-    "energy_lost_kwh": 5094.6,
-    "est_cost_usd": 611.35,
-    "loss_pct": 99.413,
+    "pi_before": 0.993,
+    "pi_during": 0.17,
+    "energy_lost_kwh": 10165.7,
+    "est_cost_usd": 1219.89,
+    "loss_pct": 76.519,
     "evidence": {
       "baseline_pi": 0.975,
       "daily_pi": {
-        "2018-04-08": 0.006
+        "2018-04-07": 0.584,
+        "2018-04-08": 0.006,
+        "2018-04-09": 0.17
       }
     }
   },
@@ -663,20 +665,21 @@
     "site_id": 2107,
     "kind": "outage",
     "start": "2021-10-20",
-    "end": "2021-10-21",
-    "days": 2,
+    "end": "2021-10-22",
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 1.035,
-    "pi_during": 0.111,
-    "energy_lost_kwh": 16314.8,
-    "est_cost_usd": 1957.77,
-    "loss_pct": 88.968,
+    "pi_during": 0.13,
+    "energy_lost_kwh": 19056.9,
+    "est_cost_usd": 2286.83,
+    "loss_pct": 74.963,
     "evidence": {
       "baseline_pi": 1.035,
       "daily_pi": {
         "2021-10-20": 0.092,
-        "2021-10-21": 0.13
+        "2021-10-21": 0.13,
+        "2021-10-22": 0.622
       }
     }
   },

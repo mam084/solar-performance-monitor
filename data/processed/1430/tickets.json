@@ -25,7 +25,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -57,7 +57,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -89,7 +89,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -121,7 +121,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -156,7 +156,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -190,7 +190,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -198,12 +198,12 @@
     "event_id": "1430-2009-08-03-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2009-08-03 to 2009-08-03)",
+    "title": "NREL Mesa 1-axis: full outage (2009-08-03 to 2009-08-04)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2009-08-03 to 2009-08-03. Estimated cost so far: $244.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2009-08-03 to 2009-08-04. Estimated cost so far: $351.",
     "evidence": [
-      "The site produced 102% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 2,029 kWh lost (100% of what was expected over these days), worth roughly $244 at $0.12/kWh."
+      "The site produced 102% of its expected output in the two weeks before, and 33% during this problem (100% = producing what the weather allows).",
+      "About 2,922 kWh lost (65% of what was expected over these days), worth roughly $351 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -222,7 +222,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -256,7 +256,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -288,7 +288,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -322,20 +322,20 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2009-10-26-outage",
-    "event_id": "1430-2009-10-26-outage",
+    "ticket_id": "T-1430-2009-10-25-outage",
+    "event_id": "1430-2009-10-25-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2009-10-26 to 2009-10-26)",
+    "title": "NREL Mesa 1-axis: full outage (2009-10-25 to 2009-10-26)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2009-10-26 to 2009-10-26. Estimated cost so far: $231.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2009-10-25 to 2009-10-26. Estimated cost so far: $241.",
     "evidence": [
-      "The site produced 100% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 1,925 kWh lost (100% of what was expected over these days), worth roughly $231 at $0.12/kWh."
+      "The site produced 100% of its expected output in the two weeks before, and 30% during this problem (100% = producing what the weather allows).",
+      "About 2,007 kWh lost (91% of what was expected over these days), worth roughly $241 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -354,7 +354,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -386,7 +386,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -419,7 +419,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -451,7 +451,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -459,13 +459,13 @@
     "event_id": "1430-2009-12-04-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2009-12-04 to 2009-12-04)",
+    "title": "NREL Mesa 1-axis: snow cover (2009-12-04 to 2009-12-06)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2009-12-04 to 2009-12-04. Estimated cost so far: $78.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2009-12-04 to 2009-12-06. Estimated cost so far: $169.",
     "evidence": [
-      "The site produced 101% of its expected output in the two weeks before, and 5% during this problem (100% = producing what the weather allows).",
+      "The site produced 101% of its expected output in the two weeks before, and 42% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -12 \u00b0C), and output trickled on rather than stopping.",
-      "About 652 kWh lost (94% of what was expected over these days), worth roughly $78 at $0.12/kWh.",
+      "About 1,411 kWh lost (60% of what was expected over these days), worth roughly $169 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -483,21 +483,21 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2009-12-07-snow",
-    "event_id": "1430-2009-12-07-snow",
+    "ticket_id": "T-1430-2009-12-05-snow",
+    "event_id": "1430-2009-12-05-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2009-12-07 to 2009-12-07)",
+    "title": "NREL Mesa 1-axis: snow cover (2009-12-05 to 2009-12-07)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2009-12-07 to 2009-12-07. Estimated cost so far: $78.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2009-12-05 to 2009-12-07. Estimated cost so far: $169.",
     "evidence": [
-      "The site produced 100% of its expected output in the two weeks before, and 14% during this problem (100% = producing what the weather allows).",
-      "It started right after freezing weather (a day that peaked at -14 \u00b0C), and output trickled on rather than stopping.",
-      "About 651 kWh lost (86% of what was expected over these days), worth roughly $78 at $0.12/kWh.",
+      "The site produced 101% of its expected output in the two weeks before, and 42% during this problem (100% = producing what the weather allows).",
+      "It started right after freezing weather (a day that peaked at -12 \u00b0C), and output trickled on rather than stopping.",
+      "About 1,411 kWh lost (58% of what was expected over these days), worth roughly $169 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -515,7 +515,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -548,7 +548,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -582,7 +582,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -616,7 +616,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -649,7 +649,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -681,21 +681,21 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2010-02-08-snow",
-    "event_id": "1430-2010-02-08-snow",
+    "ticket_id": "T-1430-2010-02-07-snow",
+    "event_id": "1430-2010-02-07-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2010-02-08 to 2010-02-09)",
+    "title": "NREL Mesa 1-axis: snow cover (2010-02-07 to 2010-02-09)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2010-02-08 to 2010-02-09. Estimated cost so far: $159.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2010-02-07 to 2010-02-09. Estimated cost so far: $191.",
     "evidence": [
-      "The site produced 104% of its expected output in the two weeks before, and 7% during this problem (100% = producing what the weather allows).",
-      "It started right after freezing weather (a day that peaked at -5 \u00b0C), and output trickled on rather than stopping.",
-      "About 1,328 kWh lost (73% of what was expected over these days), worth roughly $159 at $0.12/kWh.",
+      "The site produced 101% of its expected output in the two weeks before, and 14% during this problem (100% = producing what the weather allows).",
+      "It started right after freezing weather (a day that peaked at -1 \u00b0C), and output trickled on rather than stopping.",
+      "About 1,596 kWh lost (73% of what was expected over these days), worth roughly $191 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -713,7 +713,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -721,13 +721,13 @@
     "event_id": "1430-2010-02-19-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2010-02-19 to 2010-02-21)",
+    "title": "NREL Mesa 1-axis: snow cover (2010-02-19 to 2010-02-22)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2010-02-19 to 2010-02-21. Estimated cost so far: $231.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2010-02-19 to 2010-02-22. Estimated cost so far: $384.",
     "evidence": [
-      "The site produced 100% of its expected output in the two weeks before, and 2% during this problem (100% = producing what the weather allows).",
+      "The site produced 100% of its expected output in the two weeks before, and 3% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -5 \u00b0C), and output trickled on rather than stopping.",
-      "About 1,923 kWh lost (98% of what was expected over these days), worth roughly $231 at $0.12/kWh.",
+      "About 3,198 kWh lost (77% of what was expected over these days), worth roughly $384 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -745,7 +745,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -777,7 +777,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -809,7 +809,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -844,7 +844,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -852,12 +852,12 @@
     "event_id": "1430-2010-06-08-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2010-06-08 to 2010-06-09)",
+    "title": "NREL Mesa 1-axis: full outage (2010-06-08 to 2010-06-10)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2010-06-08 to 2010-06-09. Estimated cost so far: $505.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2010-06-08 to 2010-06-10. Estimated cost so far: $682.",
     "evidence": [
       "The site produced 101% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 4,207 kWh lost (100% of what was expected over these days), worth roughly $505 at $0.12/kWh."
+      "About 5,687 kWh lost (85% of what was expected over these days), worth roughly $682 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -876,7 +876,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -911,7 +911,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -945,7 +945,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -977,7 +977,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1010,7 +1010,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1043,7 +1043,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1075,21 +1075,21 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2011-02-01-snow",
-    "event_id": "1430-2011-02-01-snow",
+    "ticket_id": "T-1430-2011-01-31-snow",
+    "event_id": "1430-2011-01-31-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2011-02-01 to 2011-02-02)",
+    "title": "NREL Mesa 1-axis: snow cover (2011-01-31 to 2011-02-04)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2011-02-01 to 2011-02-02. Estimated cost so far: $340.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 5 day(s), 2011-01-31 to 2011-02-04. Estimated cost so far: $444.",
     "evidence": [
-      "The site produced 91% of its expected output in the two weeks before, and 8% during this problem (100% = producing what the weather allows).",
+      "The site produced 91% of its expected output in the two weeks before, and 14% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -4 \u00b0C), and output trickled on rather than stopping.",
-      "About 2,837 kWh lost (93% of what was expected over these days), worth roughly $340 at $0.12/kWh.",
+      "About 3,704 kWh lost (75% of what was expected over these days), worth roughly $444 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -1107,7 +1107,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1140,7 +1140,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1172,7 +1172,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1207,7 +1207,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1242,7 +1242,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1250,12 +1250,12 @@
     "event_id": "1430-2011-10-26-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2011-10-26 to 2011-10-26)",
+    "title": "NREL Mesa 1-axis: full outage (2011-10-26 to 2011-10-27)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2011-10-26 to 2011-10-26. Estimated cost so far: $48.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2011-10-26 to 2011-10-27. Estimated cost so far: $174.",
     "evidence": [
-      "The site produced 101% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 397 kWh lost (100% of what was expected over these days), worth roughly $48 at $0.12/kWh."
+      "The site produced 101% of its expected output in the two weeks before, and 20% during this problem (100% = producing what the weather allows).",
+      "About 1,449 kWh lost (65% of what was expected over these days), worth roughly $174 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -1274,7 +1274,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1308,7 +1308,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1316,12 +1316,12 @@
     "event_id": "1430-2012-01-11-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2012-01-11 to 2012-01-11)",
+    "title": "NREL Mesa 1-axis: full outage (2012-01-11 to 2012-01-12)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2012-01-11 to 2012-01-11. Estimated cost so far: $63.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2012-01-11 to 2012-01-12. Estimated cost so far: $113.",
     "evidence": [
-      "The site produced 99% of its expected output in the two weeks before, and 10% during this problem (100% = producing what the weather allows).",
-      "About 521 kWh lost (91% of what was expected over these days), worth roughly $63 at $0.12/kWh."
+      "The site produced 99% of its expected output in the two weeks before, and 36% during this problem (100% = producing what the weather allows).",
+      "About 942 kWh lost (55% of what was expected over these days), worth roughly $113 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -1340,7 +1340,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1348,13 +1348,13 @@
     "event_id": "1430-2012-02-07-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2012-02-07 to 2012-02-07)",
+    "title": "NREL Mesa 1-axis: snow cover (2012-02-07 to 2012-02-08)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2012-02-07 to 2012-02-07. Estimated cost so far: $70.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2012-02-07 to 2012-02-08. Estimated cost so far: $114.",
     "evidence": [
-      "The site produced 101% of its expected output in the two weeks before, and 8% during this problem (100% = producing what the weather allows).",
+      "The site produced 101% of its expected output in the two weeks before, and 41% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -5 \u00b0C), and output trickled on rather than stopping.",
-      "About 586 kWh lost (92% of what was expected over these days), worth roughly $70 at $0.12/kWh.",
+      "About 953 kWh lost (47% of what was expected over these days), worth roughly $114 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -1372,7 +1372,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1407,7 +1407,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1415,13 +1415,13 @@
     "event_id": "1430-2012-10-25-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2012-10-25 to 2012-10-25)",
+    "title": "NREL Mesa 1-axis: snow cover (2012-10-25 to 2012-10-26)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2012-10-25 to 2012-10-25. Estimated cost so far: $32.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2012-10-25 to 2012-10-26. Estimated cost so far: $64.",
     "evidence": [
-      "The site produced 100% of its expected output in the two weeks before, and 8% during this problem (100% = producing what the weather allows).",
+      "The site produced 100% of its expected output in the two weeks before, and 45% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -1 \u00b0C), and output trickled on rather than stopping.",
-      "About 263 kWh lost (86% of what was expected over these days), worth roughly $32 at $0.12/kWh.",
+      "About 537 kWh lost (30% of what was expected over these days), worth roughly $64 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -1439,7 +1439,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1471,7 +1471,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1500,7 +1500,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1533,7 +1533,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1541,13 +1541,13 @@
     "event_id": "1430-2013-01-29-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2013-01-29 to 2013-01-29)",
+    "title": "NREL Mesa 1-axis: snow cover (2013-01-29 to 2013-01-30)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2013-01-29 to 2013-01-29. Estimated cost so far: $91.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2013-01-29 to 2013-01-30. Estimated cost so far: $190.",
     "evidence": [
-      "The site produced 101% of its expected output in the two weeks before, and 1% during this problem (100% = producing what the weather allows).",
+      "The site produced 101% of its expected output in the two weeks before, and 9% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -3 \u00b0C), and output trickled on rather than stopping.",
-      "About 758 kWh lost (99% of what was expected over these days), worth roughly $91 at $0.12/kWh.",
+      "About 1,585 kWh lost (89% of what was expected over these days), worth roughly $190 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -1565,7 +1565,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1599,7 +1599,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1633,7 +1633,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1666,7 +1666,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1699,7 +1699,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1733,7 +1733,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1762,7 +1762,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1794,7 +1794,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1827,7 +1827,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1859,7 +1859,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1892,7 +1892,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1900,12 +1900,12 @@
     "event_id": "1430-2014-01-04-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2014-01-04 to 2014-01-04)",
+    "title": "NREL Mesa 1-axis: full outage (2014-01-04 to 2014-01-05)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2014-01-04 to 2014-01-04. Estimated cost so far: $44.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2014-01-04 to 2014-01-05. Estimated cost so far: $120.",
     "evidence": [
-      "The site produced 100% of its expected output in the two weeks before, and 4% during this problem (100% = producing what the weather allows).",
-      "About 364 kWh lost (98% of what was expected over these days), worth roughly $44 at $0.12/kWh."
+      "The site produced 100% of its expected output in the two weeks before, and 17% during this problem (100% = producing what the weather allows).",
+      "About 998 kWh lost (77% of what was expected over these days), worth roughly $120 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -1924,7 +1924,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -1957,21 +1957,21 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2014-02-05-snow",
-    "event_id": "1430-2014-02-05-snow",
+    "ticket_id": "T-1430-2014-02-04-snow",
+    "event_id": "1430-2014-02-04-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2014-02-05 to 2014-02-06)",
+    "title": "NREL Mesa 1-axis: snow cover (2014-02-04 to 2014-02-07)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2014-02-05 to 2014-02-06. Estimated cost so far: $361.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2014-02-04 to 2014-02-07. Estimated cost so far: $445.",
     "evidence": [
-      "The site produced 102% of its expected output in the two weeks before, and 5% during this problem (100% = producing what the weather allows).",
-      "It started right after freezing weather (a day that peaked at -7 \u00b0C), and output trickled on rather than stopping.",
-      "About 3,004 kWh lost (95% of what was expected over these days), worth roughly $361 at $0.12/kWh.",
+      "The site produced 102% of its expected output in the two weeks before, and 18% during this problem (100% = producing what the weather allows).",
+      "It started right after freezing weather (a day that peaked at -5 \u00b0C), and output trickled on rather than stopping.",
+      "About 3,711 kWh lost (67% of what was expected over these days), worth roughly $445 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -1989,7 +1989,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2023,7 +2023,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2058,7 +2058,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2091,7 +2091,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2126,7 +2126,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2158,7 +2158,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2166,12 +2166,12 @@
     "event_id": "1430-2014-08-13-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2014-08-13 to 2014-08-14)",
+    "title": "NREL Mesa 1-axis: full outage (2014-08-13 to 2014-08-15)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2014-08-13 to 2014-08-14. Estimated cost so far: $373.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2014-08-13 to 2014-08-15. Estimated cost so far: $387.",
     "evidence": [
-      "The site produced 102% of its expected output in the two weeks before, and 14% during this problem (100% = producing what the weather allows).",
-      "About 3,107 kWh lost (85% of what was expected over these days), worth roughly $373 at $0.12/kWh."
+      "The site produced 102% of its expected output in the two weeks before, and 15% during this problem (100% = producing what the weather allows).",
+      "About 3,229 kWh lost (61% of what was expected over these days), worth roughly $387 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -2190,7 +2190,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2225,7 +2225,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2260,7 +2260,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2294,7 +2294,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2328,7 +2328,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2360,7 +2360,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2395,7 +2395,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2430,7 +2430,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2438,13 +2438,13 @@
     "event_id": "1430-2014-12-22-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2014-12-22 to 2014-12-22)",
+    "title": "NREL Mesa 1-axis: snow cover (2014-12-22 to 2014-12-23)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2014-12-22 to 2014-12-22. Estimated cost so far: $25.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2014-12-22 to 2014-12-23. Estimated cost so far: $100.",
     "evidence": [
-      "The site produced 103% of its expected output in the two weeks before, and 2% during this problem (100% = producing what the weather allows).",
+      "The site produced 103% of its expected output in the two weeks before, and 9% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at 1 \u00b0C), and output trickled on rather than stopping.",
-      "About 212 kWh lost (98% of what was expected over these days), worth roughly $25 at $0.12/kWh.",
+      "About 837 kWh lost (88% of what was expected over these days), worth roughly $100 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -2462,7 +2462,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2494,7 +2494,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2527,7 +2527,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2561,7 +2561,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2569,13 +2569,13 @@
     "event_id": "1430-2015-01-21-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2015-01-21 to 2015-01-21)",
+    "title": "NREL Mesa 1-axis: snow cover (2015-01-21 to 2015-01-22)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2015-01-21 to 2015-01-21. Estimated cost so far: $42.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2015-01-21 to 2015-01-22. Estimated cost so far: $141.",
     "evidence": [
-      "The site produced 106% of its expected output in the two weeks before, and 1% during this problem (100% = producing what the weather allows).",
+      "The site produced 106% of its expected output in the two weeks before, and 23% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -2 \u00b0C), and output trickled on rather than stopping.",
-      "About 351 kWh lost (99% of what was expected over these days), worth roughly $42 at $0.12/kWh.",
+      "About 1,172 kWh lost (64% of what was expected over these days), worth roughly $141 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -2593,7 +2593,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2601,13 +2601,13 @@
     "event_id": "1430-2015-02-01-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2015-02-01 to 2015-02-01)",
+    "title": "NREL Mesa 1-axis: snow cover (2015-02-01 to 2015-02-02)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2015-02-01 to 2015-02-01. Estimated cost so far: $71.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2015-02-01 to 2015-02-02. Estimated cost so far: $88.",
     "evidence": [
-      "The site produced 105% of its expected output in the two weeks before, and 6% during this problem (100% = producing what the weather allows).",
+      "The site produced 105% of its expected output in the two weeks before, and 50% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -4 \u00b0C), and output trickled on rather than stopping.",
-      "About 595 kWh lost (95% of what was expected over these days), worth roughly $71 at $0.12/kWh.",
+      "About 730 kWh lost (33% of what was expected over these days), worth roughly $88 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -2625,7 +2625,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2659,7 +2659,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2667,13 +2667,13 @@
     "event_id": "1430-2015-02-16-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2015-02-16 to 2015-02-16)",
+    "title": "NREL Mesa 1-axis: snow cover (2015-02-16 to 2015-02-17)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2015-02-16 to 2015-02-16. Estimated cost so far: $82.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2015-02-16 to 2015-02-17. Estimated cost so far: $135.",
     "evidence": [
-      "The site produced 105% of its expected output in the two weeks before, and 6% during this problem (100% = producing what the weather allows).",
+      "The site produced 105% of its expected output in the two weeks before, and 44% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -3 \u00b0C), and output trickled on rather than stopping.",
-      "About 680 kWh lost (91% of what was expected over these days), worth roughly $82 at $0.12/kWh.",
+      "About 1,127 kWh lost (40% of what was expected over these days), worth roughly $135 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -2691,21 +2691,21 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2015-02-22-snow",
-    "event_id": "1430-2015-02-22-snow",
+    "ticket_id": "T-1430-2015-02-21-snow",
+    "event_id": "1430-2015-02-21-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2015-02-22 to 2015-02-23)",
+    "title": "NREL Mesa 1-axis: snow cover (2015-02-21 to 2015-02-23)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2015-02-22 to 2015-02-23. Estimated cost so far: $296.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2015-02-21 to 2015-02-23. Estimated cost so far: $316.",
     "evidence": [
-      "The site produced 106% of its expected output in the two weeks before, and 6% during this problem (100% = producing what the weather allows).",
-      "It started right after freezing weather (a day that peaked at -11 \u00b0C), and output trickled on rather than stopping.",
-      "About 2,469 kWh lost (94% of what was expected over these days), worth roughly $296 at $0.12/kWh.",
+      "The site produced 105% of its expected output in the two weeks before, and 7% during this problem (100% = producing what the weather allows).",
+      "It started right after freezing weather (a day that peaked at -2 \u00b0C), and output trickled on rather than stopping.",
+      "About 2,633 kWh lost (89% of what was expected over these days), worth roughly $316 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -2723,7 +2723,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2731,13 +2731,13 @@
     "event_id": "1430-2015-02-26-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2015-02-26 to 2015-02-28)",
+    "title": "NREL Mesa 1-axis: snow cover (2015-02-26 to 2015-03-01)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2015-02-26 to 2015-02-28. Estimated cost so far: $505.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2015-02-26 to 2015-03-01. Estimated cost so far: $565.",
     "evidence": [
-      "The site produced 106% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
+      "The site produced 106% of its expected output in the two weeks before, and 1% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -7 \u00b0C), and output trickled on rather than stopping.",
-      "About 4,207 kWh lost (99% of what was expected over these days), worth roughly $505 at $0.12/kWh.",
+      "About 4,709 kWh lost (89% of what was expected over these days), worth roughly $565 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -2755,7 +2755,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2789,7 +2789,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2823,7 +2823,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2858,7 +2858,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2892,7 +2892,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2927,7 +2927,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2935,12 +2935,12 @@
     "event_id": "1430-2015-11-27-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2015-11-27 to 2015-11-30)",
+    "title": "NREL Mesa 1-axis: full outage (2015-11-27 to 2015-12-02)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 4 day(s), 2015-11-27 to 2015-11-30. Estimated cost so far: $272.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 6 day(s), 2015-11-27 to 2015-12-02. Estimated cost so far: $312.",
     "evidence": [
-      "The site produced 99% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 2,266 kWh lost (94% of what was expected over these days), worth roughly $272 at $0.12/kWh."
+      "The site produced 99% of its expected output in the two weeks before, and 6% during this problem (100% = producing what the weather allows).",
+      "About 2,601 kWh lost (63% of what was expected over these days), worth roughly $312 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -2959,7 +2959,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -2992,7 +2992,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3024,7 +3024,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3057,7 +3057,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3065,12 +3065,12 @@
     "event_id": "1430-2016-01-08-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2016-01-08 to 2016-01-08)",
+    "title": "NREL Mesa 1-axis: full outage (2016-01-08 to 2016-01-09)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2016-01-08 to 2016-01-08. Estimated cost so far: $49.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-01-08 to 2016-01-09. Estimated cost so far: $114.",
     "evidence": [
-      "The site produced 98% of its expected output in the two weeks before, and 1% during this problem (100% = producing what the weather allows).",
-      "About 405 kWh lost (99% of what was expected over these days), worth roughly $49 at $0.12/kWh."
+      "The site produced 98% of its expected output in the two weeks before, and 27% during this problem (100% = producing what the weather allows).",
+      "About 946 kWh lost (59% of what was expected over these days), worth roughly $114 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -3089,20 +3089,20 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2016-02-01-outage",
-    "event_id": "1430-2016-02-01-outage",
+    "ticket_id": "T-1430-2016-01-31-outage",
+    "event_id": "1430-2016-01-31-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2016-02-01 to 2016-02-01)",
+    "title": "NREL Mesa 1-axis: full outage (2016-01-31 to 2016-02-01)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2016-02-01 to 2016-02-01. Estimated cost so far: $55.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-01-31 to 2016-02-01. Estimated cost so far: $55.",
     "evidence": [
-      "The site produced 102% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 455 kWh lost (100% of what was expected over these days), worth roughly $55 at $0.12/kWh."
+      "The site produced 102% of its expected output in the two weeks before, and 46% during this problem (100% = producing what the weather allows).",
+      "About 455 kWh lost (62% of what was expected over these days), worth roughly $55 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -3121,7 +3121,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3154,7 +3154,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3186,7 +3186,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3218,7 +3218,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3253,7 +3253,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3287,7 +3287,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3321,39 +3321,39 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
-    "ticket_id": "T-1430-2016-11-17-snow",
-    "event_id": "1430-2016-11-17-snow",
+    "ticket_id": "T-1430-2016-11-16-outage",
+    "event_id": "1430-2016-11-16-outage",
     "site_id": 1430,
-    "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2016-11-17 to 2016-11-17)",
-    "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2016-11-17 to 2016-11-17. Estimated cost so far: $13.",
+    "kind": "outage",
+    "title": "NREL Mesa 1-axis: full outage (2016-11-16 to 2016-11-17)",
+    "priority": "P2",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-11-16 to 2016-11-17. Estimated cost so far: $30.",
     "evidence": [
-      "The site produced 105% of its expected output in the two weeks before, and 9% during this problem (100% = producing what the weather allows).",
-      "It started right after freezing weather (a day that peaked at 2 \u00b0C), and output trickled on rather than stopping.",
-      "About 110 kWh lost (84% of what was expected over these days), worth roughly $13 at $0.12/kWh.",
-      "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
+      "The site produced 105% of its expected output in the two weeks before, and 52% during this problem (100% = producing what the weather allows).",
+      "About 254 kWh lost (17% of what was expected over these days), worth roughly $30 at $0.12/kWh."
     ],
     "likely_causes": [
-      "Snow or ice covering the modules",
-      "Snow drift against low-tilt rows"
+      "Inverter trip (ground fault, over-temperature, grid event)",
+      "Opened AC breaker or disconnect",
+      "Utility grid outage"
     ],
     "recommended_actions": [
-      "No dispatch yet: snow usually slides or melts off within a few days",
-      "Check the forecast; if a thaw is coming, re-check output the day after",
-      "Dispatch only if output stays low two sunny days after the thaw (possible ice or snow damage)",
-      "Do not scrape modules; use only soft tools if clearing is required by contract"
+      "Check SCADA / inverter alarm log for the trip code and time of the first fault",
+      "Confirm grid availability with the utility before dispatch (rule out a feeder outage)",
+      "If alarms allow, attempt one remote reset; otherwise dispatch a technician",
+      "On site: inspect inverter, AC disconnect and breakers; follow lockout/tagout"
     ],
     "parts_and_tools": [
-      "Soft foam snow rake (only if clearing is required)"
+      "Inverter spare fuses",
+      "Insulation-resistance tester (ground-fault trips)"
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3361,13 +3361,13 @@
     "event_id": "1430-2016-12-07-snow",
     "site_id": 1430,
     "kind": "snow",
-    "title": "NREL Mesa 1-axis: snow cover (2016-12-07 to 2016-12-08)",
+    "title": "NREL Mesa 1-axis: snow cover (2016-12-07 to 2016-12-09)",
     "priority": "P4",
-    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-12-07 to 2016-12-08. Estimated cost so far: $198.",
+    "summary": "Snow cover detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2016-12-07 to 2016-12-09. Estimated cost so far: $224.",
     "evidence": [
-      "The site produced 102% of its expected output in the two weeks before, and 11% during this problem (100% = producing what the weather allows).",
+      "The site produced 102% of its expected output in the two weeks before, and 14% during this problem (100% = producing what the weather allows).",
       "It started right after freezing weather (a day that peaked at -10 \u00b0C), and output trickled on rather than stopping.",
-      "About 1,646 kWh lost (89% of what was expected over these days), worth roughly $198 at $0.12/kWh.",
+      "About 1,866 kWh lost (66% of what was expected over these days), worth roughly $224 at $0.12/kWh.",
       "Output collapsed but didn't switch off, right after freezing weather, while the irradiance sensor still saw sun: the panels are most likely covered by snow. Usually clears on its own as it melts."
     ],
     "likely_causes": [
@@ -3385,7 +3385,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3393,12 +3393,12 @@
     "event_id": "1430-2016-12-17-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2016-12-17 to 2016-12-17)",
+    "title": "NREL Mesa 1-axis: full outage (2016-12-17 to 2016-12-18)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2016-12-17 to 2016-12-17. Estimated cost so far: $84.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2016-12-17 to 2016-12-18. Estimated cost so far: $130.",
     "evidence": [
-      "The site produced 105% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 704 kWh lost (100% of what was expected over these days), worth roughly $84 at $0.12/kWh."
+      "The site produced 105% of its expected output in the two weeks before, and 40% during this problem (100% = producing what the weather allows).",
+      "About 1,085 kWh lost (52% of what was expected over these days), worth roughly $130 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -3417,7 +3417,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3425,12 +3425,12 @@
     "event_id": "1430-2017-01-05-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2017-01-05 to 2017-01-05)",
+    "title": "NREL Mesa 1-axis: full outage (2017-01-05 to 2017-01-07)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2017-01-05 to 2017-01-05. Estimated cost so far: $53.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 3 day(s), 2017-01-05 to 2017-01-07. Estimated cost so far: $262.",
     "evidence": [
-      "The site produced 103% of its expected output in the two weeks before, and 0% during this problem (100% = producing what the weather allows).",
-      "About 439 kWh lost (100% of what was expected over these days), worth roughly $53 at $0.12/kWh."
+      "The site produced 103% of its expected output in the two weeks before, and 30% during this problem (100% = producing what the weather allows).",
+      "About 2,180 kWh lost (67% of what was expected over these days), worth roughly $262 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -3449,7 +3449,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3478,7 +3478,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3512,7 +3512,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3547,7 +3547,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3581,7 +3581,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3610,7 +3610,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3618,12 +3618,12 @@
     "event_id": "1430-2017-10-05-outage",
     "site_id": 1430,
     "kind": "outage",
-    "title": "NREL Mesa 1-axis: full outage (2017-10-05 to 2017-10-05)",
+    "title": "NREL Mesa 1-axis: full outage (2017-10-05 to 2017-10-06)",
     "priority": "P2",
-    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 1 day(s), 2017-10-05 to 2017-10-05. Estimated cost so far: $168.",
+    "summary": "Full outage detected at NREL Mesa 1-axis (Golden, CO) over 2 day(s), 2017-10-05 to 2017-10-06. Estimated cost so far: $216.",
     "evidence": [
-      "The site produced 98% of its expected output in the two weeks before, and 14% during this problem (100% = producing what the weather allows).",
-      "About 1,402 kWh lost (86% of what was expected over these days), worth roughly $168 at $0.12/kWh."
+      "The site produced 98% of its expected output in the two weeks before, and 44% during this problem (100% = producing what the weather allows).",
+      "About 1,802 kWh lost (57% of what was expected over these days), worth roughly $216 at $0.12/kWh."
     ],
     "likely_causes": [
       "Inverter trip (ground fault, over-temperature, grid event)",
@@ -3642,7 +3642,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "historical"
   },
   {
@@ -3676,7 +3676,7 @@
     ],
     "safety_notes": "Follow site lockout/tagout and arc-flash procedures before opening any DC or AC enclosure.",
     "drafted_by": "template",
-    "drafted_at": "2026-11-30T23:17:24Z",
+    "drafted_at": "2026-12-01T00:01:04Z",
     "status": "pending_review"
   }
 ]

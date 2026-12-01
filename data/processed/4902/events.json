@@ -1,22 +1,23 @@
 [
   {
-    "id": "4902-2014-10-25-outage",
+    "id": "4902-2014-10-24-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2014-10-25",
+    "start": "2014-10-24",
     "end": "2014-10-26",
-    "days": 2,
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 0.959,
     "pi_during": 0.0,
-    "energy_lost_kwh": 2695.3,
-    "est_cost_usd": 323.44,
-    "loss_pct": 100.0,
+    "energy_lost_kwh": 2888.7,
+    "est_cost_usd": 346.65,
+    "loss_pct": 74.27,
     "evidence": {
       "baseline_pi": 0.963,
       "daily_pi": {
+        "2014-10-24": 0.813,
         "2014-10-25": 0.0,
         "2014-10-26": 0.0
       }
@@ -28,20 +29,22 @@
     "site_id": 4902,
     "kind": "snow",
     "start": "2015-01-06",
-    "end": "2015-01-07",
-    "days": 2,
+    "end": "2015-01-09",
+    "days": 4,
     "active": false,
     "severity": "low",
     "pi_before": 0.968,
-    "pi_during": 0.022,
-    "energy_lost_kwh": 1004.5,
-    "est_cost_usd": 120.54,
-    "loss_pct": 97.43,
+    "pi_during": 0.266,
+    "energy_lost_kwh": 1652.5,
+    "est_cost_usd": 198.3,
+    "loss_pct": 49.46,
     "evidence": {
-      "baseline_pi": 0.951,
+      "baseline_pi": 0.95,
       "daily_pi": {
         "2015-01-06": 0.005,
-        "2015-01-07": 0.039
+        "2015-01-07": 0.039,
+        "2015-01-08": 0.494,
+        "2015-01-09": 0.882
       },
       "coldest_max_temp_c": -1.6,
       "zero_output_share": 0.67,
@@ -54,19 +57,20 @@
     "site_id": 4902,
     "kind": "snow",
     "start": "2015-01-21",
-    "end": "2015-01-21",
-    "days": 1,
+    "end": "2015-01-22",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 0.962,
-    "pi_during": 0.029,
-    "energy_lost_kwh": 114.9,
-    "est_cost_usd": 13.79,
-    "loss_pct": 59.311,
+    "pi_during": 0.398,
+    "energy_lost_kwh": 324.2,
+    "est_cost_usd": 38.91,
+    "loss_pct": 28.227,
     "evidence": {
       "baseline_pi": 0.948,
       "daily_pi": {
-        "2015-01-21": 0.029
+        "2015-01-21": 0.029,
+        "2015-01-22": 0.767
       },
       "coldest_max_temp_c": 1.4,
       "zero_output_share": 0.56,
@@ -136,20 +140,21 @@
     "site_id": 4902,
     "kind": "snow",
     "start": "2015-02-17",
-    "end": "2015-02-18",
-    "days": 2,
+    "end": "2015-02-19",
+    "days": 3,
     "active": false,
     "severity": "low",
     "pi_before": 0.945,
-    "pi_during": 0.038,
-    "energy_lost_kwh": 2842.5,
-    "est_cost_usd": 341.1,
-    "loss_pct": 96.081,
+    "pi_during": 0.056,
+    "energy_lost_kwh": 3815.0,
+    "est_cost_usd": 457.8,
+    "loss_pct": 88.945,
     "evidence": {
       "baseline_pi": 0.947,
       "daily_pi": {
         "2015-02-17": 0.02,
-        "2015-02-18": 0.056
+        "2015-02-18": 0.056,
+        "2015-02-19": 0.257
       },
       "coldest_max_temp_c": -9.9,
       "zero_output_share": 0.28,
@@ -157,23 +162,24 @@
     }
   },
   {
-    "id": "4902-2015-02-20-outage",
+    "id": "4902-2015-02-19-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2015-02-20",
+    "start": "2015-02-19",
     "end": "2015-02-20",
-    "days": 1,
+    "days": 2,
     "active": false,
     "severity": "high",
-    "pi_before": 0.94,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 1620.2,
-    "est_cost_usd": 194.43,
-    "loss_pct": 100.0,
+    "pi_before": 0.947,
+    "pi_during": 0.129,
+    "energy_lost_kwh": 2592.7,
+    "est_cost_usd": 311.13,
+    "loss_pct": 87.86,
     "evidence": {
-      "baseline_pi": 0.945,
+      "baseline_pi": 0.946,
       "daily_pi": {
+        "2015-02-19": 0.257,
         "2015-02-20": 0.0
       }
     }
@@ -184,19 +190,21 @@
     "site_id": 4902,
     "kind": "outage",
     "start": "2015-02-24",
-    "end": "2015-02-24",
-    "days": 1,
+    "end": "2015-02-26",
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 0.953,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 1577.5,
-    "est_cost_usd": 189.3,
-    "loss_pct": 100.0,
+    "pi_during": 0.187,
+    "energy_lost_kwh": 2698.6,
+    "est_cost_usd": 323.83,
+    "loss_pct": 77.97,
     "evidence": {
       "baseline_pi": 0.945,
       "daily_pi": {
-        "2015-02-24": 0.0
+        "2015-02-24": 0.0,
+        "2015-02-25": 0.187,
+        "2015-02-26": 0.567
       }
     }
   },
@@ -206,19 +214,20 @@
     "site_id": 4902,
     "kind": "outage",
     "start": "2015-03-06",
-    "end": "2015-03-06",
-    "days": 1,
+    "end": "2015-03-07",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.969,
-    "pi_during": 0.004,
-    "energy_lost_kwh": 1743.4,
-    "est_cost_usd": 209.21,
-    "loss_pct": 99.63,
+    "pi_during": 0.106,
+    "energy_lost_kwh": 2972.8,
+    "est_cost_usd": 356.74,
+    "loss_pct": 89.373,
     "evidence": {
       "baseline_pi": 0.952,
       "daily_pi": {
-        "2015-03-06": 0.004
+        "2015-03-06": 0.004,
+        "2015-03-07": 0.208
       }
     }
   },
@@ -228,19 +237,20 @@
     "site_id": 4902,
     "kind": "outage",
     "start": "2015-03-29",
-    "end": "2015-03-29",
-    "days": 1,
+    "end": "2015-03-30",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": 0.96,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 1834.2,
-    "est_cost_usd": 220.1,
-    "loss_pct": 100.0,
+    "pi_during": 0.359,
+    "energy_lost_kwh": 2190.2,
+    "est_cost_usd": 262.83,
+    "loss_pct": 72.498,
     "evidence": {
       "baseline_pi": 0.959,
       "daily_pi": {
-        "2015-03-29": 0.0
+        "2015-03-29": 0.0,
+        "2015-03-30": 0.718
       }
     }
   },
@@ -250,21 +260,22 @@
     "site_id": 4902,
     "kind": "outage",
     "start": "2015-04-18",
-    "end": "2015-04-20",
-    "days": 3,
+    "end": "2015-04-21",
+    "days": 4,
     "active": false,
     "severity": "high",
     "pi_before": 0.973,
     "pi_during": 0.0,
-    "energy_lost_kwh": 4031.8,
-    "est_cost_usd": 483.82,
-    "loss_pct": 100.0,
+    "energy_lost_kwh": 4898.7,
+    "est_cost_usd": 587.85,
+    "loss_pct": 85.655,
     "evidence": {
-      "baseline_pi": 0.961,
+      "baseline_pi": 0.962,
       "daily_pi": {
         "2015-04-18": 0.0,
         "2015-04-19": 0.0,
-        "2015-04-20": 0.0
+        "2015-04-20": 0.0,
+        "2015-04-21": 0.46
       }
     }
   },
@@ -340,23 +351,24 @@
     }
   },
   {
-    "id": "4902-2015-08-26-outage",
+    "id": "4902-2015-08-25-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2015-08-26",
+    "start": "2015-08-25",
     "end": "2015-09-02",
-    "days": 8,
+    "days": 9,
     "active": false,
     "severity": "high",
-    "pi_before": 0.982,
+    "pi_before": 0.981,
     "pi_during": 0.0,
-    "energy_lost_kwh": 9908.6,
-    "est_cost_usd": 1189.03,
-    "loss_pct": 99.162,
+    "energy_lost_kwh": 10947.2,
+    "est_cost_usd": 1313.66,
+    "loss_pct": 93.763,
     "evidence": {
-      "baseline_pi": 0.977,
+      "baseline_pi": 0.976,
       "daily_pi": {
+        "2015-08-25": 0.37,
         "2015-08-26": 0.0,
         "2015-08-27": 0.0,
         "2015-08-28": 0.0,
@@ -391,46 +403,49 @@
     }
   },
   {
-    "id": "4902-2015-10-24-outage",
+    "id": "4902-2015-10-23-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2015-10-24",
-    "end": "2015-10-25",
-    "days": 2,
+    "start": "2015-10-23",
+    "end": "2015-10-26",
+    "days": 4,
     "active": false,
     "severity": "high",
-    "pi_before": 0.973,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 1170.9,
-    "est_cost_usd": 140.51,
-    "loss_pct": 100.0,
+    "pi_before": 0.97,
+    "pi_during": 0.415,
+    "energy_lost_kwh": 1440.6,
+    "est_cost_usd": 172.87,
+    "loss_pct": 39.751,
     "evidence": {
       "baseline_pi": 0.975,
       "daily_pi": {
+        "2015-10-23": 0.902,
         "2015-10-24": 0.0,
-        "2015-10-25": 0.0
+        "2015-10-25": 0.0,
+        "2015-10-26": 0.831
       }
     }
   },
   {
-    "id": "4902-2015-11-03-outage",
+    "id": "4902-2015-11-02-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2015-11-03",
+    "start": "2015-11-02",
     "end": "2015-11-06",
-    "days": 4,
+    "days": 5,
     "active": false,
     "severity": "high",
-    "pi_before": 0.967,
+    "pi_before": 0.97,
     "pi_during": 0.0,
-    "energy_lost_kwh": 3699.4,
-    "est_cost_usd": 443.93,
-    "loss_pct": 100.0,
+    "energy_lost_kwh": 3854.6,
+    "est_cost_usd": 462.55,
+    "loss_pct": 95.85,
     "evidence": {
       "baseline_pi": 0.973,
       "daily_pi": {
+        "2015-11-02": 0.43,
         "2015-11-03": 0.0,
         "2015-11-04": 0.0,
         "2015-11-05": 0.0,
@@ -526,19 +541,20 @@
     "site_id": 4902,
     "kind": "outage",
     "start": "2015-12-03",
-    "end": "2015-12-03",
-    "days": 1,
+    "end": "2015-12-04",
+    "days": 2,
     "active": false,
     "severity": "high",
     "pi_before": null,
-    "pi_during": 0.016,
-    "energy_lost_kwh": 1081.8,
-    "est_cost_usd": 129.82,
-    "loss_pct": 98.405,
+    "pi_during": 0.362,
+    "energy_lost_kwh": 1390.7,
+    "est_cost_usd": 166.89,
+    "loss_pct": 62.463,
     "evidence": {
       "baseline_pi": 0.969,
       "daily_pi": {
-        "2015-12-03": 0.016
+        "2015-12-03": 0.016,
+        "2015-12-04": 0.709
       }
     }
   },
@@ -636,25 +652,27 @@
     }
   },
   {
-    "id": "4902-2016-04-16-outage",
+    "id": "4902-2016-04-15-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2016-04-16",
-    "end": "2016-04-17",
-    "days": 2,
+    "start": "2016-04-15",
+    "end": "2016-04-18",
+    "days": 4,
     "active": false,
     "severity": "high",
-    "pi_before": 1.0,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 5608.3,
-    "est_cost_usd": 672.99,
-    "loss_pct": 100.0,
+    "pi_before": 0.995,
+    "pi_during": 0.089,
+    "energy_lost_kwh": 9065.4,
+    "est_cost_usd": 1087.84,
+    "loss_pct": 89.503,
     "evidence": {
       "baseline_pi": 0.966,
       "daily_pi": {
+        "2016-04-15": 0.179,
         "2016-04-16": 0.0,
-        "2016-04-17": 0.0
+        "2016-04-17": 0.0,
+        "2016-04-18": 0.271
       }
     }
   },
@@ -750,43 +768,46 @@
     "site_id": 4902,
     "kind": "outage",
     "start": "2017-05-28",
-    "end": "2017-05-29",
-    "days": 2,
+    "end": "2017-05-30",
+    "days": 3,
     "active": false,
     "severity": "high",
     "pi_before": 1.044,
-    "pi_during": 0.056,
-    "energy_lost_kwh": 1764.9,
-    "est_cost_usd": 211.79,
-    "loss_pct": 91.888,
+    "pi_during": 0.112,
+    "energy_lost_kwh": 1991.7,
+    "est_cost_usd": 239.0,
+    "loss_pct": 84.495,
     "evidence": {
       "baseline_pi": 1.054,
       "daily_pi": {
         "2017-05-28": 0.112,
-        "2017-05-29": 0.0
+        "2017-05-29": 0.0,
+        "2017-05-30": 0.207
       }
     }
   },
   {
-    "id": "4902-2017-10-21-outage",
+    "id": "4902-2017-10-20-outage",
     "label": "Full outage",
     "site_id": 4902,
     "kind": "outage",
-    "start": "2017-10-21",
-    "end": "2017-10-22",
-    "days": 2,
+    "start": "2017-10-20",
+    "end": "2017-10-23",
+    "days": 4,
     "active": false,
     "severity": "high",
-    "pi_before": 1.101,
-    "pi_during": 0.0,
-    "energy_lost_kwh": 2350.5,
-    "est_cost_usd": 282.07,
-    "loss_pct": 100.0,
+    "pi_before": 1.1,
+    "pi_during": 0.237,
+    "energy_lost_kwh": 2755.5,
+    "est_cost_usd": 330.66,
+    "loss_pct": 65.908,
     "evidence": {
       "baseline_pi": 1.061,
       "daily_pi": {
+        "2017-10-20": 0.97,
         "2017-10-21": 0.0,
-        "2017-10-22": 0.0
+        "2017-10-22": 0.0,
+        "2017-10-23": 0.474
       }
     }
   },
@@ -796,19 +817,20 @@
     "site_id": 4902,
     "kind": "snow",
     "start": "2017-12-10",
-    "end": "2017-12-10",
-    "days": 1,
+    "end": "2017-12-11",
+    "days": 2,
     "active": false,
     "severity": "low",
     "pi_before": 1.047,
-    "pi_during": 0.068,
-    "energy_lost_kwh": 486.0,
-    "est_cost_usd": 58.31,
-    "loss_pct": 94.632,
+    "pi_during": 0.481,
+    "energy_lost_kwh": 641.2,
+    "est_cost_usd": 76.95,
+    "loss_pct": 43.206,
     "evidence": {
       "baseline_pi": 1.067,
       "daily_pi": {
-        "2017-12-10": 0.068
+        "2017-12-10": 0.068,
+        "2017-12-11": 0.894
       },
       "coldest_max_temp_c": 1.4,
       "zero_output_share": 0.33,
